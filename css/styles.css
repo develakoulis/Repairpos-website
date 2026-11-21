@@ -11352,9 +11352,9 @@ footer a:hover {
 }
 
 .case-study-header p {
-  max-width: 700px;
-  color: rgba(255,255,255,0.74);
-  font-size: 1.08rem;
+  max-width: 800px;
+  color: #c0c0c0;
+  font-size: 1.25rem;
   line-height: 1.7;
   margin-bottom: 1.5rem;
 }
@@ -11366,11 +11366,16 @@ footer a:hover {
 }
 
 .case-study-content {
-  color: rgba(255,255,255,0.90);
+  color: #c0c0c0;
+}
+
+.case-study-content h2 {
+  color: #e6c39f;
 }
 
 .case-study-content p {
   color: inherit;
+  line-height: 1.75;
 }
 
 .case-study-content li {

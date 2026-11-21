@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "Evans Case Study | RepairPOS for Shoe Repair & Leather Restoration Shops";
-$pageDescription = "How Evans uses RepairPOS to manage shoe repairs, leather restoration, customer jobs, photos, quotes, payments and SMS updates in one repair shop system.";
+$pageDescription = "How RepairPOS helps Evans manage valuable shoe, bag and leather repairs, with clear job instructions, condition photos, workshop tracking and customer communication.";
 ?>
 
 <!DOCTYPE html>
@@ -29,11 +29,11 @@ $pageDescription = "How Evans uses RepairPOS to manage shoe repairs, leather res
               </div>
 
               <h1>
-                How Evans uses RepairPOS for shoe and bag repairs
+                How RepairPOS helps Evans manage specialist repairs
               </h1>
 
               <p>
-                Evans has repaired shoes, bags and leather goods in Melbourne since 1956. Its team uses RepairPOS to record the jobs coming through the door and by post.
+                Evans is Australia’s leading shoe, bag and luxury leather repairer, based in Melbourne since 1956. RepairPOS supports its workshop and online postal service, keeping photos, instructions and progress together for customers’ valuable and sentimental items.
               </p>
 
               <div class="d-flex flex-wrap gap-2">
@@ -55,57 +55,44 @@ $pageDescription = "How Evans uses RepairPOS to manage shoe repairs, leather res
             <section class="case-study-content mb-5">
 
               <p class="fs-5 mb-4">
-                Customers bring and post shoes, bags and leather goods to Evans for repair. Each job needs a record of the item’s condition, the work agreed and the price.
+                At Evans, a single bag may pass between several workers for different repairs. The challenge is keeping its condition, agreed work, location and payments clear at every stage.
               </p>
+
+              <h2 class="fw-bolder mb-4 mt-5">Keeping the agreed work clear</h2>
 
               <p class="fs-5 mb-4">
-                Taking payment was only one part of the job. Staff also needed to find repair notes, see who was doing the work and answer customers asking when their items would be ready.
+                Evans needs a clear record of each item and the work agreed with its owner. RepairPOS links item descriptions, individual repair services, instructions and quoted prices to the customer’s order. The counter and workshop can refer to the same details, including when several shoes or bags share an order.
               </p>
 
-              <h2 class="fw-bolder mb-4 mt-5">What the team needed</h2>
+              <h2 class="fw-bolder mb-4 mt-5">Documenting condition with repair photos</h2>
 
               <p class="fs-5 mb-4">
-                A customer might leave several items needing different repairs. Staff needed to follow each item separately, even when it shared an order with the others.
+                With luxury leather goods, documenting existing wear and damage is essential. RepairPOS stores before photos against each item alongside its notes. This gives Evans a visual record of the condition on arrival, a reference for the workshop and supporting information when discussing the repair with the customer.
               </p>
+
+              <h2 class="fw-bolder mb-4 mt-5">Tracking each item through the workshop</h2>
 
               <p class="fs-5 mb-4">
-                The record also had to show the promised date, any deposit taken and where to find the finished repair.
+                A bag can need stitching and leather restoration, carried out by different workers. Completing one service does not mean the item is ready. RepairPOS lets Evans assign each service, record completion separately and track the item’s status and location, so staff can see what remains before arranging collection.
               </p>
 
-              <h2 class="fw-bolder mb-4 mt-5">Finding a job at the counter</h2>
+              <h2 class="fw-bolder mb-4 mt-5">Quotes and customer communication</h2>
 
               <p class="fs-5 mb-4">
-                Evans records customer details, repair instructions and intake photos when a job comes in. The order holds the quote and payments too.
+                Customers entrusting Evans with valuable items need clear quotes and communication about their repairs. From the order, the team can email quotes, invoices and receipts, send custom SMS or email messages and issue collection notifications. Customer and repair details are available in the same place as those communication tools.
               </p>
+
+              <h2 class="fw-bolder mb-4 mt-5">Finding the finished item and settling the balance</h2>
 
               <p class="fs-5 mb-4">
-                When a customer calls, staff can search by name, phone, email or ticket number and check the repair’s progress.
+                Evans needs to locate the finished items and account for any deposits before handing them back. RepairPOS records storage locations, payments already taken and the outstanding balance. Staff can find the items, collect the final payment and issue a receipt from the order, with the repair history retained for future enquiries.
               </p>
 
-              <h2 class="fw-bolder mb-4 mt-5">Following the work</h2>
+              <h2 class="fw-bolder mb-4 mt-5">Understanding how the business is performing</h2>
 
               <p class="fs-5 mb-4">
-                At the bench, the team can see the instructions and record finished work. At collection, the counter can find the items and check what’s still owed.
+                Completed repairs, sales and payments can fall in different periods, making a busy workshop’s performance difficult to assess from individual orders alone. RepairPOS provides sales, cash and worker reports for a chosen period, helping Evans review trading activity, check payments received and understand the work completed by its team.
               </p>
-
-              <ul class="fs-5 mb-4">
-                <li>Separate repair records for each item</li>
-                <li>Before and after repair photos</li>
-
-                <li>Quotes and approvals</li>
-                <li>SMS and email customer updates</li>
-                <li>Invoices, deposits, balances and payments</li>
-
-              </ul>
-
-              <h2 class="fw-bolder mb-4 mt-5">At collection</h2>
-
-              <p class="fs-5 mb-4">
-                Staff can look up the storage location, collect the remaining balance and provide a receipt from the order. The repair notes and photos stay on record for future enquiries.
-              </p>
-
-
-
             </section>
 
           </article>
