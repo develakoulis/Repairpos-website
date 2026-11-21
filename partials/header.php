@@ -72,6 +72,12 @@
         </li>
 
         <li class="nav-item">
+          <a class="nav-link" href="/about">
+            About Us
+          </a>
+        </li>
+
+        <li class="nav-item">
           <a class="nav-link nav-cta" href="/contact">
             Book a Demo
           </a>
