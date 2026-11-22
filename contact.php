@@ -22,7 +22,7 @@ $pageDescription = "Contact RepairPOS to book a demo or start a free trial of PO
         <h1>Book a RepairPOS demo.</h1>
 
         <p>
-          Tell us what your shop repairs and how you manage jobs today. We’ll show you the booking, workshop and payment features relevant to your business.
+          Book a 15-minute walkthrough of RepairPOS using a real repair shop workflow.
         </p>
       </div>
     </div>
@@ -35,9 +35,9 @@ $pageDescription = "Contact RepairPOS to book a demo or start a free trial of PO
         <div class="col-lg-7">
           <div class="pricing-card contact-form-card h-100">
             <div class="mb-4">
-              <h2 class="fw-bold mb-2 text-white">Get in touch</h2>
+              <h2 class="fw-bold mb-2 text-white">Book a Demo</h2>
               <p class="text-muted-custom mb-0">
-                Send us your details and we’ll get back to you.
+                Send us your details and we’ll get back to you to arrange a suitable time for your 15-minute walkthrough.
               </p>
             </div>
 
@@ -47,7 +47,7 @@ $pageDescription = "Contact RepairPOS to book a demo or start a free trial of PO
 
                 <?php if (isset($_GET['success'])): ?>
   <div class="alert alert-success">
-    Thanks — your enquiry has been sent.
+    Thanks — your demo request has been sent. We’ll get back to you to arrange a suitable time for your 15-minute walkthrough.
   </div>
 <?php endif; ?>
 
@@ -100,7 +100,7 @@ $pageDescription = "Contact RepairPOS to book a demo or start a free trial of PO
                 </div>
 
                 <div class="col-12 d-grid">
-                  <button class="btn btn-primary btn-lg" type="submit">Send enquiry</button>
+                  <button class="btn btn-primary btn-lg" type="submit">Request a demo</button>
                 </div>
 
 

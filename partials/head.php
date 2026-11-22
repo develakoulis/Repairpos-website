@@ -1,3 +1,13 @@
+<?php
+// Use the PHP page path so query strings and rewritten URLs share one canonical.
+$canonicalPath = $_SERVER['SCRIPT_NAME'] ?? '/index.php';
+if (basename($canonicalPath) === 'index.php') {
+  $canonicalPath = substr($canonicalPath, 0, -strlen('index.php'));
+} else {
+  $canonicalPath = preg_replace('/\.php$/', '', $canonicalPath);
+}
+$canonicalUrl = 'https://repairpos.co' . $canonicalPath;
+?>
 <head>
 
   <!-- Google tag (gtag.js) -->
@@ -16,6 +26,8 @@
   <meta name="description" content="<?= $pageDescription ?? 'RepairPOS software for repair businesses.' ?>" />
 
   <title><?= $pageTitle ?? 'RepairPOS' ?></title>
+
+  <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>" />
 
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
 
