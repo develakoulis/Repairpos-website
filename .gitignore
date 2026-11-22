@@ -1,0 +1,12 @@
+# Private runtime data and local configuration must never be deployed from Git.
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+/mail-error-log.txt
+/smtp-debug-log.txt
+__pycache__/

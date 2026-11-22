@@ -59,7 +59,7 @@ $pageDescription = $guide['intro'];
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-4">
         <div><h2 id="guide-cta-title">Need a hand?</h2><p>Book a demo and we’ll walk you through it.</p></div>
-        <a class="btn btn-primary" href="/contact">Book a Demo</a>
+        <a class="btn btn-primary" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="guide_footer">Book a Demo</a>
       </div>
     </div>
   </section>

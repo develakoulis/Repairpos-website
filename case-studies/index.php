@@ -194,7 +194,7 @@ $pageDescription = "Read how Evans uses RepairPOS for shoe, bag and leather repa
           </div>
 
           <div class="col-lg-4 text-lg-end">
-            <a class="btn btn-primary btn-lg" href="/contact">
+            <a class="btn btn-primary btn-lg" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="case_study">
               Book a Demo
             </a>
           </div>

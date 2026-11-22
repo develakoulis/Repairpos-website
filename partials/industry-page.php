@@ -19,7 +19,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
         <div class="eyebrow"><?= $escape($industry['name']) ?> software</div>
         <h1><?= $escape($industry['headline']) ?></h1>
         <p><?= $escape($industry['intro']) ?></p>
-        <a href="/contact" class="btn btn-primary btn-lg mt-4">Book a Demo</a>
+        <a href="/contact?intent=demo" class="btn btn-primary btn-lg mt-4" data-cta-type="demo" data-cta-placement="industry_hero">Book a Demo</a>
       </div>
     </div>
   </section>
@@ -66,7 +66,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
         <div><h2><?= $escape($industry['ctaTitle']) ?></h2><p><?= $escape($industry['ctaText']) ?></p></div>
-        <a class="btn btn-primary btn-lg flex-shrink-0" href="/contact">Book a Demo</a>
+        <a class="btn btn-primary btn-lg flex-shrink-0" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="industry_footer">Book a Demo</a>
       </div>
     </div>
   </section>

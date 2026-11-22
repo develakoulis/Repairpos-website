@@ -1,101 +1,26 @@
 <?php
-
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
-
-require_once 'pos/PHPMailer/PHPMailer.php';
-require_once 'pos/PHPMailer/SMTP.php';
-require_once 'pos/PHPMailer/Exception.php';
-
-$logFile = __DIR__ . '/mail-error-log.txt';
-$smtpLogFile = __DIR__ . '/smtp-debug-log.txt';
-
-function repairpos_log($message) {
-    global $logFile;
-    file_put_contents(
-        $logFile,
-        date('Y-m-d H:i:s') . ' - ' . $message . PHP_EOL,
-        FILE_APPEND
-    );
-}
-
-
-if ($_SERVER["REQUEST_METHOD"] !== "POST") {
-    repairpos_log('Invalid request method: ' . $_SERVER["REQUEST_METHOD"]);
-    header("Location: /contact");
-    exit;
-}
-
-$name     = trim($_POST['name'] ?? '');
-$business = trim($_POST['business'] ?? '');
-$email    = trim($_POST['email'] ?? '');
-$phone    = trim($_POST['phone'] ?? '');
-$industry = trim($_POST['industry'] ?? '');
-$message  = trim($_POST['message'] ?? '');
-
-repairpos_log('POST received for business: ' . $business . ' / email: ' . $email);
-
-if ($name === '' || $business === '' || $email === '' || $message === '') {
-    repairpos_log('Missing required fields.');
-    header("Location: /contact?error=missing");
-    exit;
-}
-
-$mail = new PHPMailer(true);
-
+require_once __DIR__ . '/includes/marketing.php';
+rp_session();
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { header('Location: /contact', true, 303); exit; }
 try {
-
-    $mail->SMTPDebug = 2;
-    $mail->Debugoutput = function($str, $level) use ($smtpLogFile) {
-        file_put_contents(
-            $smtpLogFile,
-            date('Y-m-d H:i:s') . " [$level] " . $str . PHP_EOL,
-            FILE_APPEND
-        );
-    };
-
-    $mail->isSMTP();
-
-    $mail->Host = 'smtp.gmail.com';
-    $mail->SMTPAuth = true;
-
-    $mail->Username = 'billing@evans.com.au';
-    $mail->Password = 'wpjwcvmmnfsglyrz';
-
-    $mail->SMTPSecure = 'ssl';
-    $mail->Port = 465;
-
-    $mail->setFrom('billing@evans.com.au', 'RepairPOS');
-    $mail->addAddress('hello@repairpos.co');
-    $mail->addReplyTo($email, $name);
-
-    $mail->isHTML(true);
-    $mail->Subject = 'New RepairPOS Enquiry from ' . $business;
-
-    $mail->Body = "
-        <h2>New RepairPOS enquiry</h2>
-        <p><strong>Name:</strong> {$name}</p>
-        <p><strong>Business:</strong> {$business}</p>
-        <p><strong>Email:</strong> {$email}</p>
-        <p><strong>Phone:</strong> {$phone}</p>
-        <p><strong>Industry:</strong> {$industry}</p>
-        <p><strong>Message:</strong><br>{$message}</p>
-    ";
-
-    repairpos_log('Attempting send.');
-
-    $mail->send();
-
-    repairpos_log('Mail sent successfully.');
-
-    header("Location: /contact?success=1");
-    exit;
-
-} catch (Exception $e) {
-
-    repairpos_log('PHPMailer exception: ' . $e->getMessage());
-    repairpos_log('PHPMailer ErrorInfo: ' . $mail->ErrorInfo);
-
-    header("Location: /contact?error=mail");
-    exit;
+    if (!rp_check_csrf($_POST['csrf'] ?? null)) throw new InvalidArgumentException('Your form expired. Please try again.');
+    $token = $_POST['submission_key'] ?? '';
+    if (!is_string($token) || !isset($_SESSION['contact_tokens'][$token]) || $_SESSION['contact_tokens'][$token] < time() - 7200) throw new InvalidArgumentException('Your form expired. Please try again.');
+    if (!empty($_POST['website'])) throw new InvalidArgumentException('Please try again or email hello@repairpos.co.');
+    // Retries with the same key remain safe even during the brief submission cooldown.
+    $q = rp_db()->prepare('SELECT id FROM leads WHERE submission_key = ?'); $q->execute([hash('sha256', $token)]);
+    $existing = $q->fetchColumn();
+    if (!$existing && ($_SESSION['last_contact'] ?? 0) > time() - 15) throw new InvalidArgumentException('Please wait a moment before sending another enquiry.');
+    $result = rp_create_lead($_POST, rp_consent());
+    if ($result['created']) {
+        $_SESSION['last_contact'] = time();
+        $_SESSION['lead_receipt'] = ['lead_id' => $result['id'], 'intent' => $_POST['intent']];
+        rp_notify($result['id']);
+    }
+    $_SESSION['contact_success'] = true;
+} catch (InvalidArgumentException $e) { $_SESSION['contact_error'] = $e->getMessage();
+} catch (Throwable $e) {
+    error_log('RepairPOS lead submission failed; check private database configuration.');
+    $_SESSION['contact_error'] = 'We could not save your enquiry. Please try again or email hello@repairpos.co.';
 }
+header('Location: /contact', true, 303);

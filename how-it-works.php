@@ -80,7 +80,7 @@ $basics = [
           <p>Follow a repair from booking to collection. See how RepairPOS records each item, keeps the workshop notes together, manages payments and sends custom email and SMS messages to customers.</p>
           <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
             <a class="btn btn-primary" href="#workflow">See how it works</a>
-            <a class="btn btn-outline-light" href="/contact">Book a Demo</a>
+            <a class="btn btn-outline-light" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="how_hero">Book a Demo</a>
           </div>
         </div>
         <div class="col-lg-5">
@@ -191,7 +191,7 @@ $basics = [
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
         <div><h2 id="demo-title">Book a RepairPOS walkthrough</h2><p>Bring a typical repair job and we’ll show you how to book it in, record the work and arrange collection. There’s time for questions about your shop’s setup.</p></div>
-        <a class="btn btn-primary" href="/contact">Book a Demo</a>
+        <a class="btn btn-primary" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="how_footer">Book a Demo</a>
       </div>
     </div>
   </section>

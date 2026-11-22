@@ -1,0 +1,75 @@
+<?php
+$dir = sys_get_temp_dir() . '/repairpos-test-' . bin2hex(random_bytes(6));
+mkdir($dir, 0700); putenv('REPAIRPOS_DB_PATH=' . $dir . '/leads.sqlite');
+require_once __DIR__ . '/../includes/marketing.php';
+$checks = 0;
+function check($condition, $description) { global $checks; if (!$condition) throw new RuntimeException($description); $checks++; }
+function rejects($callback, $description) { try { $callback(); } catch (InvalidArgumentException $e) { check(true, $description); return; } check(false, $description); }
+try {
+    $yes = ['v' => 1, 'at' => time(), 'analytics' => true, 'ads' => true];
+    $no = ['v' => 1, 'at' => time(), 'analytics' => false, 'ads' => false];
+    check(!rp_consent('junk')['analytics'], 'Malformed consent is denied');
+    check(!rp_consent(rp_json(array_merge($yes, ['at' => time() - 181 * 86400])))['ads'], 'Expired choices are denied');
+    check(rp_consent(rp_json($yes))['analytics'], 'Current explicit choice is accepted');
+    check(!rp_consent(rp_json(array_merge($yes, ['analytics' => 'true'])))['analytics'], 'Consent must be boolean');
+    $touch = ['at' => time() - 60, 'landing_page' => '/computer-repair-shop-software?email=private', 'utm_source' => 'google', 'utm_medium' => 'cpc', 'utm_campaign' => 'repair-shops', 'referrer' => 'https://google.com/search?private=1'];
+    $click = ['at' => time() - 60, 'landing_page' => '/', 'gclid' => 'testClick_123', 'gbraid' => 'testBraid', 'wbraid' => 'testWeb'];
+    $attr = rp_json(['analytics' => ['first' => $touch, 'latest' => $touch], 'ads' => ['first' => $click, 'latest' => $click]]);
+    $clean = rp_attribution($attr, $yes);
+    check($clean['analytics']['first']['landing_page'] === '/computer-repair-shop-software', 'Queries are stripped');
+    check($clean['analytics']['first']['referrer'] === 'google.com', 'Referrer paths and queries discarded');
+    check($clean['ads']['first']['wbraid'] === 'testWeb', 'All Google click ID formats retained');
+    check(rp_attribution($attr, $no) === [], 'No attribution without consent');
+    check(!isset(rp_attribution($attr, array_merge($yes, ['ads' => false]))['ads']), 'Ads and analytics consent separate');
+    check(rp_touch(array_merge($touch, ['at' => time() - 91 * 86400])) === [], 'Expired touches rejected');
+    check(rp_page_path('/../../etc/passwd') === '', 'Unknown and traversal paths rejected');
+    $input = ['submission_key' => bin2hex(random_bytes(32)), 'name' => '<b>Test</b>', 'business' => '=FORMULA()', 'email' => 'test.user@gmail.com', 'phone' => '123', 'industry' => 'Computer repair', 'message' => 'Please arrange a demo.', 'intent' => 'demo', 'attribution' => $attr];
+    rejects(fn() => rp_create_lead(array_merge($input, ['email' => 'invalid']), $yes), 'Invalid email rejected');
+    rejects(fn() => rp_create_lead(array_merge($input, ['business' => '']), $yes), 'Missing required field rejected');
+    rejects(fn() => rp_create_lead(array_merge($input, ['name' => ['bad']]), $yes), 'Array fields rejected');
+    check((int)rp_db()->query('SELECT COUNT(*) FROM leads')->fetchColumn() === 0, 'Invalid submissions create no record');
+    $result = rp_create_lead($input, $yes); $id = $result['id'];
+    check($result['created'] && strlen($id) === 32, 'Successful submission creates opaque ID');
+    $repeat = rp_create_lead($input, $yes);
+    check(!$repeat['created'] && $repeat['id'] === $id, 'Retry returns same lead');
+    check((int)rp_db()->query('SELECT COUNT(*) FROM milestones')->fetchColumn() === 1, 'One initial conversion');
+    rejects(fn() => rp_update_stage($id, ['stage' => 'Qualified']), 'Qualification requires confirmation');
+    rp_update_stage($id, ['stage' => 'Qualified', 'confirmed' => '1']);
+    rp_update_stage($id, ['stage' => 'Contacted']);
+    rp_update_stage($id, ['stage' => 'Qualified']);
+    check((int)rp_db()->query("SELECT COUNT(*) FROM milestones WHERE event = 'qualify_lead'")->fetchColumn() === 1, 'Returning to qualified does not duplicate milestone');
+    rejects(fn() => rp_update_stage($id, ['stage' => 'Demo Booked', 'confirmed' => '1', 'demo_confirmed_at' => '2026-02-30T10:00']), 'Impossible booking date rejected');
+    rejects(fn() => rp_update_stage($id, ['stage' => 'Demo Booked', 'confirmed' => '1', 'demo_confirmed_at' => gmdate('Y-m-d\TH:i', time() + 86400)]), 'Future appointment cannot count as confirmation time');
+    $date = gmdate('Y-m-d\TH:i', time() - 120);
+    rp_update_stage($id, ['stage' => 'Demo Booked', 'confirmed' => '1', 'demo_confirmed_at' => $date]);
+    rejects(fn() => rp_update_stage($id, ['stage' => 'Won', 'confirmed' => '1', 'plan' => 'Starter', 'mrr' => '0', 'currency' => 'USD', 'converted_at' => $date]), 'Free trial is not a paying customer');
+    $paid = ['stage' => 'Won', 'confirmed' => '1', 'plan' => 'Starter', 'mrr' => '29.95', 'currency' => 'USD', 'converted_at' => gmdate('Y-m-d\TH:i'), 'first_payment' => '29.95'];
+    rp_update_stage($id, $paid);
+    rp_update_stage($id, array_merge($paid, ['mrr' => '49', 'first_payment' => '49']));
+    check((int)rp_lead($id)['mrr_minor'] === 4900, 'MRR saved as integer minor units');
+    check((int)rp_db()->query("SELECT value_minor FROM milestones WHERE event = 'close_convert_lead'")->fetchColumn() === 2995, 'Original value stays stable for import deduplication');
+    check((int)rp_db()->query('SELECT COUNT(*) FROM milestones')->fetchColumn() === 4, 'One event per actual milestone');
+    $leads = rp_db()->query('SELECT * FROM leads')->fetchAll(); $events = rp_db()->query('SELECT * FROM milestones')->fetchAll();
+    $rows = rp_offline_rows($leads, $events);
+    check(count($rows) >= 2 && count($rows) <= 4, 'Eligible conversions export');
+    check($rows[0][11] === '', 'Ordinary export has no email hash');
+    $enhanced = rp_offline_rows($leads, $events, true);
+    check($enhanced[0][11] === hash('sha256', 'testuser@gmail.com'), 'Enhanced email normalised and hashed separately');
+    $leads[0]['consent'] = rp_json($no);
+    check(rp_offline_rows($leads, $events, true) === [], 'Withdrawn ads consent prevents every export');
+    $leads[0]['consent'] = rp_json($yes); $leads[0]['attribution'] = '{}';
+    check(rp_offline_rows($leads, $events) === [], 'No click IDs means no standard match file');
+    check(count(rp_offline_rows($leads, $events, true)) === 4, 'Explicit enhanced path permits eligible hash-only rows');
+    $second = rp_create_lead(array_merge($input, ['submission_key' => bin2hex(random_bytes(32))]), $no);
+    check(rp_decode(rp_lead($second['id'])['attribution']) === [], 'Consenting to enquiry does not imply tracking');
+    check(rp_money('29.95') === 2995 && rp_money('29.9') === 2990, 'Money is exact');
+    check(rp_csv_cell(" \t=1+1") !== " \t=1+1" && rp_csv_cell('+123') === "'+123", 'CSV formulas escaped');
+    check(strpos(rp_escape('<script>'), '<script>') === false, 'Output HTML escaped');
+    check((fileperms($dir . '/leads.sqlite') & 0777) === 0600, 'Database is private');
+    rp_db()->prepare('DELETE FROM leads WHERE id = ?')->execute([$id]);
+    check((int)rp_db()->query('SELECT COUNT(*) FROM milestones')->fetchColumn() === 1, 'Deletion cascades through private milestones');
+    echo "Passed $checks PHP checks.\n";
+} finally {
+    foreach (glob($dir . '/*') as $file) unlink($file);
+    rmdir($dir);
+}

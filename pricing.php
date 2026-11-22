@@ -57,8 +57,8 @@ $pageDescription = "RepairPOS plans start at $29 USD per month. Compare the Star
             </ul>
 
             <div class="d-grid mt-4">
-              <a class="btn btn-primary" href="/contact">
-                Start Free Trial
+              <a class="btn btn-primary" href="/contact?intent=trial" data-cta-type="trial" data-cta-placement="pricing_starter">
+                Request a Free Trial
               </a>
             </div>
 
@@ -93,7 +93,7 @@ $pageDescription = "RepairPOS plans start at $29 USD per month. Compare the Star
             </ul>
 
             <div class="d-grid mt-4">
-              <a class="btn btn-outline-light" href="/contact">
+              <a class="btn btn-outline-light" href="/contact?intent=enquiry" data-cta-type="enquiry" data-cta-placement="pricing_custom">
                 Request Custom Pricing
               </a>
             </div>
@@ -111,7 +111,7 @@ $pageDescription = "RepairPOS plans start at $29 USD per month. Compare the Star
           </p>
         </div>
 
-        <a class="btn btn-primary" href="/contact">
+        <a class="btn btn-primary" href="/contact?intent=enquiry" data-cta-type="enquiry" data-cta-placement="pricing_footer">
           Talk to RepairPOS
         </a>
       </div>

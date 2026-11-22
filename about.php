@@ -40,7 +40,7 @@ $pageDescription = "RepairPOS is a software company based in London and Melbourn
               <div class="fw-semibold">Damon</div>
               <div class="text-muted-custom">Founder, RepairPOS</div>
             </div>
-            <a class="btn btn-primary" href="/contact">Tell us about your shop</a>
+            <a class="btn btn-primary" href="/contact?intent=enquiry" data-cta-type="enquiry" data-cta-placement="about_footer">Tell us about your shop</a>
           </div>
         </div>
       </div>

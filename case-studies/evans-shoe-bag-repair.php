@@ -131,7 +131,7 @@ $pageDescription = "How RepairPOS helps Evans manage valuable shoe, bag and leat
           </div>
 
           <div class="col-lg-4 text-lg-end">
-            <a class="btn btn-primary btn-lg" href="/contact">
+            <a class="btn btn-primary btn-lg" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="case_study">
               Book a Demo
             </a>
           </div>

@@ -14,7 +14,9 @@
         <a href="/how-it-works">How It Works</a>
         <a href="/repairpos-guides">User Guides</a>
         <a href="/features">Features</a>
-        <a href="/contact">Contact</a>
+        <a href="/contact" data-cta-type="enquiry" data-cta-placement="footer">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <?php if (empty($disableMarketing)): ?><button class="btn btn-link p-0" type="button" data-cookie-settings>Cookie settings</button><?php endif; ?>
       </div>
 
     </div>
@@ -23,3 +25,5 @@
 </footer>
 
 <?php if (!empty($hasAppScreenshots)) include __DIR__ . '/app-screenshot-viewer.php'; ?>
+
+<?php if (empty($disableMarketing)) include __DIR__ . '/consent.php'; ?>

@@ -78,7 +78,7 @@
         </li>
 
         <li class="nav-item">
-          <a class="nav-link nav-cta" href="/contact">
+          <a class="nav-link nav-cta" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="navigation">
             Book a Demo
           </a>
         </li>

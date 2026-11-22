@@ -298,7 +298,7 @@ $pageDescription = "RepairPOS features for booking repairs, tracking items, taki
           </div>
 
           <div class="col-lg-4 text-lg-end">
-            <a class="btn btn-primary btn-lg" href="contact">
+            <a class="btn btn-primary btn-lg" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="features_footer">
               Book a Demo
             </a>
           </div>

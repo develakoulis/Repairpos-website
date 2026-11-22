@@ -21,7 +21,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         <h1>POS software for repair shops.</h1>
         <p>Manage repair tickets, customer details, quotes and payments in one place. Track each item from drop-off to collection, with photos, workshop notes and customer updates.</p>
         <div class="d-flex flex-column flex-sm-row gap-3">
-          <a class="btn btn-primary btn-lg" href="contact">Start Free Trial</a>
+          <a class="btn btn-primary btn-lg" href="/contact?intent=trial" data-cta-type="trial" data-cta-placement="home_hero">Request a Free Trial</a>
           <a class="btn btn-outline-light btn-lg" href="features">View Features</a>
         </div>
       </div>
@@ -317,7 +317,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
           Get in touch to arrange a demo or ask about the free trial.
         </p>
 
-        <a class="btn btn-primary w-100" href="contact">
+        <a class="btn btn-primary w-100" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="home_pricing">
           Book a Demo
         </a>
 
@@ -339,8 +339,8 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         </div>
       </div>
       <div class="d-flex flex-column flex-sm-row gap-3">
-        <a class="btn btn-primary" href="contact">Contact RepairPOS</a>
-        <a class="btn btn-outline-light" href="mailto:hello@repairpos.co">Email Us</a>
+        <a class="btn btn-primary" href="/contact?intent=enquiry" data-cta-type="enquiry" data-cta-placement="home_footer">Contact RepairPOS</a>
+        <a class="btn btn-outline-light" href="mailto:hello@repairpos.co" data-cta-type="enquiry" data-cta-placement="home_footer">Email Us</a>
       </div>
     </div>
   </div>

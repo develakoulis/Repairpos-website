@@ -10,15 +10,14 @@ $canonicalUrl = 'https://repairpos.co' . $canonicalPath;
 ?>
 <head>
 
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVQZTXT6XD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-YVQZTXT6XD');
-</script>
+  <?php if (empty($disableMarketing)): ?>
+  <?php
+    require_once __DIR__ . '/../includes/marketing.php';
+    $marketingConfig = ['gtmId' => rp_env('GTM_ID'), 'pagePath' => rp_page_path($canonicalPath) ?: '/privacy', 'attributionDays' => (int)rp_env('ATTRIBUTION_DAYS', '90')];
+  ?>
+  <script>window.repairposConfig = <?= json_encode($marketingConfig, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
+  <script src="/js/marketing.js"></script>
+  <?php endif; ?>
 
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
