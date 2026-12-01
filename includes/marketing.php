@@ -4,6 +4,22 @@ function rp_env($key, $default = '') {
     $value = getenv('REPAIRPOS_' . $key);
     return $value === false ? $default : $value;
 }
+function rp_tracking_config() {
+    $ids = require __DIR__ . '/tracking-config.php';
+    $adsId = rp_env('ADS_ID', $ids['google_ads_id']);
+    $adsLabel = rp_env('ADS_LABEL', $ids['google_ads_label']);
+    $ga4Id = rp_env('GA4_ID', $ids['ga4_id']);
+    $gtmId = rp_env('GTM_ID');
+    // Direct Ads and GTM are mutually exclusive, including incomplete Ads setup.
+    $direct = $adsId !== '' || $adsLabel !== '' || $gtmId === '';
+    return [
+        'trackingMode' => $direct ? 'direct' : 'gtm',
+        'gtmId' => preg_match('/^GTM-[A-Z0-9]+$/', $gtmId) ? $gtmId : '',
+        'adsId' => preg_match('/^AW-[0-9]+$/', $adsId) ? $adsId : '',
+        'adsLabel' => preg_match('/^[A-Za-z0-9_-]{1,150}$/', $adsLabel) ? $adsLabel : '',
+        'ga4Id' => preg_match('/^G-[A-Z0-9]+$/', $ga4Id) ? $ga4Id : '',
+    ];
+}
 function rp_escape($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'); }
 function rp_now() { return gmdate('Y-m-d\TH:i:s\Z'); }
 function rp_https() { return (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || rp_env('HTTPS') === '1'; }
@@ -229,10 +245,13 @@ function rp_csv_cell($value) {
 }
 function rp_csv_row($stream, $values) { fputcsv($stream, array_map('rp_csv_cell', $values), ',', '"', ''); }
 function rp_offline_rows($leads, $milestones, $includeEnhanced = false) {
+    $tracking = rp_tracking_config();
+    $directEnquiries = $tracking['trackingMode'] === 'direct' && $tracking['adsId'] !== '' && $tracking['adsLabel'] !== '';
     $byId = []; foreach ($leads as $lead) $byId[$lead['id']] = $lead;
     $names = ['generate_lead' => 'RepairPOS Enquiry', 'qualify_lead' => 'RepairPOS Qualified Lead', 'demo_booked' => 'RepairPOS Demo Booked', 'close_convert_lead' => 'RepairPOS Paying Customer'];
     $rows = [];
     foreach ($milestones as $milestone) {
+        if ($directEnquiries && $milestone['event'] === 'generate_lead') continue;
         $lead = $byId[$milestone['lead_id']] ?? null;
         if (!$lead || !isset($names[$milestone['event']])) continue;
         $consent = rp_decode($lead['consent']);

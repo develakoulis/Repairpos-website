@@ -13,7 +13,7 @@ $canonicalUrl = 'https://repairpos.co' . $canonicalPath;
   <?php if (empty($disableMarketing)): ?>
   <?php
     require_once __DIR__ . '/../includes/marketing.php';
-    $marketingConfig = ['gtmId' => rp_env('GTM_ID'), 'pagePath' => rp_page_path($canonicalPath) ?: '/privacy', 'attributionDays' => (int)rp_env('ATTRIBUTION_DAYS', '90')];
+    $marketingConfig = rp_tracking_config() + ['pagePath' => rp_page_path($canonicalPath) ?: '/privacy', 'attributionDays' => (int)rp_env('ATTRIBUTION_DAYS', '90')];
   ?>
   <script>window.repairposConfig = <?= json_encode($marketingConfig, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
   <script src="/js/marketing.js"></script>

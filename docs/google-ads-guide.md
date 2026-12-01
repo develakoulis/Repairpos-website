@@ -1,96 +1,41 @@
-# RepairPOS: setting up Google Ads
+# Simple Google Ads tracking
 
-Start after completing the [website setup checklist](marketing-setup.md). This is a guide only; no Google account settings or campaigns have been changed.
+This setup measures one result: a successfully submitted RepairPOS enquiry. It sends the conversion directly to Google Ads after the visitor agrees to advertising measurement. The website changes are local; no Google account has been changed and Ads tracking is not enabled until the real conversion ID and label are added.
 
-## 3. Tell Google Ads what counts as a result
+## What you need to do
 
-An enquiry is someone sending the form. A qualified lead is someone you have checked is a suitable potential customer. A demo is counted only once you have agreed an appointment. A paying customer is counted only once a paid subscription actually starts.
+1. Sign in to [Google Ads](https://ads.google.com/).
+2. Open **Goals → Conversions → Summary** and create a conversion action.
+3. Choose **Conversions on a website**, enter **repairpos.co**, and choose the Google tag/manual code route. Use the **Submit lead form** category where offered.
+4. Name it **RepairPOS Enquiry**. Set it to **Primary**, set counting to **One**, and choose **Don't use a value**. Leave enhanced conversions off for this initial setup. Do not create a page-visit or button-click conversion for the form.
+5. Save the action and open its **Tag setup** / **event snippet**. Copy the snippet containing a line like `send_to: 'AW-123456789/AbCdEfGh'`. You can also obtain the conversion ID and label from the tag details; selecting the Google Tag Manager information tab to read these values does not require installing GTM.
+6. Paste that snippet into this Codex chat. It supplies two public tracking identifiers, not account access. I can then enter the real values for you.
 
-In [Google Ads](https://ads.google.com/), open **Goals → Conversions → Summary → Create conversion action**. Choose the import option for **CRMs, files or other data sources** and conversions from clicks. Google's labels can vary between accounts. Connect your exported data through Data Manager; a private Google Sheet is one supported route. [Google's setup guide](https://support.google.com/google-ads/answer/15707550?hl=en).
+Menu labels may differ. [Google's current website-conversion guide](https://support.google.com/google-ads/answer/16560108?hl=en) explains the setup options. The example IDs above are placeholders and must not be installed as real tracking IDs.
 
-Create these four actions using these exact names:
+## What is already prepared in the code
 
-| Action name | Setting at launch |
-|---|---|
-| RepairPOS Enquiry | Secondary |
-| RepairPOS Qualified Lead | Primary |
-| RepairPOS Demo Booked | Secondary |
-| RepairPOS Paying Customer | Secondary |
+- `includes/tracking-config.php` holds the public Ads ID and conversion label in one place. They are deliberately blank until your conversion exists.
+- The existing GA4 property can run directly through the same Google tag when analytics permission is given. No Tag Manager configuration is required for this route.
+- Only a saved enquiry creates the conversion receipt. A click, invalid form, fake success URL or refresh does not create another conversion. The unique lead ID is supplied as Google's transaction ID.
+- Advertising tags remain blocked without advertising measurement consent. Analytics and advertising choices remain separate, and personalised advertising stays disabled.
+- No name, email, phone number or enquiry message is sent in conversion parameters. Enquiry values are not invented.
+- Once direct Ads IDs are configured, GTM is bypassed and enquiry rows are excluded from the optional offline export to avoid measuring the same enquiry through two routes.
 
-**Primary** means the result you want Google to aim for when using conversion-based bidding. **Secondary** means you still want it reported. For this launch, select the Qualified Lead goal for the campaign and avoid custom goals that also bid on the other actions. Set lead counting to **One**. [Primary and secondary explained by Google](https://support.google.com/google-ads/answer/11461796?hl=en).
+## Before going live
 
-Your developer/Ads specialist should map the export columns once using the technical reference. Each action must receive only its matching rows; do not import every row into all four actions. Keep the supplied order IDs and event times unchanged.
+The existing contact form still needs its private database and email settings configured on hosting. Adding Ads identifiers does not configure hosting or deploy the website. Follow the hosting checklist in [marketing setup](marketing-setup.md).
 
-Use this import route for Ads conversions. Do not also import the same enquiry from Analytics or add another website enquiry conversion tag, because that can double-count it. Leave enhanced conversions off initially; that is an optional later setup.
+Deploy with the correct production identifiers, then use Google Tag Assistant to check one successful, consented form submission and its transaction ID. Check that a failed form, refresh and rejected consent produce no Ads conversion. Confirm tag diagnostics in Google Ads. A genuine eligible ad interaction is needed to verify advertising attribution; a made-up click ID cannot do that.
 
-## 4. Create a small Google Search campaign
+Enable **Auto-tagging** under Google Ads account settings. Select the **RepairPOS Enquiry** goal for the campaign. Use this website action as the sole primary enquiry measurement: do not additionally import GA4 generate_lead or the offline enquiry action. No CSV upload is needed for enquiry tracking in this version.
 
-My suggested starting approach is one Search campaign in one market, with a small number of repair-business categories. Choose a daily budget you can afford; this guide does not assume a budget or click price.
+This measures enquiries, not lead quality, confirmed demos or paying customers. You can still update these stages in the lead list. Automatic Ads reporting for those later stages is outside this simple setup; the [offline reference](google-ads-offline-reference.md) is available if you later choose to add it.
 
-1. Create a new campaign, choose **Leads**, then **Search**.
-2. Select the Qualified Lead conversion goal you created above.
-3. Select only the country or area you actually want to sell to. In Location options, choose **Presence: people in or regularly in your targeted locations**.
-4. Start with Google Search only. Leave Search partners and Display expansion off initially, where offered.
-5. Set your budget. Keep the campaign paused until the website and conversion-import setup have been checked.
+## Developer settings
 
-These network and location controls are described in Google's [Search campaign guide](https://support.google.com/google-ads/answer/9510373?hl=en-en) and [location guide](https://support.google.com/google-ads/answer/9376662?hl=en). The starting choices above are recommendations for keeping this test focused.
+Set `google_ads_id` and `google_ads_label` in `includes/tracking-config.php`. Keep `ga4_id` as the existing live property, or clear it to disable direct Analytics. Use separate test IDs on staging. These fields are public identifiers only; passwords and private server settings belong outside the website repository.
 
-Use one ad group per trade and send people to the matching page:
+Optional environment overrides: `REPAIRPOS_ADS_ID`, `REPAIRPOS_ADS_LABEL`, `REPAIRPOS_GA4_ID`. If Ads values are absent and an existing `REPAIRPOS_GTM_ID` is configured, the previous GTM route is retained. If any direct Ads value is present, GTM is bypassed; incomplete/invalid values never send a direct Ads conversion.
 
-| Ad group | Example phrase-match keyword | Landing page |
-|---|---|---|
-| Computer repair shops | "computer repair shop software" | https://repairpos.co/computer-repair-shop-software |
-| Phone repair shops | "phone repair shop software" | https://repairpos.co/mobile-phone-repair-shop-software |
-| Shoe repair shops | "shoe repair shop software" | https://repairpos.co/shoe-repair-shop-software |
-
-Start with whichever trade you want to prioritise. These are suggested keywords, not researched forecasts. Avoid general keywords such as "phone repair": those mainly describe consumers looking for repairs rather than shops looking for software. Review search terms and exclude irrelevant job, course and DIY searches.
-
-Example ad text to adapt:
-
-- Headline: **Software for Repair Shops**
-- Headline: **Manage Jobs in One Place**
-- Headline: **Request a RepairPOS Demo**
-- Description: **Track repair tickets, customers and payments. Request a RepairPOS demo.**
-
-Keep claims accurate. A trial is requested through the contact form; it is not an instant signup.
-
-For a small initial traffic test, you can use **Maximize clicks** with a maximum cost-per-click bid limit. It aims for clicks, not qualified leads. Review the imported lead results before deciding when to move to conversion-based bidding; no particular number of leads guarantees success. [Google's bidding explanation](https://support.google.com/google-ads/answer/6268626?hl=en).
-
-## 5. Make sure the adverts can be identified
-
-In Google Ads, go to **Admin → Account settings → Auto-tagging** and enable tagging of ad URLs. This lets Google add an identifier to ad clicks. [Auto-tagging instructions](https://support.google.com/analytics/answer/10723132?hl=en).
-
-Ask your Ads specialist to add this under the campaign's **Final URL suffix** (without a leading question mark):
-
-```text
-utm_source=google&utm_medium=cpc&utm_campaign={campaignid}&utm_content={creative}&utm_term={keyword}
-```
-
-This gives your private lead records campaign and keyword information where available. Campaigns appear as ID numbers, which you can match to Google Ads. Keep auto-tagging enabled too. Google's [tracking parameter guide](https://support.google.com/google-ads/answer/6305348?hl=en) explains the placeholders.
-
-## 6. Your regular routine
-
-During the initial test, do this each working day:
-
-1. Open your leads page and follow up with new enquiries.
-2. Update each lead's stage when something actually happens.
-3. Click **Export Ads conversions**.
-4. Update the private Sheet/file connected to Data Manager, keeping its headers and IDs unchanged, and run the import. Do not append another copy of the same file each day.
-5. Check the import result for errors. Google Ads will not learn about these sales stages until the data is successfully imported.
-
-For Demo Booked, enter when the booking was agreed, not the future meeting time. For Won, enter the plan, monthly recurring revenue, currency and actual first-payment time.
-
-Some leads will not have advertising attribution because they did not give permission or no eligible click identifier was available. They still appear in your lead list. An empty Ads export can therefore be legitimate.
-
-Once a week, compare actual advertising spend with qualified leads, customers and monthly recurring revenue. Use **Export leads** if you want a spreadsheet breakdown.
-
-## Ready to switch the adverts on?
-
-- [ ] A test enquiry saves and its email arrives.
-- [ ] You can sign in to the private lead list.
-- [ ] Consent choices have been tested in Tag Manager Preview.
-- [ ] A successful enquiry is not counted again on refresh or retry.
-- [ ] Ads conversion mapping and action filters have been checked; live matching will need a genuine eligible ad click, not an invented test ID.
-- [ ] Your country, daily budget, keywords and landing pages are correct.
-
-The detailed configuration, field mapping and troubleshooting remain in the [technical reference](marketing-technical-reference.md).
+[Google's conversion event reference](https://developers.google.com/tag-platform/devguides/conversions) describes the direct `conversion` event and destination ID/label.

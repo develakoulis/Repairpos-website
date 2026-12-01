@@ -25,6 +25,11 @@
   let pageSent = false;
   let started = false;
   let receiptConsumed = false;
+  const direct = config.trackingMode === 'direct';
+  const adsReady = /^AW-[0-9]+$/.test(config.adsId || '') && /^[A-Za-z0-9_-]{1,150}$/.test(config.adsLabel || '');
+  const ga4Ready = /^G-[A-Z0-9]+$/.test(config.ga4Id || '');
+  const configured = new Set();
+  const adsReceipts = new Set();
   let memory = {};
   function origin(value) { try { return new URL(value).origin; } catch (_) { return ''; } }
   const page = {page_location: location.origin + config.pagePath, page_referrer: origin(document.referrer)};
@@ -97,21 +102,53 @@
       event.transaction_id = details.lead_id;
     }
     window.dataLayer.push(event);
+    if (direct && consent.analytics && ga4Ready) {
+      const {event: ignoredEvent, event_name: ignoredName, analytics_consent: ignoredAnalytics, ads_consent: ignoredAds, ...parameters} = event;
+      gtag('event', name, {...parameters, send_to: config.ga4Id});
+    }
   }
   function loadGtm() {
-    if (loaded || !(consent.analytics || consent.ads) || !/^GTM-[A-Z0-9]+$/.test(config.gtmId || '')) return;
+    if (direct || loaded || !(consent.analytics || consent.ads) || !/^GTM-[A-Z0-9]+$/.test(config.gtmId || '')) return;
     loaded = true;
     window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
     const script = document.createElement('script'); script.async = true;
     script.src = 'https://www.googletagmanager.com/gtm.js?id=' + config.gtmId;
     document.head.appendChild(script);
   }
+  function loadDirectTag() {
+    if (!direct) return;
+    const destinations = [];
+    if (consent.analytics && ga4Ready) destinations.push(config.ga4Id);
+    if (consent.ads && adsReady) destinations.push(config.adsId);
+    if (!destinations.length) return;
+    if (!loaded) {
+      loaded = true;
+      gtag('js', new Date());
+      // Never let automatic page configuration forward query strings or referrer paths.
+      gtag('set', {...page, allow_google_signals: false, allow_ad_personalization_signals: false});
+      const script = document.createElement('script'); script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + destinations[0];
+      document.head.appendChild(script);
+    }
+    destinations.forEach(id => {
+      if (configured.has(id)) return;
+      configured.add(id);
+      gtag('config', id, {...page, send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false});
+    });
+  }
+  function sendEnquiryConversion(data) {
+    refreshConsent();
+    if (!direct || !consent.ads || !adsReady || !/^[a-f0-9]{32}$/.test(data.lead_id || '') || adsReceipts.has(data.lead_id)) return;
+    adsReceipts.add(data.lead_id);
+    loadDirectTag();
+    gtag('event', 'conversion', {send_to: config.adsId + '/' + config.adsLabel, transaction_id: data.lead_id, ...page});
+  }
   function pageView() { if (consent.analytics && !pageSent) { pageSent = true; track('page_view'); } }
   function apply() {
     gtag('consent', 'update', {analytics_storage: consent.analytics ? 'granted' : 'denied', ad_storage: consent.ads ? 'granted' : 'denied', ad_user_data: consent.ads ? 'granted' : 'denied', ad_personalization: 'denied'});
     capture('analytics'); capture('ads');
     window.dataLayer.push({event: 'rp_consent_update', analytics_consent: consent.analytics, ads_consent: consent.ads});
-    loadGtm(); pageView();
+    loadGtm(); loadDirectTag(); pageView();
   }
   function deleteMeasurementCookies() {
     // Best-effort removal of first-party Google cookies when choices are withdrawn.
@@ -179,6 +216,7 @@
         const data = JSON.parse(receipt.textContent);
         // The server consumes this receipt once. A reload or query parameter cannot recreate it.
         track('generate_lead', {lead_id: data.lead_id, cta_type: data.intent});
+        sendEnquiryConversion(data);
       } catch (_) { /* Invalid receipts never count as conversions. */ }
     }
   }

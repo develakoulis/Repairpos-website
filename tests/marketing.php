@@ -1,11 +1,20 @@
 <?php
 $dir = sys_get_temp_dir() . '/repairpos-test-' . bin2hex(random_bytes(6));
 mkdir($dir, 0700); putenv('REPAIRPOS_DB_PATH=' . $dir . '/leads.sqlite');
+putenv('REPAIRPOS_ADS_ID='); putenv('REPAIRPOS_ADS_LABEL='); putenv('REPAIRPOS_GTM_ID=');
 require_once __DIR__ . '/../includes/marketing.php';
 $checks = 0;
 function check($condition, $description) { global $checks; if (!$condition) throw new RuntimeException($description); $checks++; }
 function rejects($callback, $description) { try { $callback(); } catch (InvalidArgumentException $e) { check(true, $description); return; } check(false, $description); }
 try {
+    check(rp_tracking_config()['adsId'] === '', 'No invented Ads identifier');
+    putenv('REPAIRPOS_GTM_ID=GTM-TEST');
+    check(rp_tracking_config()['trackingMode'] === 'gtm', 'Existing GTM remains the route when direct Ads is not configured');
+    putenv('REPAIRPOS_ADS_ID=AW-123456789'); putenv('REPAIRPOS_ADS_LABEL=test_label');
+    check(rp_tracking_config()['trackingMode'] === 'direct', 'Direct Ads bypasses GTM');
+    putenv('REPAIRPOS_ADS_LABEL=bad/label');
+    check(rp_tracking_config()['adsLabel'] === '' && rp_tracking_config()['trackingMode'] === 'direct', 'Incomplete direct setup never falls back to duplicate GTM tags');
+    putenv('REPAIRPOS_ADS_ID='); putenv('REPAIRPOS_ADS_LABEL='); putenv('REPAIRPOS_GTM_ID=');
     $yes = ['v' => 1, 'at' => time(), 'analytics' => true, 'ads' => true];
     $no = ['v' => 1, 'at' => time(), 'analytics' => false, 'ads' => false];
     check(!rp_consent('junk')['analytics'], 'Malformed consent is denied');
@@ -53,6 +62,10 @@ try {
     $rows = rp_offline_rows($leads, $events);
     check(count($rows) >= 2 && count($rows) <= 4, 'Eligible conversions export');
     check($rows[0][11] === '', 'Ordinary export has no email hash');
+    putenv('REPAIRPOS_ADS_ID=AW-123456789'); putenv('REPAIRPOS_ADS_LABEL=test_label');
+    $directRows = rp_offline_rows($leads, $events, true);
+    check(count($directRows) === 3 && !in_array('RepairPOS Enquiry', array_column($directRows, 2), true), 'Directly measured enquiries are excluded from offline exports');
+    putenv('REPAIRPOS_ADS_ID='); putenv('REPAIRPOS_ADS_LABEL=');
     $enhanced = rp_offline_rows($leads, $events, true);
     check($enhanced[0][11] === hash('sha256', 'testuser@gmail.com'), 'Enhanced email normalised and hashed separately');
     $leads[0]['consent'] = rp_json($no);

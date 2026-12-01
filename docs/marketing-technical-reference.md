@@ -1,5 +1,7 @@
 # RepairPOS measurement — technical reference
 
+**Current simple Ads setup:** start with [the short guide](google-ads-guide.md). Direct enquiry tracking needs only the real Ads ID and label in `includes/tracking-config.php`; the GTM and offline import sections below are optional earlier architecture. Database/email/retention settings still apply.
+
 For the plain-English checklist, start with [Setup and Google Ads](marketing-setup.md).
 
 This is local source work; nothing has been deployed or published to Google. Existing PHP pages, Bootstrap 5.2.3 and styles are retained. No new package manager, CRM, Ads API, calendar or billing integration is introduced.

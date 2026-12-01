@@ -34,7 +34,7 @@ with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
     env = os.environ.copy()
     env.update(REPAIRPOS_ENV='development', REPAIRPOS_DB_PATH=db_path,
                REPAIRPOS_ADMIN_PASSWORD_HASH=password_hash, REPAIRPOS_SMTP_PASSWORD='',
-               REPAIRPOS_GTM_ID='', REPAIRPOS_MAILER_PATH=str(Path(tmp) / 'missing'))
+               REPAIRPOS_GTM_ID='', REPAIRPOS_ADS_ID='', REPAIRPOS_ADS_LABEL='', REPAIRPOS_GA4_ID='', REPAIRPOS_MAILER_PATH=str(Path(tmp) / 'missing'))
     with socket.socket() as sock:
         sock.bind(('127.0.0.1', 0))
         port = sock.getsockname()[1]

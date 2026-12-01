@@ -25,7 +25,7 @@ function browser(options = {}) {
     addEventListener(type, fn) { listeners[type] = fn; },
     getElementById(id) { return elements[id] || null; }, querySelectorAll() { return []; }
   };
-  const window = {addEventListener(type, fn) { listeners['window:' + type] = fn; }, repairposConfig: {gtmId: 'GTM-TEST', pagePath: options.path || '/', attributionDays: 90}, dataLayer: []};
+  const window = {addEventListener(type, fn) { listeners['window:' + type] = fn; }, repairposConfig: {gtmId: 'GTM-TEST', pagePath: options.path || '/', attributionDays: 90, ...options.config}, dataLayer: []};
   const location = {origin: 'https://repairpos.co', hostname: 'repairpos.co', protocol: 'https:', search: options.search || '', reload() { reloads++; }};
   const localStorage = {
     getItem(key) { if (options.blockStorage) throw Error('blocked'); return storage.get(key) || null; },
@@ -92,4 +92,41 @@ otherTab.document.cookie = 'rp_consent=' + encodeURIComponent(JSON.stringify({v:
 otherTab.listeners['window:focus']();
 otherTab.window.RepairPOS.track('cta_click', {cta_type:'demo', cta_placement:'navigation'});
 check(otherTab.storage.size === 0 && otherTab.events('cta_click').length === 0 && otherTab.reloads === 1, 'A choice withdrawn in another tab is honoured before further events');
+// The simple route configures only consented destinations and uses no GTM container.
+const simpleConfig = {trackingMode: 'direct', adsId: 'AW-123456789', adsLabel: 'test_label', ga4Id: 'G-TEST'};
+const calls = (page, command, name) => page.window.dataLayer.filter(item => item[0] === command && (!name || item[1] === name));
+const simple = browser({config: simpleConfig});
+check(simple.appended.length === 0 && calls(simple, 'config').length === 0, 'Direct tag stays blocked before consent');
+simple.window.RepairPOS.setConsent(true, false);
+check(simple.appended.length === 1 && simple.appended[0].src.includes('/gtag/js?id=G-TEST'), 'Simple mode loads one direct Google tag');
+check(calls(simple, 'config').length === 1 && calls(simple, 'config')[0][1] === 'G-TEST', 'Analytics-only choice never configures Ads');
+check(calls(simple, 'event', 'page_view').length === 1 && calls(simple, 'config')[0][2].send_page_view === false, 'Direct GA4 uses just one explicit page view');
+simple.window.RepairPOS.setConsent(true, true);
+check(simple.appended.length === 1 && calls(simple, 'config', 'AW-123456789').length === 1, 'Later advertising choice adds Ads without loading a second script');
+simple.window.RepairPOS.track('generate_lead', {lead_id: id});
+simple.window.RepairPOS.track('cta_click', {cta_type:'demo', cta_placement:'navigation'});
+simple.form.submit();
+check(calls(simple, 'event', 'conversion').length === 0, 'Clicks, helper calls and submission attempts cannot send direct Ads conversions');
+const simpleReceipt = browser({config: simpleConfig, cookie: ads.cookie, receipt: {lead_id:id, intent:'demo'}});
+// ads.cookie was withdrawn above; the new receipt must remain unmeasured.
+check(calls(simpleReceipt, 'event', 'conversion').length === 0, 'Rejected consent suppresses direct Ads receipt');
+const adsCookie = 'rp_consent=' + encodeURIComponent(JSON.stringify({v:1, at:Math.floor(Date.now()/1000), analytics:false, ads:true}));
+const directReceipt = browser({config:simpleConfig, cookie:adsCookie, receipt:{lead_id:id, intent:'trial'}, search:'?email=private@example.com', referrer:'https://google.com/search?q=private'});
+const conversion = calls(directReceipt, 'event', 'conversion');
+check(conversion.length === 1 && conversion[0][2].send_to === 'AW-123456789/test_label' && conversion[0][2].transaction_id === id, 'One successful receipt sends the correct Ads action and deduplication ID');
+check(calls(directReceipt, 'config').length === 1 && calls(directReceipt, 'config')[0][1] === 'AW-123456789', 'Ads-only choice never configures GA4');
+check(!JSON.stringify(directReceipt.window.dataLayer).includes('private@example.com') && conversion[0][2].page_referrer === 'https://google.com', 'Direct events exclude personal queries and referrer paths');
+check(!directReceipt.appended.some(script => script.src.includes('/gtm.js')), 'Existing GTM ID cannot double-tag simple mode');
+directReceipt.listeners.DOMContentLoaded();
+check(calls(directReceipt, 'event', 'conversion').length === 1, 'Direct receipt is consumed once');
+directReceipt.window.RepairPOS.setConsent(false, false);
+directReceipt.window.RepairPOS.setConsent(false, true);
+check(calls(directReceipt, 'event', 'conversion').length === 1, 'Consent changes never replay a consumed receipt');
+check(calls(browser({config:simpleConfig, cookie:adsCookie, search:'?success=1'}), 'event', 'conversion').length === 0, 'A fake success URL has no direct conversion');
+const missingLabel = browser({config:{...simpleConfig, adsLabel:''}, cookie:adsCookie, receipt:{lead_id:id, intent:'demo'}});
+check(missingLabel.appended.length === 0 && calls(missingLabel, 'event', 'conversion').length === 0, 'Incomplete Ads IDs fail closed');
+const badId = browser({config:{...simpleConfig, adsId:'AW-1/script'}, cookie:adsCookie, receipt:{lead_id:id, intent:'demo'}});
+check(badId.appended.length === 0, 'Malformed Ads ID never becomes a script URL');
+const analyticsReceipt = browser({config:simpleConfig, cookie:analytics.cookie, receipt:{lead_id:id,intent:'enquiry'}});
+check(calls(analyticsReceipt, 'event', 'generate_lead').length === 1 && calls(analyticsReceipt, 'event', 'conversion').length === 0, 'Analytics consent alone cannot send an Ads conversion');
 console.log(`Passed ${checks} JavaScript checks.`);
