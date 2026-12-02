@@ -93,7 +93,7 @@ with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
             status, saved, _ = request('/send-contact.php', payload)
             check(status == 200 and 'rp-lead-receipt' in saved and 'received your enquiry' in saved, 'Successful commit generates receipt')
             check('Enquiry sent successfully' in saved and 'id="contactForm"' not in saved, 'Success replaces the form with a prominent confirmation')
-            check('also sent an acknowledgement' not in saved, 'Failed acknowledgement does not claim email was sent')
+            check('Confirmation email sent to' not in saved, 'Failed acknowledgement does not claim email was sent')
             check(conn.execute('select count(*) from leads').fetchone()[0] == 1, 'Exactly one saved lead')
             check(Path(db_path).stat().st_mode & 0o777 == 0o600, 'Database file is private')
             if automatic_db:

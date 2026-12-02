@@ -11432,10 +11432,13 @@ footer a:hover {
   scroll-margin-top: 110px;
 }
 
-.contact-result .alert-success h2,
-.contact-result .alert-success p,
-.contact-result .alert-success strong {
-  color: inherit;
+.contact-success {
+  min-height: 0;
+}
+
+.contact-success-email {
+  background: rgba(176,139,111,0.06);
+  border: 1px solid rgba(176,139,111,0.18);
 }
 
 .pricing-card {

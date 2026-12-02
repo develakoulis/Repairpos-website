@@ -49,8 +49,8 @@ try {
     check(strpos($acknowledgement, 'Auto-Submitted: auto-replied') !== false && strpos($acknowledgement, 'X-Auto-Response-Suppress: All') !== false, 'Automatic replies are identified to other mail systems');
     $ackParts = preg_split('/\r?\n\r?\n/', $acknowledgement, 2);
     $ackBody = base64_decode($ackParts[1], true);
-    check(strpos($ackBody, 'Product Specialist') !== false && strpos($ackBody, 'Repair Management Software') !== false && strpos($ackBody, 'https://www.repairpos.co') !== false, 'Acknowledgement includes the supplied RepairPOS signature');
-    check(strpos($ackBody, '&lt;script&gt;test&lt;/script&gt;') !== false && strpos($ackBody, '<script>') === false, 'Acknowledgement escapes the recipient name');
+    check(strpos($ackBody, 'Product Specialist') === false && strpos($ackBody, 'Repair Management Software') !== false && strpos($ackBody, 'https://www.repairpos.co') !== false, 'Acknowledgement uses a simple RepairPOS signature without a job title');
+    check(strpos($acknowledgement, 'Content-Type: text/plain; charset=UTF-8') !== false && strpos($ackBody, '<html') === false && strpos($ackBody, '<table') === false, 'Acknowledgement is a genuine plain-text email without a layout container');
     check(strpos($ackBody, 'please arrange a demo') === false, 'Acknowledgement does not repeat submitted message content');
     unlink($capture);
     deliver($lead['id'], $dir, true);

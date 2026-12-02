@@ -1,11 +1,11 @@
 <?php
-function rp_deliver_email($to, $subject, $body, $replyTo, $automatic = false) {
+function rp_deliver_email($to, $subject, $body, $replyTo, $automatic = false, $plainText = false) {
     if (!filter_var($to, FILTER_VALIDATE_EMAIL) || !filter_var($replyTo, FILTER_VALIDATE_EMAIL)) throw new RuntimeException('Invalid email address.');
     $transport = rp_env('MAIL_TRANSPORT', rp_env('SMTP_USER') !== '' || rp_env('SMTP_PASSWORD') !== '' ? 'smtp' : 'mail');
     if ($transport === 'mail') {
         $from = rp_env('MAIL_FROM', 'hello@repairpos.co');
         if (!filter_var($from, FILTER_VALIDATE_EMAIL)) throw new RuntimeException('Invalid sender address.');
-        $headers = ['From' => 'RepairPOS <' . $from . '>', 'Reply-To' => $replyTo, 'MIME-Version' => '1.0', 'Content-Type' => 'text/html; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
+        $headers = ['From' => 'RepairPOS <' . $from . '>', 'Reply-To' => $replyTo, 'MIME-Version' => '1.0', 'Content-Type' => ($plainText ? 'text/plain' : 'text/html') . '; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
         if ($automatic) { $headers['Auto-Submitted'] = 'auto-replied'; $headers['X-Auto-Response-Suppress'] = 'All'; }
         if (!mail($to, $subject, chunk_split(base64_encode($body)), $headers, '-f' . escapeshellarg($from))) throw new RuntimeException('Local mail delivery failed.');
     } elseif ($transport === 'smtp') {
@@ -24,8 +24,8 @@ function rp_deliver_email($to, $subject, $body, $replyTo, $automatic = false) {
         $mail->setFrom(rp_env('SMTP_FROM', rp_env('SMTP_USER')), 'RepairPOS');
         $mail->addAddress($to); $mail->addReplyTo($replyTo);
         if ($automatic) { $mail->addCustomHeader('Auto-Submitted', 'auto-replied'); $mail->addCustomHeader('X-Auto-Response-Suppress', 'All'); }
-        $mail->isHTML(true); $mail->Subject = $subject; $mail->Body = $body;
-        $mail->AltBody = html_entity_decode(strip_tags(preg_replace('~</(?:p|tr|h[1-6])>~i', "\n", $body)), ENT_QUOTES, 'UTF-8');
+        $mail->isHTML(!$plainText); $mail->Subject = $subject; $mail->Body = $body;
+        $mail->AltBody = $plainText ? '' : html_entity_decode(strip_tags(preg_replace('~</(?:p|tr|h[1-6])>~i', "\n", $body)), ENT_QUOTES, 'UTF-8');
         $mail->send();
     } else { throw new RuntimeException('Unknown mail transport.'); }
 }
@@ -42,17 +42,12 @@ function rp_notify($id) {
     rp_db()->prepare('UPDATE leads SET notification_status = ? WHERE id = ?')->execute([$status, $id]);
 }
 function rp_email_signature() {
-    return '<table role="presentation" cellpadding="0" cellspacing="0" style="font-family:Arial,Helvetica,sans-serif;border-top:1px solid #e5e7eb;margin-top:28px;width:100%;max-width:480px">'
-        . '<tr><td style="padding-top:24px;font-size:36px;line-height:1.2;font-weight:700;letter-spacing:-1px;color:#111111">Repair<span style="color:#2860ed">POS</span></td></tr>'
-        . '<tr><td style="padding-top:10px;font-size:16px;line-height:1.5;color:#777777">Repair Management Software</td></tr>'
-        . '<tr><td style="padding-top:12px;padding-bottom:24px;font-size:18px;line-height:1.4;font-weight:700;color:#111111">Product Specialist</td></tr>'
-        . '<tr><td style="border-top:1px solid #e5e7eb;padding-top:16px;font-size:16px;line-height:1.5"><a href="mailto:hello@repairpos.co" style="color:#2860ed;text-decoration:none">hello@repairpos.co</a><br><a href="https://www.repairpos.co" style="color:#2860ed;text-decoration:none">www.repairpos.co</a></td></tr></table>';
+    return "RepairPOS\nRepair Management Software\n\nhello@repairpos.co\nhttps://www.repairpos.co";
 }
 function rp_acknowledgement_body($lead) {
-    return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:24px;background:#ffffff;color:#222222;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6"><div style="max-width:600px;margin:0 auto">'
-        . '<h1 style="font-size:24px;line-height:1.3;margin:0 0 24px">We’ve received your enquiry</h1>'
-        . '<p>Hi ' . rp_escape($lead['name']) . ',</p><p>Thank you for contacting RepairPOS. Your enquiry has been received, and our team will review your message and get back to you.</p>'
-        . '<p>If you have anything to add, simply reply to this email.</p>' . rp_email_signature() . '</div></body></html>';
+    return 'Hi ' . rp_text($lead['name'], 120) . ",\n\n"
+        . "Thank you for contacting RepairPOS. We’ve received your enquiry and will get back to you.\n\n"
+        . "If you have anything to add, simply reply to this email.\n\n" . rp_email_signature() . "\n";
 }
 function rp_acknowledge($id) {
     $lead = rp_lead($id);
@@ -68,7 +63,7 @@ function rp_acknowledge($id) {
     }
     $status = 'failed';
     try {
-        rp_deliver_email($lead['email'], 'We have received your RepairPOS enquiry', rp_acknowledgement_body($lead), rp_env('NOTIFY_EMAIL', 'hello@repairpos.co'), true);
+        rp_deliver_email($lead['email'], 'We have received your RepairPOS enquiry', rp_acknowledgement_body($lead), rp_env('NOTIFY_EMAIL', 'hello@repairpos.co'), true, true);
         $status = 'sent';
     } catch (Throwable $e) { error_log('RepairPOS acknowledgement failed; inspect private configuration. Lead: ' . $id); }
     $db->prepare('UPDATE lead_acknowledgements SET status = ?, updated_at = ? WHERE lead_id = ?')->execute([$status, rp_now(), $id]);

@@ -26,6 +26,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
 
 <main class="flex-shrink-0">
 
+  <?php if (!$success): ?>
   <header class="contact-banner">
     <div class="container px-4 px-lg-5">
       <div class="contact-banner-content">
@@ -39,25 +40,33 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
       </div>
     </div>
   </header>
+  <?php endif; ?>
 
   <section class="contact-section">
     <div class="container px-4 px-lg-5">
-      <div class="row g-4 align-items-stretch">
+      <div class="row g-4 <?= $success ? 'justify-content-center' : 'align-items-stretch' ?>">
 
-        <div class="col-lg-7">
-          <div class="pricing-card contact-form-card h-100 contact-result" id="contact-result">
+        <div class="<?= $success ? 'col-lg-8 col-xl-7' : 'col-lg-7' ?>">
+          <div class="pricing-card contact-form-card contact-result <?= $success ? 'contact-success' : 'h-100' ?>" id="contact-result">
             <?php if ($success): ?>
-              <div class="alert alert-success p-4 mb-4" role="status" tabindex="-1">
-                <i class="bi bi-check-circle-fill display-5 d-block mb-3" aria-hidden="true"></i>
-                <h2 class="h3 fw-bold mb-3">Enquiry sent successfully</h2>
-                <p>Thanks — we’ve received your enquiry. Our team will review your message and get back to you.</p>
+              <div role="status" tabindex="-1">
+                <div class="feature-icon mb-4" aria-hidden="true"><i class="bi bi-check-lg"></i></div>
+                <h2 class="fs-3 fw-bold mb-3 text-white">Enquiry sent successfully</h2>
+                <p class="mb-4">Thanks — we’ve received your enquiry and will be in touch.</p>
                 <?php if (!empty($confirmation['acknowledged'])): ?>
-                  <p class="mb-0">We’ve also sent an acknowledgement to <strong class="text-break"><?= rp_escape($confirmation['email']) ?></strong>. If you don’t see it, please check your Spam or Junk folder.</p>
+                  <div class="contact-success-email rounded-3 p-3 mb-4">
+                    <p class="small mb-1">Confirmation email sent to</p>
+                    <strong class="d-block text-white text-break mb-2"><?= rp_escape($confirmation['email']) ?></strong>
+                    <p class="small mb-0">If it hasn’t arrived, check your Spam or Junk folder.</p>
+                  </div>
                 <?php else: ?>
-                  <p class="mb-0">Your enquiry is saved. If you need to add anything, email <a class="alert-link" href="mailto:hello@repairpos.co">hello@repairpos.co</a>.</p>
+                  <p class="mb-4">Your enquiry is saved. If you need to add anything, email <a href="mailto:hello@repairpos.co">hello@repairpos.co</a>.</p>
                 <?php endif; ?>
               </div>
-              <a class="btn btn-outline-light" href="/contact?intent=enquiry#contact-result">Send another enquiry</a>
+              <div class="d-flex flex-wrap gap-3 align-items-center">
+                <a class="btn btn-primary" href="/">Back to home</a>
+                <a class="btn btn-outline-light" href="/contact?intent=enquiry#contact-result">Send another enquiry</a>
+              </div>
               <?php if ($receipt): ?><script type="application/json" id="rp-lead-receipt"><?= json_encode($receipt, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script><?php endif; ?>
             <?php else: ?>
             <div class="mb-4">
@@ -128,6 +137,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
           </div>
         </div>
 
+        <?php if (!$success): ?>
         <div class="col-lg-5">
           <div class="pricing-card contact-side-card h-100">
             <div class="feature-side-header">
@@ -162,6 +172,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
             </div>
           </div>
         </div>
+        <?php endif; ?>
 
       </div>
     </div>
