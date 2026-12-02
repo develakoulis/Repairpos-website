@@ -15,7 +15,7 @@ Your developer/hosting provider needs to:
 - Back up the live website.
 - The site automatically creates `../repairpos-private/leads.sqlite` beside the deployed website folder (on this cPanel account: `/home/develako/repairpos-private/leads.sqlite`). Ensure PHP can create/write that private folder and PDO SQLite is enabled. Set `REPAIRPOS_DB_PATH` only to override this location or keep an existing database.
 - Set the staff login for `/admin-leads`.
-- Restore PHPMailer and set the enquiry notification email details using a replacement SMTP credential.
+- Check enquiry delivery to `hello@repairpos.co`. The default uses cPanel's local mail service; SMTP remains available when its account settings and PHPMailer are configured.
 - Run `php scripts/leads.php init` with those private settings loaded.
 - Finish the privacy notice with the operator's details.
 - Schedule daily retention cleanup and private backups.

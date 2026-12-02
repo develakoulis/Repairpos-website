@@ -43,7 +43,7 @@ with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
     db_path = str(Path(tmp) / ('repairpos-private/leads.sqlite' if automatic_db else 'leads.sqlite'))
     password_hash = subprocess.check_output([php, '-r', 'echo password_hash("local-test-password", PASSWORD_DEFAULT);'], text=True)
     env = os.environ.copy()
-    env.update(REPAIRPOS_ENV='development', REPAIRPOS_DB_PATH=db_path,
+    env.update(REPAIRPOS_ENV='development', REPAIRPOS_DB_PATH=db_path, REPAIRPOS_MAIL_TRANSPORT='smtp',
                REPAIRPOS_ADMIN_PASSWORD_HASH=password_hash, REPAIRPOS_SMTP_PASSWORD='',
                REPAIRPOS_GTM_ID='', REPAIRPOS_ADS_ID='', REPAIRPOS_ADS_LABEL='', REPAIRPOS_GA4_ID='', REPAIRPOS_MAILER_PATH=str(Path(tmp) / 'missing'))
     if automatic_db:

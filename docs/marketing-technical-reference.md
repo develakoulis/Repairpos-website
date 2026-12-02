@@ -31,7 +31,9 @@ Set these environment values in the hosting control panel / PHP-FPM pool / priva
 | `REPAIRPOS_ADMIN_PASSWORD_HASH` | Result of PHP `password_hash` for a strong, unique password |
 | `REPAIRPOS_GTM_ID` | Production `GTM-…` container; absent means no Google tags load |
 | `REPAIRPOS_HTTPS` | Leave unset with direct HTTPS; set `1` only when a trusted reverse proxy enforces HTTPS and the origin is private |
-| `REPAIRPOS_MAILER_PATH` | Directory containing the existing PHPMailer.php, SMTP.php and Exception.php; defaults to `pos/PHPMailer` in this website |
+| `REPAIRPOS_MAIL_TRANSPORT` | Optional `mail` or `smtp`. Defaults to cPanel/PHP local mail when no SMTP account is configured, otherwise SMTP. |
+| `REPAIRPOS_MAIL_FROM` | Local mail sender (default hello@repairpos.co). Verify the host permits this domain and that SPF/DKIM and routing are correct. |
+| `REPAIRPOS_MAILER_PATH` | SMTP only: directory containing PHPMailer.php, SMTP.php and Exception.php; defaults to `pos/PHPMailer` in this website |
 | `REPAIRPOS_SMTP_HOST` | SMTP host (default smtp.gmail.com) |
 | `REPAIRPOS_SMTP_USER`, `REPAIRPOS_SMTP_PASSWORD` | SMTP account and NEW credential |
 | `REPAIRPOS_SMTP_FROM` | Authorised sender, defaults to SMTP user |
@@ -49,7 +51,7 @@ php -r 'echo password_hash(stream_get_contents(STDIN), PASSWORD_DEFAULT), PHP_EO
 
 Rotate the SMTP credential previously embedded in the handler at its email provider. Removing it from current code does not revoke it or remove Git history. Existing public mail/smtp log downloads remain blocked; privately remove old diagnostic files after any required investigation. New code never logs contact details, mail bodies, SMTP dialogue or passwords. It logs only a generic failure and opaque lead ID.
 
-PHPMailer is absent from this checkout. Restore the existing library on the host or configure its installed path. Lead saving works without SMTP; notification failures are shown in the staff list and can be retried. No enquiry is discarded because email delivery failed.
+Local mail delivery uses PHP's configured sendmail service and does not require PHPMailer or SMTP credentials. A `sent` status means the transport accepted the message, not that it reached the inbox; check the host's delivery log and the destination mailbox. For SMTP, restore PHPMailer (absent from this checkout) or configure its installed path and account settings. Lead saving works independently of email; notification failures are shown in the staff list and can be retried. No enquiry is discarded because email delivery failed.
 
 With private environment configuration loaded:
 

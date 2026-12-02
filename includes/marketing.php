@@ -222,25 +222,38 @@ function rp_notify($id) {
     if (!$lead || $lead['notification_status'] === 'sent') return;
     $status = 'failed';
     try {
-        $path = rp_env('MAILER_PATH', __DIR__ . '/../pos/PHPMailer');
-        foreach (['PHPMailer', 'SMTP', 'Exception'] as $file) {
-            if (!is_file($path . '/' . $file . '.php')) throw new RuntimeException('Mailer unavailable.');
-            require_once $path . '/' . $file . '.php';
-        }
-        if (rp_env('SMTP_PASSWORD') === '' || rp_env('SMTP_USER') === '') throw new RuntimeException('SMTP not configured.');
-        $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
-        $mail->SMTPDebug = 0;
-        $mail->isSMTP(); $mail->Host = rp_env('SMTP_HOST', 'smtp.gmail.com'); $mail->SMTPAuth = true;
-        $mail->Username = rp_env('SMTP_USER'); $mail->Password = rp_env('SMTP_PASSWORD');
-        $mail->SMTPSecure = rp_env('SMTP_SECURITY', 'ssl'); $mail->Port = (int)rp_env('SMTP_PORT', '465');
-        $mail->CharSet = 'UTF-8';
-        $mail->setFrom(rp_env('SMTP_FROM', rp_env('SMTP_USER')), 'RepairPOS');
-        $mail->addAddress(rp_env('NOTIFY_EMAIL', 'hello@repairpos.co'));
-        $mail->addReplyTo($lead['email'], $lead['name']);
-        $mail->isHTML(true); $mail->Subject = 'New RepairPOS Enquiry from ' . $lead['business'];
+        $to = rp_env('NOTIFY_EMAIL', 'hello@repairpos.co');
+        if (!filter_var($to, FILTER_VALIDATE_EMAIL) || !filter_var($lead['email'], FILTER_VALIDATE_EMAIL)) throw new RuntimeException('Invalid notification address.');
         $body = '<h2>New RepairPOS enquiry</h2>';
         foreach (['id', 'intent', 'name', 'business', 'email', 'phone', 'industry', 'message'] as $key) $body .= '<p><strong>' . ucfirst($key) . ':</strong> ' . nl2br(rp_escape($lead[$key])) . '</p>';
-        $mail->Body = $body; $mail->AltBody = strip_tags(str_replace('</p>', "\n", $body)); $mail->send(); $status = 'sent';
+        // cPanel provides local mail delivery without separate SMTP credentials or PHPMailer.
+        // An explicitly configured SMTP account keeps using the existing SMTP transport.
+        $transport = rp_env('MAIL_TRANSPORT', rp_env('SMTP_USER') !== '' || rp_env('SMTP_PASSWORD') !== '' ? 'smtp' : 'mail');
+        if ($transport === 'mail') {
+            $from = rp_env('MAIL_FROM', 'hello@repairpos.co');
+            if (!filter_var($from, FILTER_VALIDATE_EMAIL)) throw new RuntimeException('Invalid sender address.');
+            $headers = ['From' => 'RepairPOS <' . $from . '>', 'Reply-To' => $lead['email'], 'MIME-Version' => '1.0', 'Content-Type' => 'text/html; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
+            if (!mail($to, 'New RepairPOS enquiry', chunk_split(base64_encode($body)), $headers, '-f' . escapeshellarg($from))) throw new RuntimeException('Local mail delivery failed.');
+        } elseif ($transport === 'smtp') {
+            $path = rp_env('MAILER_PATH', __DIR__ . '/../pos/PHPMailer');
+            foreach (['PHPMailer', 'SMTP', 'Exception'] as $file) {
+                if (!is_file($path . '/' . $file . '.php')) throw new RuntimeException('Mailer unavailable.');
+                require_once $path . '/' . $file . '.php';
+            }
+            if (rp_env('SMTP_PASSWORD') === '' || rp_env('SMTP_USER') === '') throw new RuntimeException('SMTP not configured.');
+            $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
+            $mail->SMTPDebug = 0;
+            $mail->isSMTP(); $mail->Host = rp_env('SMTP_HOST', 'smtp.gmail.com'); $mail->SMTPAuth = true;
+            $mail->Username = rp_env('SMTP_USER'); $mail->Password = rp_env('SMTP_PASSWORD');
+            $mail->SMTPSecure = rp_env('SMTP_SECURITY', 'ssl'); $mail->Port = (int)rp_env('SMTP_PORT', '465');
+            $mail->CharSet = 'UTF-8';
+            $mail->setFrom(rp_env('SMTP_FROM', rp_env('SMTP_USER')), 'RepairPOS');
+            $mail->addAddress($to);
+            $mail->addReplyTo($lead['email'], $lead['name']);
+            $mail->isHTML(true); $mail->Subject = 'New RepairPOS Enquiry from ' . $lead['business'];
+            $mail->Body = $body; $mail->AltBody = strip_tags(str_replace('</p>', "\n", $body)); $mail->send();
+        } else { throw new RuntimeException('Unknown mail transport.'); }
+        $status = 'sent';
     } catch (Throwable $e) { error_log('RepairPOS notification failed; inspect private configuration. Lead: ' . $id); }
     rp_db()->prepare('UPDATE leads SET notification_status = ? WHERE id = ?')->execute([$status, $id]);
 }
