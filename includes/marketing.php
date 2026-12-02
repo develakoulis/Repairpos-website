@@ -39,10 +39,15 @@ function rp_csrf() {
 function rp_check_csrf($token) {
     return is_string($token) && hash_equals(rp_csrf(), $token);
 }
+function rp_db_path() {
+    $path = rp_env('DB_PATH');
+    // cPanel deploys into public_html; keep runtime data beside it, never inside it.
+    return $path !== '' ? $path : dirname(__DIR__, 2) . '/repairpos-private/leads.sqlite';
+}
 function rp_db() {
     static $db;
     if ($db) return $db;
-    $path = rp_env('DB_PATH');
+    $path = rp_db_path();
     if ($path === '' || $path[0] !== '/') throw new RuntimeException('Set an absolute REPAIRPOS_DB_PATH outside the public web directory.');
     $oldMask = umask(0077);
     try {

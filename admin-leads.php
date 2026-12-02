@@ -5,7 +5,7 @@ $pageTitle = 'Leads | RepairPOS'; $pageDescription = 'Private lead management';
 header('X-Robots-Tag: noindex, nofollow'); header('X-Frame-Options: DENY'); header('Referrer-Policy: no-referrer'); header('X-Content-Type-Options: nosniff');
 rp_session();
 $error = ''; $notice = '';
-$configured = rp_env('ADMIN_PASSWORD_HASH') !== '' && rp_env('DB_PATH') !== '';
+$configured = rp_env('ADMIN_PASSWORD_HASH') !== '';
 if (rp_env('ENV', 'production') === 'production' && !rp_https()) { http_response_code(403); exit('Use HTTPS to access lead management.'); }
 if (!$configured) { http_response_code(503); $error = 'Lead management is not configured. See the private deployment instructions.'; }
 $authenticated = $configured && !empty($_SESSION['admin']) && ($_SESSION['admin_last'] ?? 0) > time() - 1800;

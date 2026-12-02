@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import socket
 import sqlite3
 import subprocess
@@ -29,12 +30,30 @@ def fields(html):
     return dict(re.findall(r'name="(csrf|submission_key)" value="([a-f0-9]+)"', html))
 
 with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
-    db_path = str(Path(tmp) / 'leads.sqlite')
+    automatic_db = '--default-db' in sys.argv[2:]
+    if automatic_db:
+        # Mirror cPanel's layout and exercise a deployment with no DB environment value.
+        deployed_root = Path(tmp) / 'public_html'
+        deployed_root.mkdir()
+        for directory in ['includes', 'migrations', 'partials', 'scripts', 'tests']:
+            shutil.copytree(root / directory, deployed_root / directory)
+        for page in root.glob('*.php'):
+            shutil.copy2(page, deployed_root / page.name)
+        root = deployed_root
+    db_path = str(Path(tmp) / ('repairpos-private/leads.sqlite' if automatic_db else 'leads.sqlite'))
     password_hash = subprocess.check_output([php, '-r', 'echo password_hash("local-test-password", PASSWORD_DEFAULT);'], text=True)
     env = os.environ.copy()
     env.update(REPAIRPOS_ENV='development', REPAIRPOS_DB_PATH=db_path,
                REPAIRPOS_ADMIN_PASSWORD_HASH=password_hash, REPAIRPOS_SMTP_PASSWORD='',
                REPAIRPOS_GTM_ID='', REPAIRPOS_ADS_ID='', REPAIRPOS_ADS_LABEL='', REPAIRPOS_GA4_ID='', REPAIRPOS_MAILER_PATH=str(Path(tmp) / 'missing'))
+    if automatic_db:
+        env.pop('REPAIRPOS_DB_PATH', None)
+        public_default = subprocess.run([
+            php, '-d', 'pcre.jit=0', '-r',
+            '$_SERVER["DOCUMENT_ROOT"] = $argv[1]; require "includes/marketing.php"; rp_db();', tmp
+        ], cwd=root, env=env, capture_output=True)
+        check(public_default.returncode != 0 and not Path(db_path).exists(),
+              'Automatic storage fails closed when a broader document root would expose it')
     with socket.socket() as sock:
         sock.bind(('127.0.0.1', 0))
         port = sock.getsockname()[1]
@@ -74,6 +93,9 @@ with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
             status, saved, _ = request('/send-contact.php', payload)
             check(status == 200 and 'rp-lead-receipt' in saved and 'received your enquiry' in saved, 'Successful commit generates receipt')
             check(conn.execute('select count(*) from leads').fetchone()[0] == 1, 'Exactly one saved lead')
+            check(Path(db_path).stat().st_mode & 0o777 == 0o600, 'Database file is private')
+            if automatic_db:
+                check(Path(db_path).parent.stat().st_mode & 0o777 == 0o700, 'Automatic database directory is private')
             check(conn.execute('select notification_status from leads').fetchone()[0] == 'failed', 'SMTP failure preserves lead')
             check(conn.execute('select attribution from leads').fetchone()[0] == '[]', 'No consent means no saved marketing attribution')
             check('rp-lead-receipt' not in request('/contact')[1], 'Reload consumes receipt')

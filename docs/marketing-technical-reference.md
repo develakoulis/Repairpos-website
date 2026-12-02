@@ -19,14 +19,14 @@ This is local source work; nothing has been deployed or published to Google. Exi
 
 ## Server configuration (required before deploying)
 
-Use PHP 8.1+ with PDO SQLite, Apache rewrite support and working PHP sessions. SQLite is suitable for this small single-server enquiry workload; use a local disk, not NFS or replicated web servers. Back up before upgrading. The application fails closed if the database is unconfigured: no enquiry is falsely reported as saved.
+Use PHP 8.1+ with PDO SQLite, Apache rewrite support and working PHP sessions. SQLite is suitable for this small single-server enquiry workload; use a local disk, not NFS or replicated web servers. Back up before upgrading. Without a `REPAIRPOS_DB_PATH` override, the application creates `repairpos-private/leads.sqlite` beside the website folder, with an owner-only directory and database. With the current cPanel deployment this is `/home/develako/repairpos-private/leads.sqlite`. PHP must be able to create/write that location. Existing explicit database paths retain priority; set one before deployment if leads already exist elsewhere. Paths inside the application or document root are still rejected, including via symlinks; an inaccessible or unsafe location fails closed.
 
 Set these environment values in the hosting control panel / PHP-FPM pool / private server configuration. Do not put secrets in public files or commit them. PHP must receive the variables; PHP-FPM can strip inherited environment values.
 
 | Variable | Value |
 |---|---|
 | `REPAIRPOS_ENV` | `production` (default); `development` only on your local server |
-| `REPAIRPOS_DB_PATH` | Absolute private path, e.g. `/home/ACCOUNT/repairpos-private/leads.sqlite`, outside public_html and any served directory |
+| `REPAIRPOS_DB_PATH` | Optional override: absolute private path outside public_html and any served directory. Defaults to `../repairpos-private/leads.sqlite` relative to the website folder. Required for local installs nested beneath a broader public document root. |
 | `REPAIRPOS_ADMIN_USER` | Staff username (default `admin`) |
 | `REPAIRPOS_ADMIN_PASSWORD_HASH` | Result of PHP `password_hash` for a strong, unique password |
 | `REPAIRPOS_GTM_ID` | Production `GTM-…` container; absent means no Google tags load |
