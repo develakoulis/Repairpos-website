@@ -16,6 +16,8 @@ try {
         $_SESSION['last_contact'] = time();
         $_SESSION['lead_receipt'] = ['lead_id' => $result['id'], 'intent' => $_POST['intent']];
         rp_notify($result['id']);
+        $acknowledged = rp_acknowledge($result['id']);
+        $_SESSION['contact_confirmation'] = ['email' => rp_lead($result['id'])['email'], 'acknowledged' => $acknowledged];
     }
     $_SESSION['contact_success'] = true;
 } catch (InvalidArgumentException $e) { $_SESSION['contact_error'] = $e->getMessage();
@@ -23,4 +25,4 @@ try {
     error_log('RepairPOS lead submission failed; check private database configuration.');
     $_SESSION['contact_error'] = 'We could not save your enquiry. Please try again or email hello@repairpos.co.';
 }
-header('Location: /contact', true, 303);
+header('Location: /contact#contact-result', true, 303);

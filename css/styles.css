@@ -11428,6 +11428,16 @@ footer a:hover {
   padding: 4.5rem 0 5rem;
 }
 
+.contact-result {
+  scroll-margin-top: 110px;
+}
+
+.contact-result .alert-success h2,
+.contact-result .alert-success p,
+.contact-result .alert-success strong {
+  color: inherit;
+}
+
 .pricing-card {
   padding: 2rem;
 }

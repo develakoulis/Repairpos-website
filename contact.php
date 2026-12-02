@@ -8,7 +8,8 @@ $_SESSION['contact_tokens'] = array_slice($_SESSION['contact_tokens'], -10, null
 $success = !empty($_SESSION['contact_success']);
 $error = $_SESSION['contact_error'] ?? '';
 $receipt = $_SESSION['lead_receipt'] ?? null;
-unset($_SESSION['contact_success'], $_SESSION['contact_error'], $_SESSION['lead_receipt']);
+$confirmation = $_SESSION['contact_confirmation'] ?? [];
+unset($_SESSION['contact_success'], $_SESSION['contact_error'], $_SESSION['lead_receipt'], $_SESSION['contact_confirmation']);
 $intent = is_string($_GET['intent'] ?? null) && isset(rp_intents()[$_GET['intent']]) ? $_GET['intent'] : 'demo';
 $pageTitle = "Contact RepairPOS | Book a Demo";
 $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS and job management software for repair shops.";
@@ -44,7 +45,21 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
       <div class="row g-4 align-items-stretch">
 
         <div class="col-lg-7">
-          <div class="pricing-card contact-form-card h-100">
+          <div class="pricing-card contact-form-card h-100 contact-result" id="contact-result">
+            <?php if ($success): ?>
+              <div class="alert alert-success p-4 mb-4" role="status" tabindex="-1">
+                <i class="bi bi-check-circle-fill display-5 d-block mb-3" aria-hidden="true"></i>
+                <h2 class="h3 fw-bold mb-3">Enquiry sent successfully</h2>
+                <p>Thanks — we’ve received your enquiry. Our team will review your message and get back to you.</p>
+                <?php if (!empty($confirmation['acknowledged'])): ?>
+                  <p class="mb-0">We’ve also sent an acknowledgement to <strong class="text-break"><?= rp_escape($confirmation['email']) ?></strong>. If you don’t see it, please check your Spam or Junk folder.</p>
+                <?php else: ?>
+                  <p class="mb-0">Your enquiry is saved. If you need to add anything, email <a class="alert-link" href="mailto:hello@repairpos.co">hello@repairpos.co</a>.</p>
+                <?php endif; ?>
+              </div>
+              <a class="btn btn-outline-light" href="/contact?intent=enquiry#contact-result">Send another enquiry</a>
+              <?php if ($receipt): ?><script type="application/json" id="rp-lead-receipt"><?= json_encode($receipt, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script><?php endif; ?>
+            <?php else: ?>
             <div class="mb-4">
               <h2 class="fw-bold mb-2 text-white">Contact RepairPOS</h2>
               <p class="text-muted-custom mb-0">
@@ -58,9 +73,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
                 <input type="hidden" name="submission_key" value="<?= rp_escape($token) ?>">
                 <input type="hidden" name="attribution" value="{}">
                 <div class="d-none" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-                <?php if ($success): ?><div class="alert alert-success">Thanks — we’ve received your enquiry. We’ll be in touch to arrange the next step.</div><?php endif; ?>
                 <?php if ($error !== ''): ?><div class="alert alert-danger"><?= rp_escape($error) ?></div><?php endif; ?>
-                <?php if ($receipt): ?><script type="application/json" id="rp-lead-receipt"><?= json_encode($receipt, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script><?php endif; ?>
                   <div class="row g-3">
                 <div class="col-12">
                   <label class="form-label" for="intent">How can we help?</label>
@@ -111,6 +124,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
 
               </div>
             </form>
+            <?php endif; ?>
           </div>
         </div>
 

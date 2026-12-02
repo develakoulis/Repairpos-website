@@ -22,5 +22,9 @@ CREATE TABLE IF NOT EXISTS stage_history (
     stage TEXT NOT NULL, occurred_at TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS login_attempts (bucket TEXT NOT NULL, occurred_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS lead_acknowledgements (
+    lead_id TEXT PRIMARY KEY REFERENCES leads(id) ON DELETE CASCADE,
+    status TEXT NOT NULL DEFAULT 'pending', updated_at TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS login_bucket ON login_attempts(bucket, occurred_at);
 CREATE INDEX IF NOT EXISTS leads_created ON leads(created_at);

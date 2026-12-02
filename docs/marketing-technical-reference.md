@@ -10,7 +10,8 @@ This is local source work; nothing has been deployed or published to Google. Exi
 
 - `includes/marketing.php`: private database, validation, attribution sanitisation, notifications, milestones and export helpers.
 - `migrations/001_leads.sql`: idempotent SQLite schema for leads, unique milestones, stage history and temporary login throttling. Applied by the init command and on first database use. No existing database is changed.
-- `send-contact.php`, `contact.php`: CSRF, honeypot, session cooldown, idempotent submission, durable lead and single-use success receipt.
+- `send-contact.php`, `contact.php`: CSRF, honeypot, session cooldown, idempotent submission, durable lead and single-use success receipt. Successful submission scrolls to a prominent confirmation and replaces the form.
+- `includes/enquiry-emails.php`: shared mail transport, team notifications and a signed acknowledgement to the enquirer. `lead_acknowledgements` records acknowledgement delivery separately; claims prevent duplicate sends on retries. Email acknowledgement failures do not discard saved enquiries or claim an email was sent. The existing idempotent schema creates the acknowledgement table automatically for existing installations; it is removed with its lead during deletion/retention.
 - `admin-leads.php`: one authenticated staff page, manual stages, filters, counts, original-source MRR and CSV exports. No marketing scripts run here.
 - `js/marketing.js`, `partials/head.php`, `partials/consent.php`, `partials/footer.php`, `privacy.php`: consent and shared tracking; the previous direct GA4 tag is removed.
 - Homepage, pricing, industry template and other public CTAs: explicit intent and placement. Trial buttons request a trial; no self-service signup is implied.
