@@ -17,6 +17,8 @@ try {
     putenv('REPAIRPOS_ADS_ID='); putenv('REPAIRPOS_ADS_LABEL='); putenv('REPAIRPOS_GTM_ID=');
     $yes = ['v' => 1, 'at' => time(), 'analytics' => true, 'ads' => true];
     $no = ['v' => 1, 'at' => time(), 'analytics' => false, 'ads' => false];
+    check(rp_consent('')['analytics'] && !rp_consent('')['ads'], 'New visitors use analytics without opting in to advertising');
+    check(!rp_consent(rp_json($no))['analytics'], 'Saved analytics opt-outs take priority over the default');
     check(!rp_consent('junk')['analytics'], 'Malformed consent is denied');
     check(!rp_consent(rp_json(array_merge($yes, ['at' => time() - 181 * 86400])))['ads'], 'Expired choices are denied');
     check(rp_consent(rp_json($yes))['analytics'], 'Current explicit choice is accepted');

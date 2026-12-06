@@ -1,0 +1,29 @@
+phone
+phones
+iphone
+iphones
+smartphone
+smartphones
+cellphone
+cellphones
+"cell phone"
+"cell phones"
+"mobile repair"
+"mobile repairing"
+"mobile shop"
+"cellular repair"
+handset
+handsets
+samsung
+android
+"screen repair"
+"screen replacement"
+"pos hardware repair"
+"pos terminal repair"
+"point of sale equipment repair"
+"epos system repair"
+"pos maintenance"
+"near me"
+"free download"
+cracked
+pirated

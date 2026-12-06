@@ -12431,7 +12431,5 @@ footer a:hover {
 .about-workshop-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
 
 /* Marketing preferences and the lightweight lead table use the existing palette. */
-.rp-consent { position: fixed; bottom: 0; left: 0; right: 0; z-index: 1080; max-height: 80vh; overflow-y: auto; background: var(--rp-bg, #111); color: var(--rp-text, #fff); border-top: 1px solid var(--rp-border, #555); box-shadow: 0 -4px 24px #0008; }
-.rp-consent[hidden] { display: none; }
 .rp-leads-table { color: var(--rp-text, #fff); min-width: 760px; }
 .rp-leads-table td, .rp-leads-table th { border-color: var(--rp-border, #555); }

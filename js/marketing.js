@@ -1,4 +1,4 @@
-/* RepairPOS measurement: no tags or attribution storage before relevant consent. */
+/* RepairPOS measurement: analytics by default; saved preferences take priority. */
 (function () {
   'use strict';
   const config = window.repairposConfig || {};
@@ -15,12 +15,14 @@
   function readConsent() {
     try {
       const part = document.cookie.split('; ').find(item => item.startsWith('rp_consent='));
+      if (!part) return {v: version, analytics: true, ads: false};
       const choice = JSON.parse(decodeURIComponent(part ? part.slice(11) : '{}'));
       if (choice.v === version && choice.at > now() - 180 * 86400 && choice.at <= now() + 300) return {v: version, at: choice.at, analytics: choice.analytics === true, ads: choice.ads === true};
     } catch (_) { /* Malformed or blocked storage means no consent. */ }
     return {v: version, analytics: false, ads: false};
   }
   let consent = readConsent();
+  let unsavedChoice = false;
   let loaded = false;
   let pageSent = false;
   let started = false;
@@ -163,17 +165,25 @@
     });
   }
   function setConsent(analytics, ads) {
-    const withdrawn = (consent.analytics && !analytics) || (consent.ads && !ads);
+    const previous = consent;
     consent = {v: version, at: now(), analytics: Boolean(analytics), ads: Boolean(ads)};
     document.cookie = 'rp_consent=' + encodeURIComponent(JSON.stringify(consent)) + '; Path=/; Max-Age=15552000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
     // If cookies are blocked, do not persist marketing attribution either.
-    if (!readConsent().at) consent = {v: version, analytics: false, ads: false};
+    const saved = readConsent();
+    unsavedChoice = !saved.at || saved.analytics !== consent.analytics || saved.ads !== consent.ads;
+    if (unsavedChoice) consent = {v: version, analytics: false, ads: false};
+    const withdrawn = (previous.analytics && !consent.analytics) || (previous.ads && !consent.ads);
     apply(); deleteMeasurementCookies();
-    const banner = document.getElementById('rp-consent'); if (banner) banner.hidden = true;
-    // Unload previously loaded third-party scripts after a withdrawal.
-    if (withdrawn) location.reload();
+    const analyticsInput = document.getElementById('rp-analytics'); const adsInput = document.getElementById('rp-ads');
+    if (analyticsInput) analyticsInput.checked = consent.analytics;
+    if (adsInput) adsInput.checked = consent.ads;
+    const status = document.getElementById('rp-preferences-status');
+    if (status) status.textContent = unsavedChoice ? 'Your browser could not save these preferences.' : 'Your preferences have been saved.';
+    // Reload only when the saved choice can restore the withdrawal on the next page.
+    if (withdrawn && !unsavedChoice) location.reload();
   }
   function refreshConsent() {
+    if (unsavedChoice) return;
     const current = readConsent();
     if (current.analytics === consent.analytics && current.ads === consent.ads) return;
     const withdrawn = (consent.analytics && !current.analytics) || (consent.ads && !current.ads);
@@ -187,14 +197,9 @@
   apply();
   window.RepairPOS = Object.freeze({track, setConsent});
   function ready() {
-    const banner = document.getElementById('rp-consent');
     const analytics = document.getElementById('rp-analytics'); const ads = document.getElementById('rp-ads');
-    function show() {
-      if (!banner) return;
-      analytics.checked = consent.analytics; ads.checked = consent.ads; banner.hidden = false;
-    }
-    if (!consent.at) show();
-    document.querySelectorAll('[data-cookie-settings]').forEach(button => button.addEventListener('click', show));
+    if (analytics) analytics.checked = consent.analytics;
+    if (ads) ads.checked = consent.ads;
     document.getElementById('rp-reject')?.addEventListener('click', () => setConsent(false, false));
     document.getElementById('rp-accept')?.addEventListener('click', () => setConsent(true, true));
     document.getElementById('rp-save')?.addEventListener('click', () => setConsent(analytics.checked, ads.checked));

@@ -81,7 +81,9 @@ function rp_decode($value) {
     return is_array($data) ? $data : [];
 }
 function rp_consent($cookie = null) {
-    $data = rp_decode($cookie ?? ($_COOKIE['rp_consent'] ?? ''));
+    $cookie = $cookie ?? ($_COOKIE['rp_consent'] ?? '');
+    if ($cookie === '') return ['v' => 1, 'analytics' => true, 'ads' => false, 'at' => null];
+    $data = rp_decode($cookie);
     $valid = ($data['v'] ?? null) === 1 && is_numeric($data['at'] ?? null) && $data['at'] > time() - 180 * 86400 && $data['at'] <= time() + 300;
     return ['v' => 1, 'analytics' => $valid && ($data['analytics'] ?? false) === true, 'ads' => $valid && ($data['ads'] ?? false) === true, 'at' => $valid ? (int)$data['at'] : null];
 }

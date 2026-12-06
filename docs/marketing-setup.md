@@ -2,11 +2,11 @@
 
 The simple version tracks **successful enquiries directly in Google Ads**. There is one conversion action. Enquiry tracking does not need Tag Manager or regular CSV uploads.
 
-## 1. Get the Google Ads snippet
+## 1. Current Google Ads setup
 
-Create one website conversion named **RepairPOS Enquiry**, using the manual code option. Choose **Primary**, **Count: One**, and **no conversion value**. Copy its event snippet and paste it into this Codex chat so I can add the correct IDs.
+**RepairPOS | UK Repair Software** was created on 2 December 2026 and is **Paused**, with a £5 average daily budget, UK presence targeting, 18 phrase-match software keywords and 29 campaign exclusions. No ads are running. The website conversion **RepairPOS Enquiry** is configured as **Primary**, **Count: One**, and **no conversion value**. Auto-tagging is on; the separate Google-hosted lead-form action is secondary.
 
-The [short Google Ads guide](google-ads-guide.md) explains where to find it. No Google account has been configured yet, and the Ads IDs in the website are still blank.
+The verified destination `AW-18609159161/C5HQCMb638MdEPn3xKlF` is installed locally, on the live website and in the hosting deployment checkout. The [short Google Ads guide](google-ads-guide.md) records the tracking setup. The [opportunity report](marketing-opportunities.md) contains Search Console and Analytics findings, validation and remaining launch checks.
 
 ## 2. Prepare the live hosting
 
@@ -22,15 +22,15 @@ Your developer/hosting provider needs to:
 
 These are the existing form's server requirements. They still apply with simple tracking. The [technical reference](marketing-technical-reference.md#server-configuration-required-before-deploying) contains the exact database, staff and email settings. Its GTM/offline-import sections describe the optional older route, not a requirement for this simple setup.
 
-## 3. Upload and test
+## 3. Verify before enabling
 
-After the real Ads identifiers and server settings are ready, upload the website to your hosting. Test that an enquiry saves, its notification arrives, and you can see it at **https://repairpos.co/admin-leads**.
+The production identifiers are deployed. Consent gating was checked in a clean browser: no Google tags before permission, both Analytics and Ads tags after permission, and neither after withdrawal/reload. The live tracking script matches the tested local version. Local tests cover lead saving, validation, duplicate prevention and conversion receipts. The hosting deployment checkout and local configuration changes still need to be included in your normal Git commit workflow.
 
-Use Google Tag Assistant to verify that a successful enquiry sends one conversion with a transaction ID. Reject optional cookies and check that no Ads conversion fires. Also check validation errors and refresh/retry behaviour. Production advertising matching must be checked with genuine eligible ad traffic.
+Before enabling, use Google Tag Assistant to verify that a successful live enquiry sends one conversion with its transaction ID, its notification arrives and it appears at **https://repairpos.co/admin-leads**. Browser blockers can prevent delivery. Production advertising attribution needs genuine eligible ad traffic; no attributed conversion is claimed by the installation checks. The ad and keywords are still under Google review.
 
 ## 4. Select the goal in Google Ads
 
-Enable auto-tagging and choose **RepairPOS Enquiry** as the campaign's primary conversion goal. Do not also import that same enquiry from Analytics or CSV. Keep the campaign paused until the live form and tracking have been verified.
+Auto-tagging is enabled and **RepairPOS Enquiry** is the primary website goal. Do not also import that same enquiry from Analytics or CSV. Keep the campaign paused until you choose to launch after the remaining checks.
 
 ## 5. Use the lead list
 

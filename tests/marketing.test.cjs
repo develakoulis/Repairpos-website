@@ -37,9 +37,11 @@ function browser(options = {}) {
   return {window, storage, appended, document, form, hidden, elements, listeners, get cookie() { return cookies; }, get reloads() { return reloads; }, events(name) { return window.dataLayer.filter(e => e.event === 'rp_event' && (!name || e.event_name === name)); }};
 }
 const none = browser({search: '?utm_source=google&gclid=secret'});
-check(none.appended.length === 0 && none.storage.size === 0 && none.events().length === 0, 'No tags/storage/events before consent');
+check(none.appended.length === 1 && none.storage.has('rp_attribution') && !none.storage.has('rp_clicks') && none.events('page_view').length === 1, 'New visitors receive analytics without an Ads opt-in or banner');
 none.window.RepairPOS.setConsent(false, false);
-check(none.appended.length === 0 && none.storage.size === 0, 'Reject remains blocked');
+check(none.storage.size === 0 && none.reloads === 1, 'Reject clears default analytics and unloads the tag');
+const rejected = browser({cookie: none.cookie});
+check(rejected.appended.length === 0 && rejected.storage.size === 0 && rejected.events().length === 0, 'Saved opt-outs still prevent tracking on later visits');
 const analytics = browser({path: '/computer-repair-shop-software', search: '?utm_source=google&utm_campaign=repairs&gclid=secret&email=private@example.com', referrer: 'https://google.com/search?private=1'});
 analytics.window.RepairPOS.setConsent(true, false);
 check(analytics.appended.length === 1 && analytics.events('page_view').length === 1, 'One GTM load and one explicit page view after permission');
@@ -63,10 +65,10 @@ receipt.listeners.DOMContentLoaded();
 check(receipt.events('generate_lead').length === 1, 'Receipt consumed only once');
 const fake = browser({cookie: analytics.cookie, search: '?success=1'});
 check(fake.events('generate_lead').length === 0, 'Success query is never a conversion');
-const deniedReceipt = browser({receipt: {lead_id: id, intent: 'demo'}});
+const deniedReceipt = browser({cookie: none.cookie, receipt: {lead_id: id, intent: 'demo'}});
 deniedReceipt.window.RepairPOS.setConsent(true, true);
 check(deniedReceipt.events('generate_lead').length === 0, 'Unconsented receipt is not replayed after acceptance');
-const ads = browser({search: '?gclid=realTest&gbraid=testBraid&wbraid=testWeb'});
+const ads = browser({cookie: none.cookie, search: '?gclid=realTest&gbraid=testBraid&wbraid=testWeb'});
 ads.window.RepairPOS.setConsent(false, true);
 check(ads.storage.has('rp_clicks') && !ads.storage.has('rp_attribution') && ads.events('page_view').length === 0, 'Ads-only is separate from analytics');
 const choice = JSON.parse(decodeURIComponent(ads.cookie.split('=')[1]));
@@ -78,7 +80,10 @@ check(update[2].ad_personalization === 'denied', 'Personalisation always denied'
 ads.window.RepairPOS.setConsent(false, false);
 check(ads.storage.size === 0 && ads.reloads === 1, 'Withdrawal clears attribution and unloads tags');
 const blocked = browser({blockStorage: true}); blocked.window.RepairPOS.setConsent(true, true); blocked.form.submit();
-check(blocked.appended.length === 0 && blocked.storage.size === 0 && blocked.hidden.value === '{}', 'Blocked consent cookies fail closed');
+check(blocked.storage.size === 0 && blocked.hidden.value === '{}' && blocked.events('generate_lead').length === 0, 'A preference that cannot be saved stops further measurement and attribution');
+blocked.listeners['window:focus']();
+blocked.window.RepairPOS.track('cta_click', {cta_type:'demo', cta_placement:'navigation'});
+check(blocked.events('cta_click').length === 0 && blocked.reloads === 0, 'An unsaved rejection cannot be replaced by the default during this page visit');
 const staleStorage = new Map([['rp_attribution', JSON.stringify({first: {at: 1, landing_page: '/old'}})]]);
 const expired = browser({cookie: analytics.cookie, storage: staleStorage, path: '/contact'}); expired.form.submit();
 check(JSON.parse(expired.hidden.value).analytics.first.landing_page === '/contact', 'Expired attribution never persists');
@@ -96,7 +101,7 @@ check(otherTab.storage.size === 0 && otherTab.events('cta_click').length === 0 &
 const simpleConfig = {trackingMode: 'direct', adsId: 'AW-123456789', adsLabel: 'test_label', ga4Id: 'G-TEST'};
 const calls = (page, command, name) => page.window.dataLayer.filter(item => item[0] === command && (!name || item[1] === name));
 const simple = browser({config: simpleConfig});
-check(simple.appended.length === 0 && calls(simple, 'config').length === 0, 'Direct tag stays blocked before consent');
+check(simple.appended.length === 1 && calls(simple, 'config').length === 1 && calls(simple, 'config')[0][1] === 'G-TEST', 'Direct analytics starts without waiting for a banner; Ads stays off');
 simple.window.RepairPOS.setConsent(true, false);
 check(simple.appended.length === 1 && simple.appended[0].src.includes('/gtag/js?id=G-TEST'), 'Simple mode loads one direct Google tag');
 check(calls(simple, 'config').length === 1 && calls(simple, 'config')[0][1] === 'G-TEST', 'Analytics-only choice never configures Ads');

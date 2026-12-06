@@ -80,6 +80,9 @@ with tempfile.TemporaryDirectory(prefix='repairpos-http-') as tmp:
             check(status == 200 and fields(html), 'Form issues CSRF and submission key')
             check('no-store' in headers['Cache-Control'], 'Receipt pages cannot be cached')
             check('gtag/js' not in html and 'marketing.js' in html, 'Legacy GA4 tag removed')
+            check('id="rp-consent"' not in html and 'Your cookie choices' not in html and 'data-cookie-settings' not in html, 'Public pages have no cookie banner or dead settings button')
+            privacy = request('/privacy')[1]
+            check('id="cookie-settings"' in privacy and 'id="rp-save"' in privacy and 'Analytics runs by default' in privacy, 'Privacy page provides inline preferences and explains analytics defaults')
             check('rp-lead-receipt' not in request('/contact?success=1')[1], 'Fake success is not a receipt')
             payload = dict(fields(html), name='Test User', business='=TEST()', email='test@example.com', phone='', industry='Computer repair', message='Test enquiry', intent='demo', attribution='{}', website='')
             status, bad, _ = request('/send-contact.php', dict(payload, email='bad'))
