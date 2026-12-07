@@ -2,15 +2,30 @@ DirectoryIndex index.php
 
 RewriteEngine On
 
+# Measurement source, tools and private data are never public downloads.
+RewriteRule ^(?:includes|migrations|scripts|tests|docs)(?:/|$) - [F,L,NC]
+RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L]
+RewriteRule \.(?:sqlite(?:3)?|db)(?:-(?:wal|shm|journal))?$ - [F,L,NC]
+
+# Consolidate the legacy shoe repair page into the current industry page.
+RewriteRule ^shoe-repair-software(?:\.php)?/?$ https://repairpos.co/shoe-repair-shop-software [R=301,L]
+RewriteRule ^shoe-repair-shop-software/$ https://repairpos.co/shoe-repair-shop-software [R=301,L]
+
+# Use one public origin; leave localhost and other development hosts accessible.
+RewriteCond %{HTTP_HOST} ^(?:www\.)?repairpos\.co(?::[0-9]+)?$ [NC]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^repairpos\.co$ [NC]
+RewriteRule ^ https://repairpos.co%{REQUEST_URI} [R=301,L]
+
 # Diagnostic mail logs are private.
 RewriteRule ^(?:smtp-debug-log|mail-error-log)\.txt$ - [F,L,NC]
 
 # Do not rewrite form handler
 RewriteRule ^send-contact\.php$ - [L]
 
-# Redirect /index and /index.php to homepage
-RewriteRule ^index$ / [R=301,L]
-RewriteRule ^index\.php$ / [R=301,L]
+# Redirect directly requested index pages to their directory URL.
+RewriteCond %{THE_REQUEST} \s/+[^\s?]*index(?:\.php)?[\s?] [NC]
+RewriteRule ^(.*/)?index(?:\.php)?$ /$1 [R=301,L]
 
 # Remove .php from public page URLs, except send-contact.php
 RewriteCond %{THE_REQUEST} \s/([^\s]+)\.php[\s?] [NC]
