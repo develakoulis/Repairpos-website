@@ -9,7 +9,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
 <?php include 'partials/head.php'; ?>
 
-<body>
+<body class="home-page">
 
 <?php include 'partials/header.php'; ?>
 
@@ -29,7 +29,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
   </div>
 </header>
 
-<section class="feature-strip" id="features">
+<section class="feature-strip home-panel" id="features">
   <div class="container px-4 px-lg-5">
     <div class="row g-0">
       <div class="col-md-6 col-xl-3">
@@ -76,14 +76,14 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 </section>
 
 
-<section class="section-padding" id="product-preview">
+<section class="section-padding home-panel home-panel-alt" id="product-preview">
   <div class="container px-4 px-lg-5">
 
     <div class="section-title">
       <h2>Explore RepairPOS</h2>
 
       <p>
-        See the tools for managing orders, keeping customers updated, taking payments and understanding how your business is performing.
+        Explore repair tracking, customer updates, payments and business reports.
       </p>
     </div>
 
@@ -93,12 +93,12 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
     $carouselItemType = 'feature';
     $carouselShowNumbers = false;
     $previewPanels = [
-      ['Orders and workshop control', 'Check order statuses, due dates and item locations from the customer order list. See what is working, urgent, quoted or ready.', 'dashboard-table.jpg', '/item-tracking', 'Explore order tracking'],
-      ['Customer email and SMS', 'Tailor messages for bookings, quotes, work updates and collection. Keep the wording relevant to each stage of the customer’s order.', 'showcase/communications-journey.jpg', '/customer-updates', 'Explore customer communications'],
-      ['Sales and business reporting', 'Review sales trends, collected revenue, daily averages and order types across your chosen dates.', 'showcase/sales-reporting.jpg', '/reports', 'Explore reporting'],
-      ['Products, services and stock', 'Keep services, retail products and repair parts in one catalogue, with stock quantities, buying prices and selling prices.', 'products.webp', '/products-and-stock', 'Explore products and stock'],
-      ['Payments and balances', 'Record deposits and final payments, check outstanding balances and issue receipts from the customer order.', 'payment.webp', '/quotes-and-payments', 'Explore payments'],
-      ['Staff and workshop performance', 'Review finalised repair value by worker and department, with average repair values to help you understand completed workshop activity.', 'showcase/workshop-reporting.jpg', '/staff-and-workshop', 'Explore staff and workshop tools'],
+      ['Orders and workshop control', 'Check order statuses, due dates and item locations in one place.', 'dashboard-table.jpg', '/item-tracking', 'Explore order tracking'],
+      ['Customer email and SMS', 'Tailor messages for bookings, quotes, work updates and collection.', 'showcase/communications-journey.jpg', '/customer-updates', 'Explore customer communications'],
+      ['Sales and business reporting', 'Review sales trends, collected revenue and daily averages.', 'showcase/sales-reporting.jpg', '/reports', 'Explore reporting'],
+      ['Products, services and stock', 'Keep services, retail products and repair parts in one stock catalogue.', 'products.webp', '/products-and-stock', 'Explore products and stock'],
+      ['Payments and balances', 'Record deposits, collect balances and issue receipts from the order.', 'payment.webp', '/quotes-and-payments', 'Explore payments'],
+      ['Staff and workshop performance', 'Review completed repair value by worker and department.', 'showcase/workshop-reporting.jpg', '/staff-and-workshop', 'Explore staff and workshop tools'],
     ];
     include __DIR__ . '/partials/screenshot-carousel.php';
     ?>
@@ -106,12 +106,12 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
   </div>
 </section>
-<section class="section-padding" id="industries">
+<section class="section-padding home-panel" id="industries">
   <div class="container px-4 px-lg-5">
     <div class="section-title">
       <h2>Software for your repair business</h2>
       <p>
-        From shoe repairs and alterations to device repairs, RepairPOS records the items customers leave with you. Choose your trade to see examples of the work you handle.
+        Find software for your trade, from shoe repairs and alterations to electronics and specialist workshops.
       </p>
     </div>
 
@@ -259,7 +259,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
   </div>
 </section>
 
-<section class="section-padding pt-0" id="pricing">
+<section class="section-padding home-panel home-panel-alt" id="pricing">
 
   <div class="container px-4 px-lg-5">
 
@@ -277,7 +277,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         </h2>
 
         <p>
-          Start with repair tickets, customer records and payments on a monthly plan. Talk to us about setup for larger teams or more than one shop.
+          Start with repair tickets, customer records and payments on a monthly plan.
         </p>
 
         <div class="pricing-feature-grid">
@@ -338,14 +338,14 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
   </div>
 
 </section>
-<section class="pb-5">
+<section class="home-panel">
   <div class="container px-4 px-lg-5">
     <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
       <div class="d-flex align-items-start gap-3">
         <div class="feature-icon"><i class="bi bi-calendar-check"></i></div>
         <div>
           <h2>Book a RepairPOS demo</h2>
-          <p>See the repair booking, workshop and payment screens with us. Tell us what your shop needs to manage and we’ll show you the relevant tools.</p>
+          <p>See how RepairPOS handles the jobs your shop takes in.</p>
         </div>
       </div>
       <div class="d-flex flex-column flex-sm-row gap-3">

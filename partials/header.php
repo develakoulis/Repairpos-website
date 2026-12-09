@@ -54,7 +54,7 @@
           </a>
         </li>
 
-        <li class="nav-item">
+        <li class="nav-item d-none">
           <a class="nav-link" href="/how-it-works">
             How It Works
           </a>

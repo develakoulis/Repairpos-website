@@ -26,10 +26,10 @@ $pageDescription = "RepairPOS is a software company based in London and Melbourn
           <div class="col-12">
             <h2 class="h3 mb-4">Software tailored to your workshop</h2>
             <p>
-              RepairPOS is a software company based in London and Melbourne, Australia, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
+              Based in London and Melbourne, RepairPOS draws on repair shop experience to help workshops manage jobs, customers and payments.
             </p>
             <p class="mb-4">
-              We’re passionate about helping repair businesses simplify their day-to-day work without making technology feel overwhelming. Every workshop has its own routines and priorities, so we take time to understand yours and offer an experience tailored to the way you work. Our aim is to make technology feel approachable and useful in your day-to-day business.
+              We get to know your shop’s routines and tailor setup to the way your team works.
             </p>
             <div class="mb-4">
               <div class="fw-semibold">Damon</div>

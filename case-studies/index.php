@@ -116,7 +116,7 @@ $pageDescription = "Read how Evans uses RepairPOS for shoe, bag and leather repa
         </h1>
 
         <p>
-          Read how repair shops use RepairPOS to book customer jobs, track workshop repairs and manage payments. The Evans case study looks at shoe, bag and leather repairs.
+          See how repair shops use RepairPOS for bookings, workshop jobs and payments.
         </p>
 
       </div>
@@ -144,7 +144,7 @@ $pageDescription = "Read how Evans uses RepairPOS for shoe, bag and leather repa
               </h2>
 
               <p>
-                Evans has repaired shoes, bags and leather goods in Melbourne since 1956. Read how its team uses RepairPOS at the counter and in the workshop.
+                See how Evans manages shoe, bag and leather repairs with RepairPOS in Melbourne.
               </p>
 
               <div class="d-flex flex-wrap gap-2 mb-4">

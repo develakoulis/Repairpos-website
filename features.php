@@ -23,7 +23,7 @@ $pageDescription = "RepairPOS features for booking repairs, tracking items, taki
         <h1>Repair shop software features.</h1>
 
         <p>
-          Use RepairPOS to manage repair bookings, item tracking, customer records and payments. The features below cover work at the counter, on the bench and at collection.
+          Manage repair bookings, item tracking, customer records and payments with RepairPOS, from the counter to collection.
         </p>
       </div>
 
@@ -289,7 +289,7 @@ $pageDescription = "RepairPOS features for booking repairs, tracking items, taki
                 <h2>See the features your shop needs</h2>
 
                 <p class="mb-0">
-                  Tell us what you repair and how your team handles bookings, workshop jobs and collection. We’ll show you the relevant features and discuss setup for your shop.
+                  See the features that fit your shop’s bookings, repairs and payments.
                 </p>
               </div>
 

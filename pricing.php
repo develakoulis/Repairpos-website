@@ -21,7 +21,7 @@ $pageDescription = "RepairPOS plans start at $29 USD per month. Compare the Star
         <div class="eyebrow">Pricing</div>
         <h1 class="pricing-page-title">Repair shop software pricing.</h1>
         <p>
-          RepairPOS plans start at $29 USD a month for repair tickets, customer records and payments. Ask about custom pricing for larger teams, multiple shops or integrations.
+          Plans start at $29 USD a month, with custom pricing for larger teams, multiple shops and integrations.
         </p>
       </div>
 

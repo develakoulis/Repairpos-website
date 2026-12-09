@@ -72,7 +72,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
             <div class="mb-4">
               <h2 class="fw-bold mb-2 text-white">Contact RepairPOS</h2>
               <p class="text-muted-custom mb-0">
-                Send us your details. We’ll respond to your enquiry or arrange a suitable time for a walkthrough.
+          Get in touch to ask a question or arrange a walkthrough.
               </p>
             </div>
 
@@ -151,7 +151,7 @@ $pageDescription = "Contact RepairPOS to request a demo or a free trial of POS a
             </div>
 
             <p class="text-muted-custom mb-4">
-              A demo covers the jobs your team handles, from booking in an item to collecting payment. You can also ask about stock, customer updates and setup.
+              See bookings, repairs and payments in a demo tailored to your shop.
             </p>
 
             <ul class="check-list">

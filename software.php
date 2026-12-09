@@ -15,7 +15,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
       <div class="contact-banner-content">
         <div class="eyebrow mb-3">Software for your trade</div>
         <h1>Repair shop software by industry.</h1>
-        <p>Find the work your business handles. Explore item records, workshop instructions, quotes and collection workflows for your trade.</p>
+        <p>Find software for your trade, with repair records, workshop tracking and payments in one place.</p>
       </div>
       <nav class="how-flow-nav" aria-label="Industry groups">
         <ul class="how-flow-links list-unstyled justify-content-start mb-0">
@@ -35,7 +35,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
             <div class="col-md-6 col-xl-4">
               <div class="how-basic-card h-100 d-flex flex-column">
                 <h3><a href="/<?= $escape($page['file']) ?>"><?= $escape($page['name']) ?></a></h3>
-                <p><?= $escape($page['description']) ?></p>
+                <p><?= $escape($page['summary']) ?></p>
                 <a class="how-guide-link mt-auto mb-0" href="/<?= $escape($page['file']) ?>">Explore software<span class="visually-hidden"> for <?= $escape($page['name']) ?></span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
             </div>
@@ -47,7 +47,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
   <section class="pb-5">
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
-        <div><h2>Talk through your workshop</h2><p>Bring an example order and we’ll show you the relevant item, service and payment records in RepairPOS.</p></div>
+        <div><h2>Talk through your workshop</h2><p>See how RepairPOS handles the jobs your shop takes in.</p></div>
         <a class="btn btn-primary btn-lg flex-shrink-0" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="software_directory">Book a Demo</a>
       </div>
     </div>

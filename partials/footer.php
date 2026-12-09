@@ -12,7 +12,7 @@
 
       <div class="footer-links">
         <a href="/software">All Industries</a>
-        <a href="/how-it-works">How It Works</a>
+        <a class="d-none" href="/how-it-works">How It Works</a>
         <a href="/repairpos-guides">User Guides</a>
         <a href="/features">Features</a>
         <a href="/contact" data-cta-type="enquiry" data-cta-placement="footer">Contact</a>

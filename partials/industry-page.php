@@ -3,7 +3,6 @@ $industries = json_decode(file_get_contents(__DIR__ . '/industry-pages.json'), t
 $industry = $industries[$industryId];
 $pageTitle = $industry['title'];
 $pageDescription = $industry['description'];
-$hasAppScreenshots = true;
 $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 ?>
 <!DOCTYPE html>
@@ -24,22 +23,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding industry-example" aria-labelledby="industry-flow-title">
-    <div class="container px-4 px-lg-5">
-      <div class="section-title mb-4">
-        <h2 id="industry-flow-title"><?= $escape($industry['flowTitle']) ?></h2>
-        <p><?= $escape($industry['exampleIntro']) ?></p>
-      </div>
-      <?php
-      $carouselId = 'industry-panels';
-      $carouselLabel = $industry['name'] . ' example order, from booking to collection';
-      $previewPanels = $industry['sequence'];
-      include __DIR__ . '/screenshot-carousel.php';
-      ?>
-    </div>
-  </section>
-
-  <section class="section-padding pt-4" aria-labelledby="industry-features-title">
+  <section class="section-padding" aria-labelledby="industry-features-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="industry-features-title"><?= $escape($industry['featuresTitle']) ?></h2>
@@ -71,6 +55,5 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 </main>
 <?php include __DIR__ . '/footer.php'; ?>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="/js/screenshot-carousel.js"></script>
 </body>
 </html>

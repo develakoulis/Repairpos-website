@@ -3,47 +3,47 @@ $pageTitle = "How RepairPOS Works | Booking to Collection";
 $pageDescription = "See how RepairPOS handles repair bookings, item tracking, custom email and SMS communications, payments and collection.";
 
 $coreFeatures = [
-  ['Workshop orders and item locations', 'Manage open, urgent, quoted and completed orders, with separate item locations and workshop statuses visible from the customer order list.', 'dashboard-table.jpg', '/item-tracking', 'Order tracking guide'],
-  ['Email and SMS at every order stage', 'Tailor email and SMS wording for booking, quote review, work started, collection and finalisation. Keep each update relevant to its stage.', 'showcase/communications-journey.jpg', '/customer-updates', 'Customer communications guide'],
-  ['Custom quote and receipt emails', 'Edit itemised quotes, invoice and receipt emails with the customer’s repair details, prices, instructions and your shop’s own wording.', 'showcase/custom-quote-email.jpg', '/customer-updates', 'Custom email guide'],
-  ['Order history and message delivery', 'Follow bookings, quotes, work updates, collection messages and receipts in the order history, with channel and delivery records alongside the repair.', 'showcase/order-communications-history.jpg', '/customer-updates', 'Message history guide'],
-  ['Sales, payments and order types', 'Compare revenue trends and order types across chosen dates, with collected payments, daily averages and best sales days in the report.', 'showcase/sales-reporting.jpg', '/reports', 'Sales reporting guide'],
-  ['Staff and workshop reporting', 'Review finalised repair value by worker and department, alongside average repair values. See how the workshop’s completed work breaks down.', 'showcase/workshop-reporting.jpg', '/reports', 'Workshop reporting guide'],
+  ['Workshop orders and item locations', 'Check order statuses and item locations from the customer order list.', 'dashboard-table.jpg', '/item-tracking', 'Order tracking guide'],
+  ['Email and SMS at every order stage', 'Tailor email and SMS messages for each stage of the order.', 'showcase/communications-journey.jpg', '/customer-updates', 'Customer communications guide'],
+  ['Custom quote and receipt emails', 'Customise quote, invoice and receipt emails with your shop’s wording.', 'showcase/custom-quote-email.jpg', '/customer-updates', 'Custom email guide'],
+  ['Order history and message delivery', 'Review customer messages and delivery records in the order history.', 'showcase/order-communications-history.jpg', '/customer-updates', 'Message history guide'],
+  ['Sales, payments and order types', 'Compare sales trends, payments and daily averages across your chosen dates.', 'showcase/sales-reporting.jpg', '/reports', 'Sales reporting guide'],
+  ['Staff and workshop reporting', 'Review completed repair value by worker and department.', 'showcase/workshop-reporting.jpg', '/reports', 'Workshop reporting guide'],
 ];
 
 // Each overview step links to its corresponding user guide.
 $steps = [
   ['id'=>'create', 'label'=>'Book in', 'title'=>'Create a repair order',
-    'description'=>'Find the customer and list the items they’ve left. Add the repairs, parts, agreed price and finish date.',
+    'description'=>'Record the customer’s items, repairs, parts, agreed price and finish date.',
     'screen'=>'Customer, items & services', 'image'=>'create', 'width'=>1440, 'height'=>1472, 'link'=>'book-in', 'linkLabel'=>'Book in',
     'alt'=>'RepairPOS demo booking two separate items, black leather heels and a brown leather bag, onto one customer order'],
   ['id'=>'payment', 'label'=>'Quote & pay', 'title'=>'Take a deposit or payment',
-    'description'=>'Take a deposit or the full amount by cash or card. The order shows what’s been paid and what’s still owed.',
+    'description'=>'Take deposits or full payments by cash or card and track the balance.',
     'screen'=>'Deposits, payments & balances', 'image'=>'payment', 'width'=>1020, 'height'=>402, 'link'=>'quotes-and-payments', 'linkLabel'=>'Quotes and payments',
     'alt'=>'RepairPOS demo payment screen with card and cash choices, a $30 payment against a $110 repair total and $80 remaining'],
   ['id'=>'items', 'label'=>'Track each item', 'title'=>'Track individual items',
-    'description'=>'The heels can be ready while the bag still needs work. Each item has its own status, location and assigned repairs.',
+    'description'=>'Give each item its own repair status, location and assigned services.',
     'screen'=>'Individual item status & location', 'image'=>'items', 'width'=>1356, 'height'=>519, 'link'=>'item-tracking', 'linkLabel'=>'Item tracking',
     'alt'=>'Two items on one RepairPOS order: heels marked Ready on the Ready Shelf with Jamie assigned, and a bag marked Working in the Leather Workshop with Sam assigned'],
   ['id'=>'photos', 'label'=>'Item photos', 'title'=>'Add repair photos',
-    'description'=>'Photograph the item when it arrives and when the work is done. Keep both sets of photos with its condition notes.',
+    'description'=>'Keep arrival and completion photos with each item’s condition notes.',
     'screen'=>'Item photos & condition notes', 'image'=>'photos', 'width'=>1406, 'height'=>888, 'link'=>'repair-photos', 'linkLabel'=>'Repair photos',
     'alt'=>'Illustrative RepairPOS item photo preview showing before and after sole repairs and condition notes for black leather heels'],
   ['id'=>'communications', 'label'=>'Email & SMS', 'title'=>'Custom email and SMS communications',
-    'description'=>'Set the wording for booking confirmations, quotes, work-in-progress updates, collection messages and final receipts. Keep email and SMS communication specific to each stage of the customer’s order.',
+    'description'=>'Tailor booking confirmations, quotes, progress updates and collection messages for your shop.',
     'points'=>[
-      'Stage-specific email and SMS wording for bookings, quotes, work and collection.',
-      'Editable quote, invoice and receipt emails, plus individual SMS messages.',
-      'Message history and delivery feedback in the order’s activity.'
+      'Custom wording for each order stage.',
+      'Editable emails and individual SMS messages.',
+      'Message history and delivery feedback.'
     ],
     'screen'=>'Custom quote email · Sample order', 'image'=>'showcase/custom-quote-email', 'format'=>'jpg', 'width'=>1200, 'height'=>794, 'link'=>'customer-updates', 'linkLabel'=>'Email and SMS communications guide',
     'alt'=>'RepairPOS editable quote email for Alex with itemised sole and bag repairs, a $110 total and custom repair instructions'],
   ['id'=>'complete', 'label'=>'Ready for collection', 'title'=>'Complete the repair',
-    'description'=>'Check the work, record where the finished items are stored and send a collection message. Take any remaining payment at pickup.',
+    'description'=>'Check the finished work, record its location and send a collection message.',
     'screen'=>'Completion, storage & customer updates', 'image'=>'complete', 'width'=>940, 'height'=>849, 'link'=>'complete-repairs', 'linkLabel'=>'Complete the repair',
     'alt'=>'RepairPOS demo completion review with two finished repair items, their workers, storage A12 and SMS and email notification choices'],
   ['id'=>'collect', 'label'=>'Collect & finalise', 'title'=>'Collect and finalise',
-    'description'=>'Find the items, collect the balance and close the order. Print or email the receipt before handing everything back.',
+    'description'=>'Find the items, collect the balance and issue a receipt to close the order.',
     'screen'=>'Final payment & finalisation', 'image'=>'final-payment', 'width'=>1020, 'height'=>402, 'link'=>'collection-and-finalisation', 'linkLabel'=>'Collect and finalise',
     'alt'=>'RepairPOS demo final payment with $80 paid after a $30 deposit on a $110 order, leaving a zero outstanding balance before finalisation']
 ];
@@ -77,7 +77,7 @@ $basics = [
         <div class="col-lg-7">
           <div class="eyebrow">POS built for repair shops</div>
           <h1>How RepairPOS works</h1>
-          <p>Follow a repair from booking to collection. See how RepairPOS records each item, keeps the workshop notes together, manages payments and sends custom email and SMS messages to customers.</p>
+          <p>Follow a repair from booking to collection, with item records, workshop notes, payments and customer updates together in RepairPOS.</p>
           <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
             <a class="btn btn-primary" href="#workflow">See how it works</a>
             <a class="btn btn-outline-light" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="how_hero">Book a Demo</a>
@@ -104,7 +104,7 @@ $basics = [
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="core-features-title">Reporting, workshop control and customer communications</h2>
-        <p>Explore sales and staff reports, track workshop jobs, and tailor email and SMS messages for each stage of an order.</p>
+        <p>Track workshop jobs, review reports and tailor customer messages.</p>
       </div>
       <?php
       $carouselId = 'core-features-carousel';
@@ -162,7 +162,7 @@ $basics = [
           </div>
         </section>
       <?php endforeach; ?>
-      <p class="how-demo-note text-center mt-3 mb-0">Desktop demo previews use sample data. Repair photos are illustrative. Select any screen to see it full size.</p>
+      <p class="how-demo-note text-center mt-3 mb-0">Sample data and illustrative photos shown; select any screen to enlarge.</p>
     </div>
   </section>
 
@@ -170,7 +170,7 @@ $basics = [
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="basics-title">POS essentials</h2>
-        <p>Alongside repair tracking, RepairPOS includes customer records, stock, receipts and sales reports. These guides explain the tasks staff handle each day.</p>
+        <p>Manage customers, stock, receipts and reports alongside your repairs.</p>
       </div>
       <div class="row g-3">
         <?php foreach ($basics as $feature): ?>
@@ -190,7 +190,7 @@ $basics = [
   <section class="pb-5" aria-labelledby="demo-title">
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
-        <div><h2 id="demo-title">Book a RepairPOS walkthrough</h2><p>Bring a typical repair job and we’ll show you how to book it in, record the work and arrange collection. There’s time for questions about your shop’s setup.</p></div>
+        <div><h2 id="demo-title">Book a RepairPOS walkthrough</h2><p>See how RepairPOS handles bookings, workshop jobs and collection for your shop.</p></div>
         <a class="btn btn-primary" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="how_footer">Book a Demo</a>
       </div>
     </div>
