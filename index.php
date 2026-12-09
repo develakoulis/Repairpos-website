@@ -277,7 +277,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         </h2>
 
         <p>
-          Start with repair tickets, customer records and payments on a monthly plan.
+          Bring repair tickets, customer records, quotes and payments together on a monthly plan. Choose Starter for an independent shop, or talk to us about setup for larger teams, extra locations and integrations.
         </p>
 
         <div class="pricing-feature-grid">
@@ -324,7 +324,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         </h3>
 
         <p>
-          Get in touch to arrange a demo or ask about the free trial.
+          See the booking, workshop and payment screens with us using an example from your business. We’ll discuss your setup, answer questions and help you explore a free trial with your team.
         </p>
 
         <a class="btn btn-primary w-100" href="/contact?intent=demo" data-cta-type="demo" data-cta-placement="home_pricing">

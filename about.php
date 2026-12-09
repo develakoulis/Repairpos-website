@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "About RepairPOS | Repair Shop Experience";
-$pageDescription = "RepairPOS is a software company based in London and Melbourne, Australia, helping repair shops manage jobs, customers and payments.";
+$pageDescription = "RepairPOS is a software company based in London, helping repair shops manage jobs, customers and payments.";
 ?>
 
 <!DOCTYPE html>
@@ -31,10 +31,10 @@ $pageDescription = "RepairPOS is a software company based in London and Melbourn
           <div class="col-lg-7">
             <h2 class="h3 mb-4">Software tailored to your workshop</h2>
             <p>
-              RepairPOS is a software company based in London and Melbourne, Australia, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
+              RepairPOS is a software company based in London, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
             </p>
             <p class="mb-4">
-              We’re passionate about helping repair businesses simplify their day-to-day work without making technology feel overwhelming. Every workshop has its own routines and priorities, so we take time to understand yours and offer an experience tailored to the way you work. Our aim is to make technology feel approachable and useful in your day-to-day business.
+              We’re passionate about helping repair businesses simplify their day-to-day work without making technology feel overwhelming. Every workshop has its own routines and priorities, so we take time to understand yours and tailor the setup to the way your team works.
             </p>
             <div class="mb-4">
               <div class="fw-semibold">Damon</div>

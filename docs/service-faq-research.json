@@ -1,12 +1,19 @@
 {
   "researchedOn": "2026-12-09",
-  "scope": "Five original FAQs on each of the nine main industry and twenty niche service pages (145 total).",
+  "scope": "Five original buyer-focused FAQs on each of nine main and thirty niche service pages (195 total).",
   "editorialMethod": "Frame FAQs as commercial software-evaluation questions for prospective shop owners. Use the existing Search Console and Keyword Planner research, software category pages and trade context to identify relevant capabilities. Write original declarative answers using only RepairPOS functionality documented in the repository. External sources do not establish that RepairPOS has a competitor's features or a manufacturer's authorisation.",
   "questionFraming": "What can this repair system do for this trade? Questions address software suitability, job tracking, POS, stock, quotes, customer communications and distinctive industry requirements. Avoid how-to instructions, interface locations and intake checklists.",
   "answerFraming": "Explain the supported capability and its benefit in concise declarative language. Keep five unique questions per industry rather than replacing trade names in a single generic FAQ set.",
   "searchIntentEvidence": {
     "repositoryResearch": "docs/seo-content-strategy.md",
-    "observedThemes": ["shoe repair shop ticketing software", "dry cleaner EPOS", "bike shop management software", "electronics repair shop software", "POS system for camera repair", "power tool repair shop POS software"],
+    "observedThemes": [
+      "shoe repair shop ticketing software",
+      "dry cleaner EPOS",
+      "bike shop management software",
+      "electronics repair shop software",
+      "POS system for camera repair",
+      "power tool repair shop POS software"
+    ],
     "interpretation": "Use these as commercial topic themes, not proof of search volume for individual FAQ questions. Niche themes without measured demand remain editorial hypotheses."
   },
   "productEvidence": [
@@ -27,122 +34,241 @@
     {
       "title": "Evans: shoe, handbag and leather repairs",
       "url": "https://www.evans.com.au/",
-      "pages": ["shoe", "bag", "sneaker"],
+      "pages": [
+        "shoe",
+        "bag",
+        "sneaker"
+      ],
       "context": "Condition photos, inspection, agreed work and finished-item records."
     },
     {
       "title": "Evans: bag zip repairs",
       "url": "https://www.evans.com.au/handbag-repair/zip-repair/",
-      "pages": ["bag"],
+      "pages": [
+        "bag"
+      ],
       "context": "Original pullers, replacement hardware, stitching and matching instructions."
     },
     {
       "title": "Lightspeed: creating and completing work orders",
       "url": "https://retail-support.lightspeedhq.com/hc/en-us/articles/229131428-Creating-and-completing-work-orders",
-      "pages": ["bike"],
+      "pages": [
+        "bike"
+      ],
       "context": "Workshop work orders, repair labour and fitted parts."
     },
     {
       "title": "RepairShopr: repair business features",
       "url": "https://www.repairshopr.com/features",
-      "pages": ["computer", "phone", "electronics", "camera", "printer", "audio", "appliance", "power-tools"],
+      "pages": [
+        "computer",
+        "phone",
+        "electronics",
+        "camera",
+        "printer",
+        "audio",
+        "appliance",
+        "power-tools",
+        "consoles"
+      ],
       "context": "Research into equipment intake, diagnostic notes, separate repair tasks, estimates and collection workflows; product claims checked against local RepairPOS guides."
     },
     {
       "title": "RO App: watch store management software",
       "url": "https://roapp.io/management-software-for-watch-stores-20118/",
-      "pages": ["watch"],
+      "pages": [
+        "watch"
+      ],
       "context": "Watch services, parts and retail activity on work orders."
     },
     {
       "title": "GIA: Quality Assurance Benchmarks",
       "url": "https://www.gia.edu/quality-assurance-benchmark-intro",
-      "pages": ["jewellery"],
+      "pages": [
+        "jewellery"
+      ],
       "context": "Jewellery intake examination, ring sizing, finishing and repair instructions."
     },
     {
       "title": "RO App: clothing alterations software",
       "url": "https://roapp.io/clothing-alterations-software-20302/",
-      "pages": ["tailor", "dry-cleaning"],
+      "pages": [
+        "tailor",
+        "dry-cleaning"
+      ],
       "context": "Garment progress, alterations, materials and collection."
     },
     {
       "title": "David's Bridal: wedding dress alterations timeline",
       "url": "https://www.davidsbridal.com/content/wedding-planning/the-wedding-dress-alterations-timeline",
-      "pages": ["bridal", "tailor"],
+      "pages": [
+        "bridal",
+        "tailor"
+      ],
       "context": "Fitting measurements, shoe-dependent hem instructions and finish dates; no appointment-booking feature inferred."
     },
     {
       "title": "Fender: Stratocaster setup guide",
       "url": "https://support.fender.com/hc/en-us/articles/42584764005019-How-do-I-set-up-my-Stratocaster-guitar-properly",
-      "pages": ["instruments"],
+      "pages": [
+        "instruments",
+        "guitar"
+      ],
       "context": "Setup preferences, string choices and adjustment instructions."
     },
     {
       "title": "Breville: espresso machine water-flow support",
       "url": "https://www.breville.com/en-us/support/article/ka0QU000002koALYAY",
-      "pages": ["coffee"],
+      "pages": [
+        "coffee"
+      ],
       "context": "Specific brewing symptoms and the distinction between cleaning, descaling and fault investigation."
     },
     {
       "title": "Dyson: vacuum cleaner support",
       "url": "https://www.dyson.co.uk/support/vacuum-cleaners",
-      "pages": ["vacuum", "appliance"],
+      "pages": [
+        "vacuum",
+        "appliance"
+      ],
       "context": "Cleaner models, replacement components and supplied accessories."
     },
     {
       "title": "Brother: common sewing machine problems",
       "url": "https://sewingcraft.brother.eu/en/support/fixing-common-sewing-machine-problems",
-      "pages": ["sewing"],
+      "pages": [
+        "sewing"
+      ],
       "context": "Skipped stitches, tension, feeding, fabric and service findings."
     },
     {
       "title": "British Horological Institute: clock servicing skills",
       "url": "https://bhi.co.uk/wp-content/uploads/2025/04/DLC-Tech-L4-V3-revision-4.pdf",
-      "pages": ["clock"],
+      "pages": [
+        "clock"
+      ],
       "context": "Owner-reported timing symptoms, inspection notes and photographic findings."
     },
     {
       "title": "Briggs & Stratton: engine model identification",
       "url": "https://www.briggsandstratton.com/en-us/support/need-help/other-engines",
-      "pages": ["small-engine", "garden-machinery"],
+      "pages": [
+        "small-engine",
+        "garden-machinery"
+      ],
       "context": "Distinguishing equipment identification from engine model, type and code details."
     },
     {
       "title": "Wolff Industries: Twice as Sharp training topics",
       "url": "https://wolffindustries.com/products/twiceassharptrainingvideo",
-      "pages": ["sharpening"],
+      "pages": [
+        "sharpening"
+      ],
       "context": "Shear inspection, sharpening, repair, setting and tension as distinct workshop tasks."
     },
     {
       "title": "Wahl: clipper maintenance and parts identification",
       "url": "https://www.wahlpro.com/amfile/file/download/file/3357/product/5020/",
-      "pages": ["clipper"],
+      "pages": [
+        "clipper"
+      ],
       "context": "Clipper and blade identification, service symptoms and replacement components."
     },
     {
       "title": "Brother: machine error support",
       "url": "https://help.brother-usa.com/app/answers/detail/a_id/188886/~/machine-error",
-      "pages": ["printer"],
+      "pages": [
+        "printer"
+      ],
       "context": "Recording the displayed error separately from assessment findings."
     },
     {
       "title": "DJI: component return instructions",
       "url": "https://repair.dji.com/help/content?customId=en-us03400006866&documentType=artical&lang=en&paperDocType=paper&re=US&spaceId=34",
-      "pages": ["drone"],
+      "pages": [
+        "drone"
+      ],
       "context": "Aircraft, controller and accessory intake; no manufacturer approval or repair capability implied."
     },
     {
       "title": "Samsonite: spare parts FAQs",
       "url": "https://www.samsonite.co.uk/spare-parts/?contentAsset=faq_delivery_delivery-options&fdid=faq_repairs",
-      "pages": ["luggage"],
+      "pages": [
+        "luggage"
+      ],
       "context": "Product identification and separate wheel, handle and zip repairs."
     },
     {
       "title": "Pure Electric: scooter charging support and repair intake",
       "url": "https://support.pureelectric.com/en/articles/12809830-my-scooter-isn-t-charging",
-      "pages": ["scooter"],
+      "pages": [
+        "scooter"
+      ],
       "context": "Scooter model, serial details, charger, reported symptoms and intake photographs."
+    },
+    {
+      "title": "Racket Stringing Business Manager",
+      "url": "https://stringingmanager.com/",
+      "pages": [
+        "racket-stringing"
+      ],
+      "context": "Buyer intent around restring jobs, customer setup preferences, history and payments."
+    },
+    {
+      "title": "Felindre Innovations: reel servicing",
+      "url": "https://felindreinnovations.co.uk/reel-servicing/",
+      "pages": [
+        "fishing-tackle"
+      ],
+      "context": "Model-specific servicing, parts, fault descriptions and workshop intake."
+    },
+    {
+      "title": "Acorn Saddlery: repairs and alterations",
+      "url": "https://www.acornsaddlery.co.uk/repairs-alterations-service",
+      "pages": [
+        "saddlery"
+      ],
+      "context": "Stitching, leather alterations and replacement hardware."
+    },
+    {
+      "title": "Alpkit: repair station",
+      "url": "https://alpkit.com/pages/repair-station",
+      "pages": [
+        "outdoor-gear"
+      ],
+      "context": "Outdoor clothing and equipment, patching, zips and alterations."
+    },
+    {
+      "title": "TryStatus: furniture and upholstery",
+      "url": "https://www.trystatus.app/industries/furniture-upholstery",
+      "pages": [
+        "furniture"
+      ],
+      "context": "Workshop restoration, agreed materials, staged work and collection; competitor capabilities are not RepairPOS claims."
+    },
+    {
+      "title": "PisteLabs: ski workshop software",
+      "url": "https://www.pistelabs.com/",
+      "pages": [
+        "ski-snowboard"
+      ],
+      "context": "Buyer intent around service tickets, tuning workflows and customer communications; no specialist binding calculations or appointment features inferred."
+    },
+    {
+      "title": "Battersea Pen Home: pen repairs",
+      "url": "https://www.penhome.co.uk/pages/pen-repairs",
+      "pages": [
+        "pens"
+      ],
+      "context": "Pen models, nib work, servicing and components."
+    },
+    {
+      "title": "East Coast Binocular Repairs: repair services",
+      "url": "https://binocular-repair.co.uk/prices/",
+      "pages": [
+        "optics"
+      ],
+      "context": "Binocular and telescope assessment and repair; no manufacturer authorisation implied for RepairPOS."
     }
   ]
 }

@@ -217,6 +217,106 @@
         "assets/images/contact-banner.png"
       ],
       "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "racket-stringing",
+      "asset": "assets/images/industry-banners/racket-stringing-software.webp",
+      "page": "/racket-stringing-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service-page hero photograph, matching the reference ONLY for muted warm brown/charcoal palette and low-key natural light. Real contemporary working scene, understated texture, physically plausible equipment and hand anatomy, few props. Active craft and cropped adult hands on RIGHT HALF; LEFT HALF a dim quiet defocused continuation for white headline copy. No faces, laptops, logos, text, watermarks, cartoon rendering or elaborate decorative workshop. Do not add a screwdriver, brass lamp or clutter. An adult stringer with dark brown hands drawing a strand of string through a tennis racket mounted securely in an ordinary racket stringing machine at the right. Tight oblique view of the oval racket head, string grid and hands; cropped plain navy-shirt torso, no face. Minimal machine detail, authentic sports service space in soft focus and warm indoor light.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Hands stringing a racket"
+    },
+    {
+      "id": "fishing-tackle",
+      "asset": "assets/images/industry-banners/fishing-reel-repair-shop-software.webp",
+      "page": "/fishing-reel-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Asset: wide 2:1 hero background for RepairPOS. Reference image is a colour and lighting reference ONLY. Match muted warm brown and charcoal tones with soft amber highlights, low-key realistic photography and natural material texture. Create the DISTINCT contemporary workshop scene below. Subject on RIGHT HALF, LEFT HALF dim quiet softly blurred room for white website copy. Sparse, believable composition, normal object scale. No people, hands, faces, laptop, text, brands, watermarks, fantasy machines, decorative piles of props or cartoon/CGI treatment. Avoid copying the reference's lamp and bench setup exactly. One compact black and silver spinning fishing reel removed from its rod, resting naturally on a dark service mat on the right of a plain brown tackle workshop bench. Side-on close-up, one small precision screwdriver nearby, soft warm task light, softly blurred dark storage wall, no fishing hooks, line tangles or giant reel.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Equipment close-up"
+    },
+    {
+      "id": "saddlery",
+      "asset": "assets/images/industry-banners/saddlery-repair-shop-software.webp",
+      "page": "/saddlery-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service-page hero photograph, matching the reference ONLY for muted warm brown/charcoal palette and low-key natural light. Real contemporary working scene, understated texture, physically plausible equipment and hand anatomy, few props. Active craft and cropped adult hands on RIGHT HALF; LEFT HALF a dim quiet defocused continuation for white headline copy. No faces, laptops, logos, text, watermarks, cartoon rendering or elaborate decorative workshop. Do not add a screwdriver, brass lamp or clutter. A saddler's light-skinned hands making a simple hand stitch through a broad worn brown leather tack strap held in a wooden stitching clamp at the right. Cropped tan canvas apron and small section of workshop in soft shadow, naturally scaled needle and thread, one simple buckle further along the strap. Close intimate craft view with restrained warm light, no whole saddle or horse.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Hand stitching leather"
+    },
+    {
+      "id": "outdoor-gear",
+      "asset": "assets/images/industry-banners/outdoor-gear-repair-shop-software.webp",
+      "page": "/outdoor-gear-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Asset: wide 2:1 hero background for RepairPOS. Reference image is a colour and lighting reference ONLY. Match muted warm brown and charcoal tones with soft amber highlights, low-key realistic photography and natural material texture. Create the DISTINCT contemporary workshop scene below. Subject on RIGHT HALF, LEFT HALF dim quiet softly blurred room for white website copy. Sparse, believable composition, normal object scale. No people, hands, faces, laptop, text, brands, watermarks, fantasy machines, decorative piles of props or cartoon/CGI treatment. Avoid copying the reference's lamp and bench setup exactly. One muted olive outdoor jacket lying on the right side of a practical brown textile repair table, a small neat fabric repair patch and ordinary closed scissors alongside. Close horizontal view with the jacket sleeve and zip clearly recognisable, softly lit stitching texture, dim contemporary sewing studio background. No fake tent setup indoors.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Garment repair materials"
+    },
+    {
+      "id": "consoles",
+      "asset": "assets/images/industry-banners/game-console-repair-shop-software.webp",
+      "page": "/game-console-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Asset: wide 2:1 hero background for RepairPOS. Reference image is a colour and lighting reference ONLY. Match muted warm brown and charcoal tones with soft amber highlights, low-key realistic photography and natural material texture. Create the DISTINCT contemporary workshop scene below. Subject on RIGHT HALF, LEFT HALF dim quiet softly blurred room for white website copy. Sparse, believable composition, normal object scale. No people, hands, faces, laptop, text, brands, watermarks, fantasy machines, decorative piles of props or cartoon/CGI treatment. Avoid copying the reference's lamp and bench setup exactly. A simple black rectangular game console with one separate normal black game controller on a dark rubber service mat at the right of a modern electronics workbench. Three-quarter low angle, softly lit edges, warm brown worktop against a charcoal wall, compact realistic proportions. No screen, cables pile, lights, logos or exposed fantasy electronics.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Console and controller"
+    },
+    {
+      "id": "guitar",
+      "asset": "assets/images/industry-banners/guitar-repair-shop-software.webp",
+      "page": "/guitar-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service-page hero photograph, matching the reference ONLY for muted warm brown/charcoal palette and low-key natural light. Real contemporary working scene, understated texture, physically plausible equipment and hand anatomy, few props. Active craft and cropped adult hands on RIGHT HALF; LEFT HALF a dim quiet defocused continuation for white headline copy. No faces, laptops, logos, text, watermarks, cartoon rendering or elaborate decorative workshop. Do not add a screwdriver, brass lamp or clutter. A guitar technician's light-skinned hands gently adjusting a tuning peg while the other hand steadies the neck of a natural wood acoustic guitar resting in a padded neck cradle on the right. Close view down the neck toward the headstock, cropped blue denim shirt sleeves, no face. Soft warm sidelight, dim understated instrument workshop, no other tools or instruments.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Guitar tuning close-up"
+    },
+    {
+      "id": "furniture",
+      "asset": "assets/images/industry-banners/furniture-restoration-software.webp",
+      "page": "/furniture-restoration-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service-page hero photograph, matching the reference ONLY for muted warm brown/charcoal palette and low-key natural light. Real contemporary working scene, understated texture, physically plausible equipment and hand anatomy, few props. Active craft and cropped adult hands on RIGHT HALF; LEFT HALF a dim quiet defocused continuation for white headline copy. No faces, laptops, logos, text, watermarks, cartoon rendering or elaborate decorative workshop. Do not add a screwdriver, brass lamp or clutter. A furniture upholsterer with dark brown skin, sleeves rolled on a light neutral work shirt, smoothing a swatch of warm oatmeal fabric across the seat of a simple worn wooden chair. Chair stands normally on the floor at right, close waist-height view, fabric and wood are the clear subjects. Soft window light in a practical upholstery studio, no bench dominating the frame.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Upholstery work on a chair"
+    },
+    {
+      "id": "ski-snowboard",
+      "asset": "assets/images/industry-banners/ski-snowboard-service-software.webp",
+      "page": "/ski-snowboard-service-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service hero photo. Match reference ONLY for warm muted brown/charcoal palette and understated natural photographic lighting. Subject on RIGHT HALF, LEFT HALF quiet dim defocused room for website heading. Believable proportions, spare authentic setting, soft shadows, no faces, hands, laptop, screwdrivers, brass lamps, logos, text, watermarks, dust, powder or white shavings. Not CGI, not a staged antique workshop. A neat pair of plain modern dark skis leaning upright in a sturdy wooden storage rack on the right side of a ski service workshop. A single dark snowboard in the neighbouring slot. Wider environmental photograph showing equipment standing normally on the floor, muted brown walls and soft side-window light, simple recognisable shapes, no waxing activity or tools.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Equipment storage scene"
+    },
+    {
+      "id": "pens",
+      "asset": "assets/images/industry-banners/fountain-pen-repair-shop-software.webp",
+      "page": "/fountain-pen-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service-page hero photograph, matching the reference ONLY for muted warm brown/charcoal palette and low-key natural light. Real contemporary working scene, understated texture, physically plausible equipment and hand anatomy, few props. Active craft and cropped adult hands on RIGHT HALF; LEFT HALF a dim quiet defocused continuation for white headline copy. No faces, laptops, logos, text, watermarks, cartoon rendering or elaborate decorative workshop. Do not add a screwdriver, brass lamp or clutter. A pen repairer's light-skinned hands gently holding a single dark fountain pen near its nib over a folded neutral cloth. Intimate close-up with natural hands and a modest nib, simple brown working surface at right, only the pen's cap beside it. Warm soft light, quiet charcoal background, no oversized nib or complex tiny fantasy parts.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Pen servicing close-up"
+    },
+    {
+      "id": "optics",
+      "asset": "assets/images/industry-banners/binocular-telescope-repair-shop-software.webp",
+      "page": "/binocular-telescope-repair-shop-software",
+      "prompt": "Use case: photorealistic-natural. Wide 2:1 RepairPOS service hero photo. Match reference ONLY for warm muted brown/charcoal palette and understated natural photographic lighting. Subject on RIGHT HALF, LEFT HALF quiet dim defocused room for website heading. Believable proportions, spare authentic setting, soft shadows, no faces, hands, laptop, screwdrivers, brass lamps, logos, text, watermarks, dust, powder or white shavings. Not CGI, not a staged antique workshop. One compact contemporary dark grey spotting telescope standing securely on a simple three-legged tripod at the right of a quiet optical service room. Side profile showing the short angled eyepiece and matte cylindrical body, normal domestic scale. Soft window light on the lens rim, muted brown shelving softly out of focus, no workbench or other equipment dominating.",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Scope on a tripod"
     }
   ]
 }

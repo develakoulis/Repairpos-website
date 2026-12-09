@@ -1378,5 +1378,695 @@
     "ctaTitle": "See RepairPOS for your audio and hi-fi repair business",
     "ctaText": "See how RepairPOS handles the jobs your shop takes in.",
     "summary": "Keep equipment details, assessment findings and repair progress together."
+  },
+  "racket-stringing": {
+    "file": "racket-stringing-software",
+    "name": "Racket stringing",
+    "group": "equipment",
+    "icon": "bullseye",
+    "headline": "Racket stringing shop software.",
+    "title": "Racket Stringing Software & POS | RepairPOS",
+    "description": "Racket stringing software for tennis, badminton and squash shops. Keep player preferences, restring jobs, stock, payments and collection dates together.",
+    "intro": "Manage tennis, badminton and squash restringing jobs with RepairPOS. Keep racket details, string preferences, tension notes, service charges and payments together for every player from drop-off to collection.",
+    "featuresTitle": "Racket jobs, player preferences and payments",
+    "context": "Keep restring jobs, player preferences and collection dates with the right racket.",
+    "summary": "Keep restring jobs, player preferences and collection dates with the right racket.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Racket and player details",
+        "text": "Keep racket models, identifying details and player requests with each restring job."
+      },
+      {
+        "icon": "sliders",
+        "title": "Strings and tension preferences",
+        "text": "Record agreed strings, gauges and main or cross tension in the service notes."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Strings, grips and shop stock",
+        "text": "Track strings, grips and other materials used or sold alongside the service."
+      },
+      {
+        "icon": "person-badge",
+        "title": "Work for each stringer",
+        "text": "Assign restringing and grip work with separate instructions and completion records."
+      },
+      {
+        "icon": "clock-history",
+        "title": "Previous racket setups",
+        "text": "Review earlier orders when a player asks for the same setup again."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Collection dates and payments",
+        "text": "Keep promised dates, service prices, deposits and collection balances together."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage tennis, badminton and squash stringing jobs?",
+        "Yes. Rackets have individual service records, player preferences, assigned stringers and charges, with customer payments and collection details on the order."
+      ],
+      [
+        "Does it retain a player’s preferred strings and tension?",
+        "Racket and service notes hold agreed strings, gauges and tension preferences, while previous orders provide a reference for repeat setups."
+      ],
+      [
+        "Can several rackets have different setups on the same order?",
+        "Each racket can have its own stringing instructions, services, price and progress, keeping a player’s different setups distinct within one order."
+      ],
+      [
+        "Can it combine stringing charges with grip and accessory sales?",
+        "RepairPOS supports services, repair materials and retail products in one catalogue, with stock quantities and prices connected to the customer’s charges."
+      ],
+      [
+        "Does it support promised pickup dates and restringing updates?",
+        "Orders hold the agreed finish date, recorded racket location and payments, with email or SMS messages available when the work is ready."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your racket stringing business",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "fishing-tackle": {
+    "file": "fishing-reel-repair-shop-software",
+    "name": "Fishing rod & reel repair",
+    "group": "equipment",
+    "icon": "water",
+    "headline": "Fishing rod and reel repair shop software.",
+    "title": "Fishing Rod & Reel Repair Shop Software | RepairPOS",
+    "description": "Fishing tackle repair software for rod repairs and reel servicing. Manage equipment records, workshop tasks, replacement parts, quotes and payments.",
+    "intro": "Manage fishing reel servicing and rod repairs with RepairPOS. Keep equipment details, reported faults, workshop instructions, replacement parts and payments together for every item left with your shop.",
+    "featuresTitle": "Rod repairs, reel servicing and repeat customers",
+    "context": "Keep rod and reel services, replacement parts and customer history together.",
+    "summary": "Keep rod and reel services, replacement parts and customer history together.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Reel and rod identification",
+        "text": "Record reel models, rod descriptions and identifying marks with each customer item."
+      },
+      {
+        "icon": "tools",
+        "title": "Servicing and repair tasks",
+        "text": "Assign reel servicing, guide replacement and other agreed work as separate services."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Bearings, guides and components",
+        "text": "Add fitted components and service materials to the relevant rod or reel."
+      },
+      {
+        "icon": "camera",
+        "title": "Arrival condition photos",
+        "text": "Keep photographs of damaged guides, handles and existing wear with the equipment."
+      },
+      {
+        "icon": "clock-history",
+        "title": "Angler and equipment history",
+        "text": "Review previous servicing, recorded faults and fitted parts when an angler returns."
+      },
+      {
+        "icon": "receipt",
+        "title": "Estimates and collection balances",
+        "text": "Keep assessment charges, repair quotes and payments on the customer order."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage reel servicing and fishing rod repairs together?",
+        "Yes. Each rod or reel has its own services, workshop notes and progress, while the angler’s charges and payments share one order."
+      ],
+      [
+        "Does it retain reel models and previous servicing details?",
+        "Equipment notes hold models and identifying information, with earlier customer orders retaining recorded servicing, fault descriptions and replacement components."
+      ],
+      [
+        "Can bearings, rod guides and other parts appear on repair invoices?",
+        "Selected components are linked to the relevant rod or reel with quantities and prices, alongside the workshop’s service charges."
+      ],
+      [
+        "Can several reels from one angler have different repair progress?",
+        "Each reel has individual services, completion records, status and storage location, keeping finished equipment distinct from items still at the bench."
+      ],
+      [
+        "Does it support repair estimates and messages when tackle is ready?",
+        "RepairPOS supports emailed estimates, deposits and outstanding balances, with email or SMS collection updates available from the angler’s order."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your fishing tackle workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "saddlery": {
+    "file": "saddlery-repair-shop-software",
+    "name": "Saddlery & tack repairs",
+    "group": "specialist",
+    "icon": "layers",
+    "headline": "Saddlery and tack repair shop software.",
+    "title": "Saddlery & Tack Repair Shop Software | RepairPOS",
+    "description": "Saddlery repair software for tack, straps, buckles and leather work. Keep condition photos, workshop instructions, materials and customer payments together.",
+    "intro": "Manage saddle, bridle and tack repairs with RepairPOS. Keep leather condition, stitching instructions, replacement hardware, agreed prices and payments together for every item moving through your saddlery workshop.",
+    "featuresTitle": "Leather work, tack repairs and workshop progress",
+    "context": "Keep tack condition, leather work and replacement hardware with each repair.",
+    "summary": "Keep tack condition, leather work and replacement hardware with each repair.",
+    "features": [
+      {
+        "icon": "camera",
+        "title": "Leather and tack condition",
+        "text": "Photograph worn stitching, damaged straps and existing marks when items arrive."
+      },
+      {
+        "icon": "tools",
+        "title": "Separate leatherwork services",
+        "text": "Assign stitching, strap replacement and restoration with their own instructions and charges."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Buckles, straps and materials",
+        "text": "Keep selected hardware and leather materials connected to the repair receiving them."
+      },
+      {
+        "icon": "clipboard-check",
+        "title": "Agreed alterations and finish",
+        "text": "Record strap lengths, matching requests and finishing details in the service notes."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and collection locations",
+        "text": "Track each saddle or tack item through the workshop to collection."
+      },
+      {
+        "icon": "receipt",
+        "title": "Quotes and advance payments",
+        "text": "Keep agreed leatherwork charges, emailed quotes, deposits and outstanding balances together."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage saddle repairs and smaller tack jobs?",
+        "Yes. Saddles, bridles and other tack have individual records, services and progress, with leatherwork charges and customer payments kept on the order."
+      ],
+      [
+        "Can stitching and strap or buckle replacements be assigned separately?",
+        "Each agreed task can have its own worker, instructions, materials and completion record while remaining connected to the same tack item."
+      ],
+      [
+        "Does it keep leather condition and agreed finishing details with the job?",
+        "Item photos and service notes retain arrival condition, matching requests and the customer’s agreed alterations, providing a shared reference for the workshop."
+      ],
+      [
+        "Can tack repair quotes include hardware and leather materials?",
+        "RepairPOS links selected buckles, straps and other materials to the relevant repair, alongside labour, emailed quotes and payments received."
+      ],
+      [
+        "Does it keep previous saddlery work available for returning customers?",
+        "Earlier orders retain the tack serviced, recorded alterations, materials and photos, giving the workshop context when customers return with more leatherwork."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your saddlery workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "outdoor-gear": {
+    "file": "outdoor-gear-repair-shop-software",
+    "name": "Outdoor clothing & gear repairs",
+    "group": "specialist",
+    "icon": "tree",
+    "headline": "Outdoor clothing and gear repair software.",
+    "title": "Outdoor Clothing & Gear Repair Shop Software | RepairPOS",
+    "description": "Outdoor gear repair software for jackets, tents and rucksacks. Manage patching, zip work, fabric instructions, repair progress, quotes and payments.",
+    "intro": "Manage jacket, tent and rucksack repairs with RepairPOS. Keep damage photos, fabric notes, patching instructions, service prices and payments together for every piece of outdoor gear booked into your workshop.",
+    "featuresTitle": "Outdoor gear repairs, fabric notes and collection",
+    "context": "Keep gear condition, fabric repairs and agreed finishes with each item.",
+    "summary": "Keep gear condition, fabric repairs and agreed finishes with each item.",
+    "features": [
+      {
+        "icon": "camera",
+        "title": "Damage and fabric photos",
+        "text": "Keep arrival photos of tears, worn seams and damaged zips with each item."
+      },
+      {
+        "icon": "tools",
+        "title": "Patching, seams and zip work",
+        "text": "Track each agreed fabric repair as a separate service with clear instructions."
+      },
+      {
+        "icon": "clipboard-check",
+        "title": "Fabric and matching requests",
+        "text": "Record material details, patch preferences and the finish agreed with the customer."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Zips, patches and materials",
+        "text": "Add repair materials and replacement fittings to the relevant jacket, tent or pack."
+      },
+      {
+        "icon": "calendar-check",
+        "title": "Promised repair dates",
+        "text": "Keep agreed finish dates and customer trip deadlines with the order."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Progress and collection messages",
+        "text": "Track repair status and send email or SMS updates when gear is ready."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage outdoor clothing, tent and rucksack repairs?",
+        "Yes. Jackets, tents and packs have their own condition records, fabric repair services and progress, with customer payments on the same order."
+      ],
+      [
+        "Does it keep fabric and patching preferences with the repair?",
+        "Service notes and reference photos retain material details, matching requests and the agreed finish for the person carrying out the repair."
+      ],
+      [
+        "Can patches, seam repairs and zip replacements have separate prices?",
+        "Each agreed service can have its own instructions, worker and charge, with replacement zips, fabric and fittings linked to the relevant item."
+      ],
+      [
+        "Can it track several items of outdoor gear from one customer?",
+        "Each garment or piece of equipment has its own repair status and location, keeping completed items distinct within a mixed gear order."
+      ],
+      [
+        "Does it support repair deadlines before a customer’s trip?",
+        "The order holds the promised finish date and customer trip notes, with email or SMS collection updates available when the work is ready."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your outdoor gear repair business",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "consoles": {
+    "file": "game-console-repair-shop-software",
+    "name": "Game console repair",
+    "group": "electronics",
+    "icon": "controller",
+    "headline": "Game console repair shop software.",
+    "title": "Game Console Repair Shop Software & POS | RepairPOS",
+    "description": "Game console repair software for consoles, controllers and accessories. Keep fault reports, diagnostic charges, parts, job progress and payments together.",
+    "intro": "Manage console and controller repairs with RepairPOS. Keep model details, fault reports, diagnostic notes, replacement components and payments together for every gaming device from counter intake to collection.",
+    "featuresTitle": "Console jobs, controller repairs and repair payments",
+    "context": "Keep console diagnostics, controller work and fitted parts with the right device.",
+    "summary": "Keep console diagnostics, controller work and fitted parts with the right device.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Console and accessory records",
+        "text": "Keep models, identifying details and supplied cables or controllers with each device."
+      },
+      {
+        "icon": "tools",
+        "title": "Faults and technician findings",
+        "text": "Record reported display, power and controller concerns alongside the technician’s assessment."
+      },
+      {
+        "icon": "person-badge",
+        "title": "Separate console and controller work",
+        "text": "Assign each device’s assessment and repair services with their own completion records."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Replacement parts and stock",
+        "text": "Connect selected ports, fans and controller components to the repair receiving them."
+      },
+      {
+        "icon": "receipt",
+        "title": "Assessment and repair charges",
+        "text": "Keep diagnostic fees, repair estimates, deposits and collection balances on one order."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Ready-to-collect messages",
+        "text": "Track each device’s progress and send collection updates by text or email."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS run a console repair counter with parts and accessory sales?",
+        "Yes. Console repair tickets, replacement components, retail products and payments share one system, keeping repair work and counter sales connected."
+      ],
+      [
+        "Can consoles and controllers have separate repair progress?",
+        "Each device can have its own services, technician, status and location within the same customer order, even when the equipment arrived together."
+      ],
+      [
+        "Does it support diagnostic fees before a console repair quote?",
+        "Assessment and repair can have separate charges, with proposed components, emailed quotes and any deposit kept on the gaming device’s order."
+      ],
+      [
+        "Can it retain fault descriptions and recorded checks after repair?",
+        "Device and service notes hold customer-reported symptoms, technician findings and completed checks, alongside condition photos and the components fitted."
+      ],
+      [
+        "Can customers receive updates when their console or controller is ready?",
+        "RepairPOS supports email and SMS collection messages, with each device’s recorded location and the order’s remaining balance available to counter staff."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your console repair shop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "guitar": {
+    "file": "guitar-repair-shop-software",
+    "name": "Guitar repair & luthiers",
+    "group": "specialist",
+    "icon": "music-note",
+    "headline": "Guitar repair shop software for luthiers.",
+    "title": "Guitar Repair Shop Software for Luthiers | RepairPOS",
+    "description": "Guitar repair software for luthier workshops, setups and restringing. Keep player preferences, bench instructions, materials, quotes and payments together.",
+    "intro": "Manage guitar setups, restringing and restoration with RepairPOS. Keep player preferences, condition photos, bench instructions, materials and payments together for every instrument from its first assessment to collection.",
+    "featuresTitle": "Guitar setups, bench work and player history",
+    "context": "Keep player preferences, guitar bench work and previous setups together.",
+    "summary": "Keep player preferences, guitar bench work and previous setups together.",
+    "features": [
+      {
+        "icon": "sliders",
+        "title": "Player setup preferences",
+        "text": "Record agreed tuning, string gauge and action preferences in the service notes."
+      },
+      {
+        "icon": "camera",
+        "title": "Instrument condition photos",
+        "text": "Keep photos of finish wear, cracks and existing marks with the guitar."
+      },
+      {
+        "icon": "tools",
+        "title": "Separate luthier services",
+        "text": "Assign setups, fret work and other agreed repairs as individual services."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Strings, hardware and materials",
+        "text": "Link fitted strings, pickups and other selected components to the guitar’s repair."
+      },
+      {
+        "icon": "clock-history",
+        "title": "Previous setups and repairs",
+        "text": "Review earlier adjustments and repair notes when a player brings their guitar back."
+      },
+      {
+        "icon": "receipt",
+        "title": "Restoration quotes and deposits",
+        "text": "Keep service estimates, material charges, deposits and collection balances on the order."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage a luthier workshop alongside guitar setups and restringing?",
+        "Yes. It combines individual guitar records, setup preferences, bench services, materials and payments for routine adjustments and more involved repair work."
+      ],
+      [
+        "Does it retain each player’s tuning, string gauge and action preferences?",
+        "Instrument and service notes hold the agreed setup details, while earlier customer orders provide a reference for the player’s previous adjustments."
+      ],
+      [
+        "Can fret work, electronics repairs and finishing be assigned separately?",
+        "Each agreed service can have its own worker, instructions, materials, charge and completion record while remaining connected to the same guitar."
+      ],
+      [
+        "Can it combine guitar repair charges with strings and accessory sales?",
+        "The catalogue supports service labour, fitted parts and retail products, with quantities and prices connected to the customer’s repair or sale."
+      ],
+      [
+        "Does it keep condition photos and quotes for guitar restoration?",
+        "Arrival and completion photos stay with the instrument, alongside service instructions, emailed quotes, deposits and the balance remaining at collection."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your guitar repair workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "furniture": {
+    "file": "furniture-restoration-software",
+    "name": "Furniture restoration & upholstery",
+    "group": "specialist",
+    "icon": "house",
+    "headline": "Furniture restoration and upholstery software.",
+    "title": "Furniture Restoration & Upholstery Repair Software | RepairPOS",
+    "description": "Workshop software for furniture restoration and upholstery repairs. Keep item photos, fabric and finish choices, worker tasks, estimates and payments together.",
+    "intro": "Manage furniture restoration and upholstery repairs with RepairPOS. Keep condition photos, fabric choices, finishing instructions, workshop tasks and payments together for every piece left with your restoration business.",
+    "featuresTitle": "Furniture condition, fabric choices and workshop tasks",
+    "context": "Keep furniture condition, chosen materials and restoration work with each piece.",
+    "summary": "Keep furniture condition, chosen materials and restoration work with each piece.",
+    "features": [
+      {
+        "icon": "camera",
+        "title": "Arrival and finished-piece photos",
+        "text": "Keep photographs of damage, existing finishes and completed restoration on each item."
+      },
+      {
+        "icon": "clipboard-check",
+        "title": "Fabric and finish choices",
+        "text": "Record agreed fabrics, colours, trims and finishing requests in the service notes."
+      },
+      {
+        "icon": "person-badge",
+        "title": "Work across the restoration team",
+        "text": "Assign structural repairs, upholstery and finishing as separate services on the piece."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Materials charged to the job",
+        "text": "Link fabrics, fittings and other materials to the furniture receiving the work."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop progress and locations",
+        "text": "Track each piece’s repair status and recorded workshop or collection location."
+      },
+      {
+        "icon": "receipt",
+        "title": "Restoration estimates and payments",
+        "text": "Keep agreed service charges, emailed estimates, deposits and outstanding balances together."
+      }
+    ],
+    "faqs": [
+      [
+        "Is RepairPOS suitable for workshop furniture restoration and upholstery jobs?",
+        "Yes. It combines furniture item records, condition photos, material instructions, assigned restoration services and payments for pieces brought into the workshop."
+      ],
+      [
+        "Can it keep agreed fabric and finishing choices with each piece?",
+        "Item and service notes retain the selected fabric, colours and finish, with reference photographs available to the workers carrying out the restoration."
+      ],
+      [
+        "Can different staff handle frame repairs, upholstery and finishing?",
+        "Each service can have its own worker, instructions and completion record, showing which parts of the restoration remain on the same piece."
+      ],
+      [
+        "Can several chairs or matching furniture pieces have different progress?",
+        "Each piece has its own services, status and recorded location within the customer order, keeping completed furniture distinct from work still underway."
+      ],
+      [
+        "Does it support upholstery estimates with materials and deposits?",
+        "RepairPOS combines agreed services and materials on the order, with emailed estimates, payments received and the remaining balance available to the counter."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your restoration workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "ski-snowboard": {
+    "file": "ski-snowboard-service-software",
+    "name": "Ski & snowboard servicing",
+    "group": "equipment",
+    "icon": "snow",
+    "headline": "Ski and snowboard service shop software.",
+    "title": "Ski & Snowboard Service Shop Software | RepairPOS",
+    "description": "Ski and snowboard workshop software for tuning, waxing and repairs. Keep equipment records, service tasks, promised dates, rack locations and payments together.",
+    "intro": "Manage ski and snowboard tuning, waxing and repair jobs with RepairPOS. Keep equipment details, service instructions, promised dates and payments together for every pair or board moving through your workshop.",
+    "featuresTitle": "Tuning jobs, equipment racks and collection dates",
+    "context": "Keep tuning work, equipment locations and promised pickup dates together.",
+    "summary": "Keep tuning work, equipment locations and promised pickup dates together.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Pairs, boards and equipment notes",
+        "text": "Keep equipment models, identifying details and customer requests with each service job."
+      },
+      {
+        "icon": "tools",
+        "title": "Waxing, tuning and repairs",
+        "text": "Track each agreed service with its own worker, instructions and completion record."
+      },
+      {
+        "icon": "camera",
+        "title": "Base and edge condition",
+        "text": "Photograph visible base damage, edge wear and existing marks at drop-off."
+      },
+      {
+        "icon": "calendar-check",
+        "title": "Trip dates and promised finishes",
+        "text": "Keep agreed finish dates and customer travel requirements with the order."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and collection racks",
+        "text": "Record where each pair or board is stored as servicing progresses."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Payments and collection updates",
+        "text": "Keep service charges and balances visible, with ready messages by text or email."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage ski tuning, snowboard waxing and workshop repairs?",
+        "Yes. Each pair or board has its own equipment record and service tasks, with worker assignments, agreed charges and customer payments together."
+      ],
+      [
+        "Can a family’s skis and boards have different service progress?",
+        "Each item can have separate services, completion records and rack locations within one customer order, keeping everyone’s equipment identifiable."
+      ],
+      [
+        "Does it support promised pickup dates before a ski trip?",
+        "Orders hold the agreed finish date and time, with travel requirements and service instructions available to the workshop in the notes."
+      ],
+      [
+        "Can it retain photos of base damage and recorded service work?",
+        "Equipment records hold arrival and completion photos alongside the work and checks entered by the technician, preserving a reference for the service."
+      ],
+      [
+        "Can it help staff locate finished equipment and notify customers?",
+        "Recorded rack locations and item status show where equipment is waiting, with email or SMS collection messages available from the customer order."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your ski service workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "pens": {
+    "file": "fountain-pen-repair-shop-software",
+    "name": "Fountain pen repair & restoration",
+    "group": "specialist",
+    "icon": "pen",
+    "headline": "Fountain pen repair and restoration software.",
+    "title": "Fountain Pen Repair & Restoration Shop Software | RepairPOS",
+    "description": "Fountain pen repair software for nib work, servicing and restoration. Keep pen descriptions, condition photos, writing preferences, estimates and payments together.",
+    "intro": "Manage fountain pen servicing, nib work and restoration with RepairPOS. Keep pen details, condition photos, writing preferences, workshop instructions and payments together for every instrument left with your shop.",
+    "featuresTitle": "Pen records, nib preferences and restoration work",
+    "context": "Keep pen condition, writing preferences and restoration services together.",
+    "summary": "Keep pen condition, writing preferences and restoration services together.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Individual pen descriptions",
+        "text": "Record the make, model, finish and identifying details of each writing instrument."
+      },
+      {
+        "icon": "camera",
+        "title": "Condition and restoration photos",
+        "text": "Keep arrival and completion photos of nibs, barrels and existing wear."
+      },
+      {
+        "icon": "sliders",
+        "title": "Writing and nib preferences",
+        "text": "Record agreed nib and ink-flow requests in the relevant service notes."
+      },
+      {
+        "icon": "tools",
+        "title": "Nib work and servicing tasks",
+        "text": "Assign nib work, mechanism repairs and restoration as separate agreed services."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Components and service charges",
+        "text": "Link selected nibs, sacs and other replacement components to the pen’s repair."
+      },
+      {
+        "icon": "clock-history",
+        "title": "Collector and servicing history",
+        "text": "Review earlier work, recorded preferences and payments for returning pen collectors."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage fountain pen servicing and restoration jobs?",
+        "Yes. It combines individual pen records, condition photos, workshop services, replacement parts and payments for servicing, nib work and restoration."
+      ],
+      [
+        "Does it keep writing preferences and nib requests with the pen?",
+        "Service notes retain the customer’s agreed nib and ink-flow preferences, with the repairer’s findings and completed work available on the same record."
+      ],
+      [
+        "Can several pens from a collector have separate repair progress?",
+        "Each pen has its own description, services, status and location within the collector’s order, keeping similar writing instruments identifiable."
+      ],
+      [
+        "Can nib work and replacement components be quoted separately?",
+        "Individual services and selected components can have their own charges, with emailed quotes, deposits and the remaining balance connected to the order."
+      ],
+      [
+        "Does it retain condition photos and previous fountain pen repairs?",
+        "Arrival and completion images stay with the pen record, while earlier customer orders retain recorded servicing, fitted components and writing preferences."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your pen restoration business",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
+  },
+  "optics": {
+    "file": "binocular-telescope-repair-shop-software",
+    "name": "Binocular & telescope repairs",
+    "group": "electronics",
+    "icon": "binoculars",
+    "headline": "Binocular and telescope repair shop software.",
+    "title": "Binocular & Telescope Repair Shop Software | RepairPOS",
+    "description": "Optical equipment repair software for binoculars, telescopes and spotting scopes. Keep identification, assessment notes, parts, service progress and payments together.",
+    "intro": "Manage binocular, telescope and spotting scope repairs with RepairPOS. Keep equipment details, condition photos, assessment findings, replacement parts and payments together for every optical item from intake to collection.",
+    "featuresTitle": "Optical equipment records, assessments and servicing",
+    "context": "Keep optical equipment details, assessment findings and service charges together.",
+    "summary": "Keep optical equipment details, assessment findings and service charges together.",
+    "features": [
+      {
+        "icon": "clipboard-check",
+        "title": "Optical equipment identification",
+        "text": "Keep makes, models and identifying notes with each binocular, telescope or scope."
+      },
+      {
+        "icon": "camera",
+        "title": "Casing and lens condition photos",
+        "text": "Photograph visible lens, casing and fitting damage when the equipment arrives."
+      },
+      {
+        "icon": "tools",
+        "title": "Assessment and servicing findings",
+        "text": "Keep reported focusing or viewing concerns alongside the workshop’s recorded findings."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Components and agreed repair costs",
+        "text": "Connect selected fittings and replacement components to the relevant equipment service."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Cases, accessories and locations",
+        "text": "Record supplied cases, caps and accessories with the item’s workshop location."
+      },
+      {
+        "icon": "receipt",
+        "title": "Estimates and collection payments",
+        "text": "Keep assessment charges, emailed repair estimates, deposits and final balances together."
+      }
+    ],
+    "faqs": [
+      [
+        "Can RepairPOS manage binocular, telescope and spotting scope repairs?",
+        "Yes. Optical equipment has individual item records, assessment notes, service tasks and progress, with repair charges and customer payments on the order."
+      ],
+      [
+        "Does it keep equipment identification and supplied optical accessories together?",
+        "Item notes retain models, identifying details and supplied cases or caps, with intake photos available as a reference for the workshop."
+      ],
+      [
+        "Can technicians share focusing concerns and inspection findings?",
+        "Equipment and service notes hold customer-reported symptoms, workshop findings and completed checks, with the relevant tasks assigned to the responsible worker."
+      ],
+      [
+        "Can optical assessment fees be priced separately from repairs?",
+        "Assessment and agreed repair work can have individual service charges, with selected components, emailed estimates and payments kept on the same order."
+      ],
+      [
+        "Can it retain optical repair history for returning customers?",
+        "Previous orders retain the equipment serviced, recorded findings, fitted parts and condition photos, giving the workshop context when a customer returns."
+      ]
+    ],
+    "ctaTitle": "See RepairPOS for your optical repair workshop",
+    "ctaText": "See how RepairPOS handles the jobs your shop takes in."
   }
 }

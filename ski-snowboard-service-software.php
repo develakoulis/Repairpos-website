@@ -1,0 +1,3 @@
+<?php
+$nicheId = 'ski-snowboard';
+require __DIR__ . '/partials/niche-page.php';
