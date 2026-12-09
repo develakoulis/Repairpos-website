@@ -18,7 +18,7 @@ $pageDescription = "RepairPOS is a software company based in London, helping rep
       <div class="row justify-content-center">
         <div class="col-lg-9 col-xl-8">
           <div class="pricing-card p-4">
-            <h1 class="fs-3 fw-bold text-white mb-3" id="about-heading">Software tailored to your workshop</h1>
+            <h1 class="display-6 fw-bold text-white mb-3" id="about-heading">Software tailored to your workshop</h1>
             <p>
               RepairPOS is a software company based in London, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
             </p>

@@ -12067,7 +12067,7 @@ footer a:hover {
   background: rgba(255,255,255,0.06);
 }
 
-/* Shared neutral banner for service pages. */
+/* Shared leather workbench banner for service pages. */
 .service-banner {
   position: relative;
   min-height: 450px;
@@ -12075,13 +12075,18 @@ footer a:hover {
   display: flex;
   align-items: center;
   background:
-    radial-gradient(ellipse at 90% 40%, rgba(176,139,111,0.10), transparent 65%),
-    linear-gradient(110deg, #100e0c 0%, #191510 55%, #292019 100%);
+    linear-gradient(90deg, rgba(10,9,8,0.84) 0%, rgba(10,9,8,0.58) 42%, rgba(10,9,8,0.18) 100%),
+    url('../assets/images/service-leather-bench.webp') center center / cover no-repeat;
   border-bottom: 1px solid var(--rp-border);
 }
 
 @media (max-width: 991px) {
-  .service-banner { min-height: 0; }
+  .service-banner {
+    min-height: 0;
+    background-image:
+      linear-gradient(90deg, rgba(10,9,8,0.92), rgba(10,9,8,0.72)),
+      url('../assets/images/service-leather-bench.webp');
+  }
 }
 
 /* HOW IT WORKS */
