@@ -20,7 +20,7 @@ $pageDescription = "RepairPOS is a software company based in London, helping rep
           <div class="pricing-card p-4">
             <h1 class="display-6 fw-bold text-white mb-3" id="about-heading">Software tailored to your workshop</h1>
             <p>
-              RepairPOS is a software company based in London. Since 2022, we’ve been building practical software to help workshops manage jobs, customers and payments in one place, drawing on our own experience of life in repair shops.
+              RepairPOS is a software company based in London, helping repair businesses digitise their workflow since 2022. Drawing on our experience working with repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
             </p>
             <p class="mb-3">
               We’re passionate about helping repair businesses simplify their day-to-day work without making technology feel overwhelming. Every workshop has its own routines and priorities, so we take time to understand yours and tailor the setup to the way your team works.

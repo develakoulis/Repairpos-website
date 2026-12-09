@@ -7,7 +7,7 @@
     "noun": "pair",
     "plural": "pairs",
     "headline": "Software for cobblers.",
-    "intro": "A pair can need new soles, heel blocks and stitching before it is ready to go. Record the work and price for each pair, leave instructions for the cobbler and note where the finished shoes are stored.",
+    "intro": "Manage shoe and boot repairs, from resoles and heel replacements to leather stitching. RepairPOS keeps repair tickets, photos, prices and collection dates together for every pair booked into your shop.",
     "items": [
       [
         "Black leather heels",
@@ -95,7 +95,7 @@
     "noun": "bike",
     "plural": "bikes",
     "headline": "Software for bike workshops.",
-    "intro": "A rider describes a noise; the mechanic finds a worn part. Add both to the bike’s record, along with the agreed service, parts fitted and charges, so the counter can explain the work at collection.",
+    "intro": "Manage bicycle and e-bike servicing, repair bookings and parts sales with RepairPOS. Keep rider-reported faults, mechanic notes, replacement parts and payments together from workshop intake to collection.",
     "items": [
       [
         "Blue commuter bike",
@@ -183,7 +183,7 @@
     "noun": "computer",
     "plural": "computers",
     "headline": "Software for computer repair shops.",
-    "intro": "Record the fault the customer describes, then add your findings as you test the laptop or desktop. Device details, parts used and the agreed charges are there when another technician picks up the job.",
+    "intro": "Manage laptop and desktop repairs, from diagnostics to component replacements. RepairPOS keeps device records, technician notes, parts and payments together from the first assessment to collection.",
     "items": [
       [
         "Silver laptop",
@@ -271,7 +271,7 @@
     "noun": "phone",
     "plural": "phones",
     "headline": "Software for phone repair shops.",
-    "intro": "A cracked screen tells only part of the story. Photograph the handset when it arrives, note the reported fault and record the work agreed with the customer. Your team can check the same details before handing it back.",
+    "intro": "Manage screen replacements, battery repairs and handset diagnostics with RepairPOS. Keep phone details, damage photos, repair prices and customer payments together from drop-off to collection.",
     "items": [
       [
         "Black smartphone",
@@ -359,7 +359,7 @@
     "noun": "watch",
     "plural": "watches",
     "headline": "Software for watch repairers.",
-    "intro": "A battery change may be a short job; a service can stay on the bench longer. Give each watch its own record, with identifying details, arrival photos and notes for whoever carries out the work.",
+    "intro": "Manage battery changes, strap replacements and watch servicing with RepairPOS. Keep identifying details, condition photos, workshop notes and payments together for every watch left with your shop.",
     "items": [
       [
         "Silver bracelet watch",
@@ -447,7 +447,7 @@
     "noun": "piece",
     "plural": "pieces",
     "headline": "Software for jewellery workshops.",
-    "intro": "When someone leaves a ring or chain with you, the small details matter. Record its condition, the size or repair agreed and the instructions for the bench. Photos stay with the piece for your team to refer to.",
+    "intro": "Manage ring resizing, chain repairs and clasp replacements with RepairPOS. Keep condition photos, sizing instructions, repair prices and workshop progress together for every piece left with your shop.",
     "items": [
       [
         "Yellow gold ring",
@@ -535,7 +535,7 @@
     "noun": "garment",
     "plural": "garments",
     "headline": "Software for tailors and alterations shops.",
-    "intro": "Fitting notes need to make sense at the sewing machine as well as at the counter. Write down the measurements, alteration instructions and promised date against each garment, with the price agreed at booking.",
+    "intro": "Manage garment alterations, from hems and resizing to zip replacements. RepairPOS keeps fitting measurements, sewing instructions, alteration prices and promised dates together for every garment booked into your shop.",
     "items": [
       [
         "Navy suit trousers",
@@ -623,7 +623,7 @@
     "noun": "garment",
     "plural": "garments",
     "headline": "Software for dry cleaners.",
-    "intro": "Note the stain, care instructions and service requested while the customer is at the counter. Each garment has its own record, so staff can check its progress and find it on the rail when it is ready.",
+    "intro": "Manage dry cleaning and pressing orders with RepairPOS. Keep garment details, care notes, service prices and payments together as each item moves from drop-off to the collection rail.",
     "items": [
       [
         "Charcoal wool coat",
@@ -711,7 +711,7 @@
     "noun": "bag",
     "plural": "bags",
     "headline": "Software for bag and leather workshops.",
-    "intro": "A bag may need a new zip, handle stitching and leather work by different people. Record each part of the job separately, with arrival photos and clear instructions, so everyone knows what is still to be done.",
+    "intro": "Manage handbag repairs, zip replacements and leather restoration with RepairPOS. Keep condition photos, workshop instructions, repair prices and collection details together for every bag booked into your shop.",
     "items": [
       [
         "Black leather handbag",
