@@ -66,24 +66,24 @@
     "summary": "Keep repair details, materials and collection information together for every pair.",
     "faqs": [
       [
-        "What should I record when booking a shoe repair?",
-        "Record the pair’s colour, style and condition, then add the requested sole, heel or stitching work, agreed price and promised finish date."
+        "Does RepairPOS combine a cobbler POS system with shoe repair tracking?",
+        "Yes. RepairPOS combines shoe repair tickets, customer records, stock, product sales and payments in one system for the counter and workshop."
       ],
       [
-        "Can one pair have both a resole and heel repairs?",
-        "Add resoling and heel work as separate services on the same pair, with their own instructions, charges and completion records."
+        "Can it manage resoles, heel replacements and stitching on the same pair?",
+        "Each pair can have several repair services, with separate prices, cobbler instructions and completion records on the same order."
       ],
       [
-        "How do I keep track of sole and heel materials?",
-        "Add the soles, heel blocks and other materials used to the pair’s repair, with quantities and prices from your stock catalogue."
+        "Does it support stock for soles, heels and shoe-care products?",
+        "The catalogue covers repair materials and retail products, with stock quantities and prices for soles, heel blocks, polish and other shop supplies."
       ],
       [
-        "Can I compare the shoes before and after repair?",
-        "Keep intake and completion photos on the pair’s item record, alongside notes about scuffs, stitching and the agreed finish."
+        "Can it keep before-and-after photos of shoe repairs?",
+        "Arrival and completion photos stay with each pair, giving the counter and cobbler a shared record of its condition and finished work."
       ],
       [
-        "How do counter staff find a finished pair?",
-        "Record its collection shelf location and repair status, then check the order’s remaining balance when the customer returns."
+        "Can it track finished pairs and send collection updates?",
+        "RepairPOS tracks each pair’s status and shelf location, with email or SMS collection messages and the outstanding balance on the order."
       ]
     ]
   },
@@ -154,24 +154,24 @@
     "summary": "Keep bike details, mechanic instructions and service charges on the repair order.",
     "faqs": [
       [
-        "Can I record e-bike batteries and chargers at intake?",
-        "List the bicycle model, identifying details and any battery or charger in the item notes, with photos to help check the return."
+        "Is RepairPOS suitable for bicycle and e-bike service workshops?",
+        "Yes. It brings bicycle repair tickets, mechanic assignments, parts, service notes and customer payments together for both bicycle and e-bike workshop jobs."
       ],
       [
-        "How do I separate a bike service from an extra repair?",
-        "Add the routine service and additional brake, gear or wheel work separately, with instructions and a mechanic assigned to each task."
+        "Can a bike service include additional brake, gear or wheel repairs?",
+        "A bicycle can have several services with their own mechanic, instructions and progress, so extra repairs remain visible alongside the original service."
       ],
       [
-        "Can fitted bike parts be charged with the labour?",
-        "Add brake pads, cables or drivetrain components to the bicycle’s repair, with their quantities and prices alongside the mechanic’s service charges."
+        "Does it connect fitted bike parts with repair charges?",
+        "Parts such as cables, brake pads and drivetrain components are linked to the bike’s repair with their quantities, prices and labour charges."
       ],
       [
-        "Where can mechanics record checks before returning a bicycle?",
-        "Keep brake, shifting and other completed checks in the bike’s repair notes so the counter can review the work before handover."
+        "Can it keep e-bike accessories and diagnostic findings with the job?",
+        "Each bike record can hold identifying details, battery and charger notes, condition photos and the mechanic’s recorded findings."
       ],
       [
-        "Can riders receive a message when their bike is ready?",
-        "Send a collection text or email from the order once the service is complete, with the remaining balance available to staff."
+        "Can riders receive a text when their bike service is complete?",
+        "RepairPOS supports email and SMS collection updates, while staff can see the bicycle’s recorded location, service progress and remaining payment."
       ]
     ]
   },
@@ -242,24 +242,24 @@
     "summary": "Keep device details, diagnostic findings and repair charges available to your team.",
     "faqs": [
       [
-        "Can I charge for computer diagnostics before quoting a repair?",
-        "Add diagnostics as a separately priced service, then record the proposed repair and parts on the same order after assessment."
+        "Can RepairPOS manage both laptop and desktop repair jobs?",
+        "Yes. Laptops and desktops have separate device records, diagnostic notes, repair services and progress, with customer payments held on the order."
       ],
       [
-        "How do I match a laptop to the charger left with it?",
-        "Record the laptop’s identifying details and the supplied charger in its item notes, using intake photos as a reference at collection."
+        "Does it support diagnostic fees as well as computer repair quotes?",
+        "Assessment and repair services can have separate charges, with replacement components, emailed quotes, deposits and outstanding balances connected to the same order."
       ],
       [
-        "Where can technicians record an intermittent computer fault?",
-        "Keep the customer’s description, when the fault occurs and the technician’s findings in the device’s item and service notes."
+        "Can technicians share findings when a computer repair changes hands?",
+        "The device’s fault description, assessment findings and service instructions remain available to the team, with work assigned to the responsible technician."
       ],
       [
-        "Can a customer’s laptop and desktop have different repair progress?",
-        "Give each computer its own item record, services, status and location within the same customer order."
+        "Can it track computer components and sell accessories alongside repairs?",
+        "RepairPOS combines a parts and product catalogue with repair charges and retail sales, covering components such as drives, keyboards and accessories."
       ],
       [
-        "What can staff check before handing back a repaired computer?",
-        "Review the recorded repair checks, fitted components, listed accessories and outstanding balance before finalising the order and issuing a receipt."
+        "Does it retain computer repair history for returning customers?",
+        "Previous orders retain recorded faults, fitted components, service notes and photos, giving technicians context when a customer returns with more work."
       ]
     ]
   },
@@ -330,24 +330,24 @@
     "summary": "Keep handset details, repair checks and collection information with each phone.",
     "faqs": [
       [
-        "How can phone repair software distinguish similar handsets?",
-        "Keep the model, colour and identifying details, including IMEI where needed, in each handset’s notes alongside its intake photos."
+        "Does RepairPOS combine a phone repair POS with job tracking?",
+        "RepairPOS combines handset repair tracking with customer records, parts, retail products, quotes and payments, so counter sales and repair work stay connected."
       ],
       [
-        "Can I document screen damage before a phone repair?",
-        "Add arrival photos showing cracked glass, casing wear and other visible damage to the handset’s record before work begins."
+        "Can it distinguish phones of the same model?",
+        "Each handset has its own record for model, colour, identifying notes such as IMEI, condition photos and agreed repair work."
       ],
       [
-        "Can a screen replacement and battery repair share one ticket?",
-        "List both services against the same phone, with separate parts, prices and repair instructions so staff can review each job."
+        "Can screen and battery replacements be managed on one phone ticket?",
+        "The same handset can have several services and replacement parts, each with its own price, instructions and completion record."
       ],
       [
-        "Where do I record touch and charging checks after repair?",
-        "Save the completed checks in the phone’s service notes, alongside the technician’s findings and replacement components."
+        "Does it support damage photos and post-repair test records?",
+        "Phone records hold intake and completion photos alongside technician notes, including any touch, charging or other checks the workshop records."
       ],
       [
-        "How do I handle payment when a repaired phone is collected?",
-        "Open the handset’s order, review any deposit and take the outstanding balance before finalising the repair and providing the receipt."
+        "Can it manage phone repair deposits and collection payments?",
+        "RepairPOS keeps the agreed handset repair charges, payments received and remaining balance together, with receipts available when the order is finalised."
       ]
     ]
   },
@@ -418,24 +418,24 @@
     "summary": "Keep watch details, servicing instructions and collection records together.",
     "faqs": [
       [
-        "What details should a watch repair ticket include?",
-        "Record the brand, reference or identifying marks, visible condition and requested work, with intake photos of the case, dial and strap."
+        "Can RepairPOS handle quick battery changes and longer watch servicing?",
+        "Yes. Battery changes, strap work and servicing can be priced and tracked as separate watch services, with instructions and worker assignments."
       ],
       [
-        "Can I book a battery change and strap replacement together?",
-        "Add battery and strap work as separate services on the same watch, with the selected parts and their individual charges."
+        "Does it combine watch repairs with battery and strap sales?",
+        "The stock catalogue supports batteries, straps and other products, with both repair charges and retail sales handled through the POS."
       ],
       [
-        "How do I record the strap size and finish a customer wants?",
-        "Keep the agreed width, colour, material and fitting instructions in the service notes, then add the chosen strap from your catalogue."
+        "Can it track individual watches by condition and drawer location?",
+        "Each watch record holds identifying notes, condition photos, repair progress and a bench or drawer location, helping staff distinguish similar timepieces."
       ],
       [
-        "Can watchmakers record servicing or pressure-test findings?",
-        "Record any tests your workshop carries out in the watch’s service notes, alongside the work completed and the worker responsible."
+        "Can watchmakers keep servicing and pressure-test findings with the job?",
+        "Service notes retain the work and test findings recorded by the watchmaker, alongside the assigned worker and completed services."
       ],
       [
-        "How do I locate a watch that is ready to collect?",
-        "Record its bench or collection drawer location and update the repair status so counter staff can find the correct timepiece."
+        "Does it support estimates and collection messages for watch owners?",
+        "RepairPOS supports emailed quotes, deposits and remaining balances, with email or SMS messages when the watch is ready for collection."
       ]
     ]
   },
@@ -506,24 +506,24 @@
     "summary": "Keep condition, sizing and repair instructions with each piece of jewellery.",
     "faqs": [
       [
-        "How do I document jewellery condition before taking in a repair?",
-        "Record the piece’s metal, identifying marks and visible condition, with photos of settings, stones and existing damage where relevant."
+        "Can RepairPOS track individual jewellery repairs rather than one whole order?",
+        "Yes. Each ring, chain or bracelet has its own repair services, progress and storage location, even when several pieces share one customer order."
       ],
       [
-        "Where can I keep the agreed size for a ring resizing?",
-        "Put the current and requested sizes, measurement system and finishing instructions in the ring’s notes for the jeweller to follow."
+        "Does it keep condition photos with jewellery left for repair?",
+        "Intake and completion photos remain with each piece, alongside descriptions of its metal, identifying marks, visible condition and agreed work."
       ],
       [
-        "Can several pieces of jewellery have separate repair progress?",
-        "Give each ring, chain or bracelet its own item record, services, status and storage location within the customer order."
+        "Can it support ring resizing and detailed finishing requests?",
+        "The piece’s service notes hold agreed sizes, measurement details and finishing instructions, with the jeweller’s work assigned and tracked separately."
       ],
       [
-        "Can polishing, clasp work and resizing be priced separately?",
-        "List each agreed service against the relevant piece, then add clasps or other findings with their quantities and charges."
+        "Can resizing, polishing and replacement findings be quoted together?",
+        "RepairPOS combines separate service charges and replacement findings on the piece’s order, with emailed quotes, deposits and the collection balance."
       ],
       [
-        "How do I keep a jewellery repair quote with the deposit?",
-        "Record the agreed services and prices on the order, email the quote and keep the deposit and collection balance together."
+        "Is previous jewellery repair work available when a customer returns?",
+        "Earlier orders retain the recorded resizing, clasp work, parts and photos, giving the counter and jeweller a reference for future repairs."
       ]
     ]
   },
@@ -594,24 +594,24 @@
     "summary": "Keep measurements, sewing instructions and promised dates with the right garment.",
     "faqs": [
       [
-        "Where do I record measurements for clothing alterations?",
-        "Keep finished lengths, fit adjustments and any fitting reference photos in the garment’s notes so the sewing team can review the agreed work."
+        "Is RepairPOS suitable for tailoring and clothing alterations shops?",
+        "Yes. It connects garment records, fitting notes, alteration services, promised dates and payments from the first booking through to collection."
       ],
       [
-        "Can one tailoring order include several garments?",
-        "Add each garment separately, with its own alteration services, measurements, progress and rail location on the same customer order."
+        "Can different garments on one order have different alteration progress?",
+        "Each garment has its own services, measurements, status and rail location, so an unfinished jacket remains distinct from completed trousers."
       ],
       [
-        "How can I assign different alterations on the same garment?",
-        "List hemming, resizing and zip work as separate services, each with its own instructions and assigned worker."
+        "Does it keep fitting measurements and sewing instructions with each garment?",
+        "Garment and service notes hold agreed lengths, fit adjustments and finishing details, with reference photos available to the person sewing."
       ],
       [
-        "Can I record a promised date for an urgent alteration?",
-        "Set the agreed finish date and time when booking the order, and keep any event deadline or special instructions in the notes."
+        "Can it assign hemming, resizing and zip work to different staff?",
+        "Individual alteration services can have their own worker, instructions, price and completion record on the same garment."
       ],
       [
-        "How do I track buttons or zips supplied for an alteration?",
-        "Note any customer-supplied materials with the garment, and add shop-supplied zips or buttons to its service charges where applicable."
+        "Can it manage alteration deadlines, deposits and collection balances?",
+        "RepairPOS keeps the promised finish date, agreed garment charges and payments together, so the counter can check deadlines and outstanding balances."
       ]
     ]
   },
@@ -682,24 +682,24 @@
     "summary": "Keep garment care notes, cleaning progress and pickup details together.",
     "faqs": [
       [
-        "What garment details can dry cleaning software record?",
-        "Keep fabric, colour, care-label instructions and special handling requests with each garment, supported by intake photos where useful."
+        "Can RepairPOS work as a dry cleaning POS or EPOS system?",
+        "Yes. It combines garment records, cleaning and pressing charges, customer history and payments, with tracking from drop-off to the collection rail."
       ],
       [
-        "Can I record stains and existing damage before cleaning?",
-        "Photograph marked areas, loose trims and visible wear at drop-off, then keep those images with the garment’s original condition notes."
+        "Does it support garment care notes and stain photographs?",
+        "Each garment can hold fabric and care-label notes, special handling requests and intake photos of stains, loose trims or existing wear."
       ],
       [
-        "Can cleaning and pressing be listed as different services?",
-        "Add cleaning, pressing and other agreed treatments separately against the garment, with the relevant care instructions and prices."
+        "Can it handle cleaning and pressing at different prices?",
+        "Cleaning, pressing and other agreed services can have separate prices and instructions against the same garment on the customer order."
       ],
       [
-        "How do I find finished garments from a mixed cleaning order?",
-        "Track each garment’s status and rail location separately, so staff can see what is ready and gather the correct pieces."
+        "Can individual garments be tracked through cleaning and onto the rail?",
+        "RepairPOS gives each garment its own status and recorded rail location, making completed pieces visible within a mixed cleaning order."
       ],
       [
-        "Can I take payment at drop-off and notify customers at pickup?",
-        "Record the initial payment on the order, send a ready-to-collect text or email, and check any balance when garments are returned."
+        "Does it support payment at drop-off and pickup notifications?",
+        "Orders retain payments received and balances due, with email or SMS messages available when the customer’s garments are ready to collect."
       ]
     ]
   },
@@ -770,24 +770,24 @@
     "summary": "Keep condition photos, agreed repairs and workshop instructions with each bag.",
     "faqs": [
       [
-        "Can I keep instructions about retaining a bag’s original hardware?",
-        "Record which zip pullers, buckles or branded fittings should be retained, with reference photos and the agreed replacement details in the service notes."
+        "Can RepairPOS manage specialist handbag and leather restoration jobs?",
+        "Yes. It keeps bag descriptions, condition photos, restoration instructions, workshop progress and payments together for handbag repairs and leather work."
       ],
       [
-        "Can zip repairs, handle stitching and restoration share one bag record?",
-        "Add each job as a separate service on the bag, with its own worker, instructions, price and completion record."
+        "Can several workers handle different repairs on the same bag?",
+        "Zip repairs, stitching and restoration can be assigned as separate services, each with its own worker, instructions and completion record."
       ],
       [
-        "How do I document the condition of a leather handbag?",
-        "Photograph corners, handles, lining and existing marks at intake, then keep completion images on the same bag record for comparison."
+        "Does it keep colour, finish and original-hardware requests with the repair?",
+        "The bag’s service notes and reference photos hold the agreed finish and details about hardware the customer wants retained or replaced."
       ],
       [
-        "Where can I record leather colour and finishing requests?",
-        "Keep the agreed colour, stitching and finish in the service instructions, with photos where they help explain the customer’s request."
+        "Can leather repair quotes include hardware, materials and labour?",
+        "RepairPOS combines service charges with zips, buckles and other materials on the order, with emailed quotes, deposits and remaining balances."
       ],
       [
-        "How can staff tell whether all work on a bag is finished?",
-        "Review the individual services before marking the bag ready, then record its collection location and check the remaining payment."
+        "Can staff see whether a bag is still in the workshop or ready?",
+        "Each bag has its own repair status and recorded location, while individual service completion shows which stitching or restoration work remains."
       ]
     ]
   }

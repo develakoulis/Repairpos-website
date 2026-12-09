@@ -1,18 +1,27 @@
 {
   "researchedOn": "2026-12-09",
   "scope": "Five original FAQs on each of the nine main industry and twenty niche service pages (145 total).",
-  "editorialMethod": "Use primary manufacturer, trade and service-business sources to identify relevant customer intake and workshop questions. Write original software-focused answers using RepairPOS capabilities documented in the repository. External sources inform trade context, not evidence that RepairPOS has a competitor's features or a manufacturer's authorisation.",
+  "editorialMethod": "Frame FAQs as commercial software-evaluation questions for prospective shop owners. Use the existing Search Console and Keyword Planner research, software category pages and trade context to identify relevant capabilities. Write original declarative answers using only RepairPOS functionality documented in the repository. External sources do not establish that RepairPOS has a competitor's features or a manufacturer's authorisation.",
+  "questionFraming": "What can this repair system do for this trade? Questions address software suitability, job tracking, POS, stock, quotes, customer communications and distinctive industry requirements. Avoid how-to instructions, interface locations and intake checklists.",
+  "answerFraming": "Explain the supported capability and its benefit in concise declarative language. Keep five unique questions per industry rather than replacing trade names in a single generic FAQ set.",
+  "searchIntentEvidence": {
+    "repositoryResearch": "docs/seo-content-strategy.md",
+    "observedThemes": ["shoe repair shop ticketing software", "dry cleaner EPOS", "bike shop management software", "electronics repair shop software", "POS system for camera repair", "power tool repair shop POS software"],
+    "interpretation": "Use these as commercial topic themes, not proof of search volume for individual FAQ questions. Niche themes without measured demand remain editorial hypotheses."
+  },
   "productEvidence": [
     "partials/repair-guide-data.php",
     "partials/industry-pages.json",
     "partials/niche-pages.json",
-    "features.php"
+    "features.php",
+    "docs/seo-content-strategy.md"
   ],
   "contentDecisions": [
     "Use notes for serial numbers, fitting preferences and supplied accessories; do not invent dedicated fields or automatic matching.",
     "Describe findings and checks as records entered by staff, not automatic diagnostics or certification.",
     "Describe quotes and customer messages without promising unsupported approval portals, scheduling integrations or automated communication.",
-    "Keep answers brief and specific to the trade; remove questions comparing one website page to another."
+    "Keep answers brief and specific to the trade; remove questions comparing one website page to another.",
+    "Use declarative answers about system abilities instead of verbs instructing the reader to open, add, record or navigate."
   ],
   "sources": [
     {

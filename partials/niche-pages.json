@@ -44,24 +44,24 @@
     ],
     "faqs": [
       [
-        "What belongs on a power tool repair record?",
-        "Record the tool’s make, model, identifying marks and reported fault, with notes about the battery, charger or case left at intake."
+        "Is RepairPOS suitable for a power tool repair business?",
+        "Yes. It combines tool repair tickets, reported faults, technician assignments, replacement parts and payments for drills, saws and other workshop equipment."
       ],
       [
-        "Can a battery or charger have its own assessment?",
-        "Add it as a separate item when it needs its own assessment services, findings and repair progress within the customer order."
+        "Can batteries and chargers be tracked with the tools they belong to?",
+        "Tool records hold supplied accessory notes and photos, while batteries or chargers needing separate work can have their own item records."
       ],
       [
-        "How do technicians record a tool fault that appears only during use?",
-        "Keep the customer’s description of the conditions and symptoms in the tool notes, then add the technician’s assessment findings to the service."
+        "Does it support assessment charges and tool repair estimates?",
+        "Assessment, labour and replacement parts can be priced on the same order, with emailed quotes, deposits and the balance due at collection."
       ],
       [
-        "Can I quote for replacement switches, brushes and cables?",
-        "Add the selected components and labour to the tool’s repair, then email the quote with the agreed quantities and charges."
+        "Can it manage stocks of switches, brushes and repair components?",
+        "RepairPOS keeps repair parts in a stock catalogue, with quantities and prices connected to the relevant tool’s service charges."
       ],
       [
-        "How do I return the correct accessories with a repaired tool?",
-        "Check the tool’s intake notes and photos against its listed battery, charger and case before completing the collection."
+        "Can technicians share tool findings and customers receive collection updates?",
+        "Fault descriptions and workshop notes stay with each tool, with worker assignments, item progress and email or SMS collection messages."
       ]
     ],
     "ctaTitle": "See RepairPOS for your power tool repair business",
@@ -113,24 +113,24 @@
     ],
     "faqs": [
       [
-        "Can I keep a musician’s preferred setup with the instrument?",
-        "Record the requested tuning, string choice, action and other setup preferences in the instrument or service notes for the repairer."
+        "Can RepairPOS manage instrument setups as well as repair work?",
+        "Yes. Setups, restringing and repairs can be separate services on the same instrument, with their own instructions, repairer and charges."
       ],
       [
-        "Can a restring, setup and instrument repair be tracked separately?",
-        "List each as its own service on the instrument, with the relevant instructions, assigned repairer, charge and completion record."
+        "Does it retain a player’s tuning, action and string preferences?",
+        "Instrument and service notes hold the agreed setup preferences, with previous customer orders available as a reference for returning instruments."
       ],
       [
-        "How do I record instrument cases and accessories left at the shop?",
-        "List the case, mouthpiece or other supplied accessories in the instrument’s notes, with photos to help staff check the handover."
+        "Can it combine instrument repair charges with strings and materials?",
+        "RepairPOS links strings, pads and other materials to the instrument’s repair, with quantities and prices alongside the service labour."
       ],
       [
-        "Can strings, pads and replacement materials appear on the repair invoice?",
-        "Add the materials used to the relevant instrument service, with quantities and prices alongside the repair labour."
+        "Can it track instruments, cases and accessories through the workshop?",
+        "Each instrument has its own progress and location, with identifying details, supplied accessory notes and photos kept on its record."
       ],
       [
-        "Can I review earlier adjustments when an instrument comes back?",
-        "Look up the customer’s previous orders to review the recorded setup preferences, repair notes, fitted materials and condition photos."
+        "Does it support quotes and deposits for instrument restoration?",
+        "Restoration services and materials can be quoted on one order, with payments received and the remaining balance available to the counter."
       ]
     ],
     "ctaTitle": "See RepairPOS for your musical instrument repair business",
@@ -182,24 +182,24 @@
     ],
     "faqs": [
       [
-        "Can electronics repair software handle different device types on one order?",
-        "Record consoles, radios and other equipment as separate items, each with its own description, fault notes, services and repair progress."
+        "Can RepairPOS run a workshop repairing several kinds of electronics?",
+        "Yes. Consoles, radios and other devices have separate records, services and progress, with customers, components and payments managed in the same system."
       ],
       [
-        "How do I keep a customer’s fault report separate from my findings?",
-        "Record the original symptoms in the item notes and add the technician’s assessment and agreed work to the relevant service notes."
+        "Does it support diagnostic fees before a full electronics repair quote?",
+        "Assessment and repair can have separate charges, with proposed components, emailed quotes and payments connected to the device’s customer order."
       ],
       [
-        "Can assessment and component replacement have different charges?",
-        "List assessment and repair work as separate services, with replacement components added to the device receiving them."
+        "Can several technicians work on one electronics repair?",
+        "Individual assessment and repair services can have different assigned technicians, with shared fault notes, findings and instructions on the device record."
       ],
       [
-        "What happens when only one device on a mixed order is repaired?",
-        "Each item has its own status and location, so staff can see which device is ready and which still needs work."
+        "Can it show which devices are ready on a mixed repair order?",
+        "Each device has its own service progress, status and location, so completed equipment remains distinct from items still being assessed."
       ],
       [
-        "Can another technician pick up an electronics repair?",
-        "Assign the relevant service to that technician and keep the reported symptoms, findings and instructions together on the repair record."
+        "Does it link electronic component stock to repair invoices?",
+        "Parts from the stock catalogue can be charged to the relevant device alongside labour, keeping component quantities and repair prices together."
       ]
     ],
     "ctaTitle": "See RepairPOS for your electronics repair business",
@@ -251,24 +251,24 @@
     ],
     "faqs": [
       [
-        "Can a camera body and lens be tracked separately?",
-        "Add the body and lens as separate items on one order, with their own identifying details, repair services, status and location."
+        "Is RepairPOS camera repair shop management software?",
+        "RepairPOS is shop management software for camera and lens repairs, combining equipment records, assessment notes, technician work, quotes and customer payments."
       ],
       [
-        "Where can I record camera and lens serial numbers?",
-        "Keep each serial number in the relevant item’s notes alongside its make and model, with intake photos as an additional reference."
+        "Can camera bodies and lenses have separate repair progress?",
+        "Bodies and lenses can have individual item records, serial-number notes, services, status and locations within the same photographer’s order."
       ],
       [
-        "How do I note focusing or image-quality problems reported by a photographer?",
-        "Record the photographer’s description and the conditions in which the problem occurs, then add assessment findings to the body or lens service."
+        "Does it support condition photos and detailed camera fault descriptions?",
+        "Each item holds intake photos, reported focusing or image-quality concerns and technician findings, giving the workshop a shared assessment record."
       ],
       [
-        "Can I charge for a camera assessment before the repair is agreed?",
-        "Add assessment as its own service and record that charge separately from any later repair labour or replacement components."
+        "Can camera repair estimates include assessment fees and replacement components?",
+        "RepairPOS combines assessment, repair labour and selected components on the order, with emailed quotes, deposits and the collection balance."
       ],
       [
-        "How do I check caps, batteries and other accessories at collection?",
-        "Refer to each camera or lens’s accessory notes and intake photos when gathering the equipment to return."
+        "Can it keep track of caps, batteries and other supplied camera accessories?",
+        "The camera or lens record retains accessory notes and intake photographs, giving staff a reference when returning the equipment."
       ]
     ],
     "ctaTitle": "See RepairPOS for your camera and lens repair business",
@@ -320,24 +320,24 @@
     ],
     "faqs": [
       [
-        "Is this software for appliances brought into a repair workshop?",
-        "RepairPOS records appliances left at your counter for assessment, repair and collection, with the item details and agreed work on one order."
+        "Is RepairPOS suitable for an in-shop appliance repair business?",
+        "Yes. It manages appliances left for workshop assessment and repair, with model details, technician findings, parts, prices and payments on the order."
       ],
       [
-        "Can I distinguish similar appliances from the same customer?",
-        "Give each appliance its own description, model and identifying details, with separate fault notes and services within the customer order."
+        "Can it handle different appliance models and removable attachments?",
+        "Each appliance has its own identifying notes, photos and supplied accessory list, covering details such as bowls, trays and attachments."
       ],
       [
-        "Where can I list removable trays, bowls or attachments?",
-        "Keep supplied accessories in the appliance’s item notes and add arrival photos so staff have a reference when returning it."
+        "Does it support a diagnosis charge before the repair is approved?",
+        "Assessment can be priced separately from proposed repair services and components, with the quote and payments kept on the same customer order."
       ],
       [
-        "How do I quote after diagnosing an appliance fault?",
-        "Record the assessment findings, add the proposed labour and parts, then email the repair quote from the customer order."
+        "Can it connect replacement appliance parts with labour charges?",
+        "RepairPOS links selected switches, seals, motors and other components to the relevant appliance repair, with quantities and prices alongside labour."
       ],
       [
-        "Can I look up parts fitted during an earlier appliance repair?",
-        "Open the customer’s previous order to review the recorded components, service notes and charges before booking further work."
+        "Does it keep an appliance service history for repeat customers?",
+        "Earlier customer orders retain recorded faults, service notes and fitted parts, giving the workshop context when an appliance comes back."
       ]
     ],
     "ctaTitle": "See RepairPOS for your appliance repair business",
@@ -389,24 +389,24 @@
     ],
     "faqs": [
       [
-        "What should I record when taking in a coffee machine?",
-        "Keep its make, model, identifying details and reported symptoms with a list of supplied tanks, trays, baskets and portafilters."
+        "Can RepairPOS manage a coffee machine servicing workshop?",
+        "Yes. It combines machine records, service requests, technician notes, replacement parts, quotes and payments for coffee machines brought into the workshop."
       ],
       [
-        "Can I distinguish a cleaning service from a coffee machine repair?",
-        "List cleaning, descaling and fault repairs as separate agreed services, with their own instructions and charges on the machine record."
+        "Can it handle a grinder and espresso machine on the same order?",
+        "Each unit can have its own services, condition notes and progress, while the customer’s charges and payments remain on one order."
       ],
       [
-        "Where can technicians note brewing, steam or leakage concerns?",
-        "Keep the owner’s description in the machine notes and record the technician’s findings and completed checks against the relevant service."
+        "Does it distinguish cleaning and descaling from fault repairs?",
+        "Cleaning, descaling and repair work can be separate services, each with its own instructions and price against the coffee machine."
       ],
       [
-        "Can a grinder be serviced on the same order as an espresso machine?",
-        "Give the grinder its own item record and services so its condition, parts and repair progress remain separate from the espresso machine."
+        "Can it track seals, fittings and other coffee machine service parts?",
+        "The stock catalogue holds service materials and replacement components, with the parts used linked to the machine’s repair charges."
       ],
       [
-        "How can I review a coffee machine’s earlier servicing?",
-        "Find the customer’s previous orders and review the recorded service work, seals or other fitted parts, photos and payments."
+        "Can technicians see a returning coffee machine’s earlier servicing?",
+        "Previous orders retain service notes, recorded brewing or steam concerns and fitted parts, providing a history for repeat customers."
       ]
     ],
     "ctaTitle": "See RepairPOS for your coffee machine repair business",
@@ -458,24 +458,24 @@
     ],
     "faqs": [
       [
-        "How do I record a vacuum cleaner and its supplied attachments?",
-        "List the cleaner model, hose, floor head, charger and other accessories in its item notes, with intake photos where useful."
+        "Is RepairPOS suitable for vacuum cleaner repair and servicing shops?",
+        "Yes. It keeps cleaner details, supplied attachments, fault reports, service work and payments together for workshop repairs and routine servicing."
       ],
       [
-        "Can I keep suction problems separate from charging faults?",
-        "Record the reported symptoms and list the agreed assessment or repair tasks separately, with the technician’s findings against each relevant service."
+        "Can it keep vacuum attachments matched to the right cleaner?",
+        "Each cleaner’s record holds accessory notes and intake photos, including hoses, floor heads and chargers supplied by the customer."
       ],
       [
-        "Can filters, belts and replacement hoses be added to the repair?",
-        "Add the components used to the cleaner’s order with their quantities and prices alongside servicing labour."
+        "Does it combine filter and belt sales with vacuum repair charges?",
+        "RepairPOS handles parts and product sales alongside servicing, with catalogue quantities and prices for filters, belts, hoses and other components."
       ],
       [
-        "How do I manage several cleaners left by a commercial customer?",
-        "Give each cleaner its own identifying details, accessory list, services and progress within the customer’s order."
+        "Can it manage multiple cleaners from a commercial customer?",
+        "Each cleaner can have its own identifying details, services and progress, while the customer’s equipment and charges share one order."
       ],
       [
-        "What should staff review before returning a serviced vacuum?",
-        "Check the completed service notes, collection location, supplied attachments and outstanding balance against the cleaner’s order."
+        "Can it track serviced vacuums and notify owners when they are ready?",
+        "Item status and recorded storage locations show workshop progress, with email or SMS collection messages available from the customer order."
       ]
     ],
     "ctaTitle": "See RepairPOS for your vacuum cleaner repair business",
@@ -527,24 +527,24 @@
     ],
     "faqs": [
       [
-        "What details belong on a sewing machine service record?",
-        "Record the machine model, identifying details and supplied pedal, case or attachments, alongside the owner’s description of the problem."
+        "Can RepairPOS manage a sewing machine repair and servicing business?",
+        "Yes. It connects machine records, stitch concerns, technician work, replacement parts, service prices and payments from workshop intake through to collection."
       ],
       [
-        "Can I record skipped stitches, tension and feeding concerns?",
-        "Keep those symptoms in the machine’s notes, including the fabric or stitch involved, then add the technician’s findings to the service."
+        "Does it support both routine servicing and specific sewing faults?",
+        "Servicing and additional repairs can be separate tasks on the same machine, with instructions covering recorded tension, feeding or stitch concerns."
       ],
       [
-        "Can routine servicing and a sewing machine repair share an order?",
-        "List servicing and additional fault repairs separately on the machine, with the relevant instructions, assigned worker and charge for each."
+        "Can it keep pedals and sewing attachments with the correct machine record?",
+        "Each machine’s notes and intake photos can identify the pedal, case, presser feet and other supplied accessories for the workshop and counter."
       ],
       [
-        "How do I track presser feet, belts and replacement components?",
-        "Add the parts used to the machine’s repair with their quantities and prices, keeping those charges alongside the servicing labour."
+        "Can it track sewing machine parts and include them in service quotes?",
+        "RepairPOS links belts, feet and other selected components to the machine’s repair charges, alongside labour, deposits and the outstanding balance."
       ],
       [
-        "Can I review a sewing machine’s previous adjustments?",
-        "Find the customer’s earlier orders to review the recorded service notes, adjustments, replacement parts and condition photos."
+        "Does it retain sewing machine service history for returning customers?",
+        "Previous orders retain recorded adjustments, service notes, fitted parts and photos, giving technicians context when a customer brings their machine back."
       ]
     ],
     "ctaTitle": "See RepairPOS for your sewing machine repair business",
@@ -596,24 +596,24 @@
     ],
     "faqs": [
       [
-        "How do I capture a clock owner’s description of the fault?",
-        "Record when it stops, runs irregularly or chimes incorrectly in the clock’s notes, then keep the repairer’s inspection findings with the service."
+        "Can RepairPOS manage longer clock restoration jobs?",
+        "Yes. Clock records bring condition photos, repair instructions, service progress, locations and payments together, keeping the workshop and counter informed throughout restoration."
       ],
       [
-        "Can I list a winding key, pendulum and weights at intake?",
-        "Record each supplied accessory in the clock’s item notes and add photographs to help identify the pieces when the clock is returned."
+        "Can movement servicing and clock case work be assigned separately?",
+        "Each clock can have several services with different workers, instructions, prices and completion records for movement repairs and case restoration."
       ],
       [
-        "Can movement servicing and clock case restoration be managed separately?",
-        "Add them as separate services on the clock, each with its own instructions, assigned worker, charge and completion record."
+        "Does it keep winding keys, pendulums and weights associated with a clock?",
+        "The clock’s item notes and photos retain details of supplied accessories, alongside its identifying marks and recorded arrival condition."
       ],
       [
-        "How do I keep progress visible during a longer clock restoration?",
-        "Update the clock’s repair status and location, and record completed services so the counter can review what remains when the owner enquires."
+        "Can it support restoration estimates and payments taken in advance?",
+        "Agreed servicing, restoration and material charges stay on the order, with emailed estimates, recorded deposits and the remaining balance available at collection."
       ],
       [
-        "Where can I keep a clock repair estimate and deposit?",
-        "Record the agreed servicing and restoration charges on the order, email the estimate and keep the deposit and remaining balance together."
+        "Can staff answer clock repair progress enquiries from the same system?",
+        "The customer order shows the clock’s status, location and recorded services, so counter staff can review completed work and outstanding tasks."
       ]
     ],
     "ctaTitle": "See RepairPOS for your clock repair business",
@@ -665,24 +665,24 @@
     ],
     "faqs": [
       [
-        "Can I record both equipment and engine identification?",
-        "Keep the equipment model and the engine’s model, type or code details in the item notes to help identify the job."
+        "Is RepairPOS suitable for small engine servicing and repair workshops?",
+        "Yes. It combines equipment records, running-fault notes, technician tasks, replacement parts, repair estimates and payments for workshop-based engine jobs."
       ],
       [
-        "Where do I record starting, stalling or running problems?",
-        "Keep the customer’s description and the circumstances of the fault in the machine notes, with workshop findings against the assessment service."
+        "Can it retain engine identification and previous service details?",
+        "Item notes can hold equipment and engine model, type or code details, while earlier customer orders retain recorded work and fitted components."
       ],
       [
-        "Can a seasonal engine service and fault repair be listed separately?",
-        "Add routine servicing and the additional repair as individual services, with their own instructions, worker and charges on the same machine."
+        "Can routine engine maintenance and fault repairs be priced separately?",
+        "The same machine can have individual servicing and repair tasks, each with its own instructions, worker and agreed charge."
       ],
       [
-        "How do I record filters, plugs and other engine parts used?",
-        "Add the selected parts to the relevant repair with their quantities and prices, alongside the labour agreed for that engine."
+        "Does it link plugs, filters and belts to the correct engine repair?",
+        "Parts from the stock catalogue are attached to the relevant repair, with their quantities and prices alongside the service labour."
       ],
       [
-        "Can I check what was done at the previous engine service?",
-        "Open the customer’s earlier order to review servicing notes, replacement parts and recorded faults before booking the next workshop visit."
+        "Can it track equipment waiting for assessment or ready for collection?",
+        "Each item has its own status and recorded location, with email or SMS collection messages and outstanding payments available on the order."
       ]
     ],
     "ctaTitle": "See RepairPOS for your small engine repair business",
@@ -734,24 +734,24 @@
     ],
     "faqs": [
       [
-        "Can one order include a mower, hedge trimmer and other garden tools?",
-        "Add each machine separately, with its own identifying details, reported fault, services and status within the same customer order."
+        "Can RepairPOS manage mower and garden machinery workshop jobs?",
+        "Yes. Mowers, trimmers and other garden equipment have individual repair records, service tasks and progress, with customer charges and payments kept together."
       ],
       [
-        "How do I list grass catchers and detachable equipment at drop-off?",
-        "Record supplied attachments in each machine’s notes and add photos so staff can check the complete return at collection."
+        "Can a customer’s different garden machines share one order?",
+        "Each machine retains its own identifying details, accessories, services and status, while a single customer order brings the charges together."
       ],
       [
-        "Can servicing and cutting-part replacements have separate prices?",
-        "List the service work and add the blades, line, belts or other parts used to the relevant machine’s repair charges."
+        "Does it support blade, belt and cutting-part stock?",
+        "The catalogue holds repair components and materials, with quantities and prices linked to the machine receiving the replacement parts."
       ],
       [
-        "How can staff find a large machine waiting for collection?",
-        "Keep its yard, workshop or collection location with the item record and update the status when the agreed work is complete."
+        "Can it keep track of equipment stored in different yard locations?",
+        "Each machine has a recorded location and repair status, helping staff distinguish equipment awaiting work from machines ready for collection."
       ],
       [
-        "Can I prioritise a garden machinery job with an agreed deadline?",
-        "Record the promised finish date and use the order’s urgent option where appropriate, keeping the customer’s specific requirements in the notes."
+        "Can it manage urgent garden machinery repairs and promised dates?",
+        "Orders support agreed finish dates and an urgent option, with customer requirements and service instructions kept alongside the workshop work."
       ]
     ],
     "ctaTitle": "See RepairPOS for your garden machinery repair business",
@@ -803,24 +803,24 @@
     ],
     "faqs": [
       [
-        "How do I identify similar scissors in a sharpening batch?",
-        "Give each pair its own description and identifying marks, with intake photos and the customer’s instructions on that item record."
+        "Can RepairPOS handle mixed sharpening batches with different prices?",
+        "Yes. Scissors and loose blades can have individual item records and service charges, with the batch’s payments held on one customer order."
       ],
       [
-        "Can sharpening, tension adjustment and tip repair be separate services?",
-        "List each agreed task against the relevant scissors, with its own instructions, assigned worker and charge."
+        "Can similar scissors be tracked individually throughout sharpening?",
+        "Each pair can have its own description, identifying notes, condition photos, service progress and finished-item location within the batch."
       ],
       [
-        "Can a mixed batch of scissors and loose blades have different prices?",
-        "Add each piece separately and select its agreed sharpening or repair services, keeping the individual charges together on the customer order."
+        "Does it support sharpening, tension adjustments and scissor repairs together?",
+        "Sharpening, adjustment and repair work can be separate services against the same piece, with their own worker, instructions and charges."
       ],
       [
-        "Where can I record chipped edges or damaged tips before sharpening?",
-        "Keep condition notes and intake photos with the affected piece so the workshop can refer to what arrived."
+        "Can it retain photos of chipped edges and damaged tips?",
+        "Intake photos and condition notes remain with the affected scissors or blade, giving the workshop a reference for the agreed work."
       ],
       [
-        "How do I know which pieces in a batch are finished?",
-        "Track each item’s service completion, status and storage location so counter staff can gather the correct pieces for collection."
+        "Can it keep order history for regular salon and sharpening customers?",
+        "Previous orders retain the pieces serviced, recorded instructions and charges, giving the counter a reference when regular customers return with another batch."
       ]
     ],
     "ctaTitle": "See RepairPOS for your scissor and blade sharpening business",
@@ -872,24 +872,24 @@
     ],
     "faqs": [
       [
-        "Can I book several clippers from the same barber or grooming salon?",
-        "Give each clipper its own model, identifying details, accessories and service tasks within the salon or groomer’s customer order."
+        "Can RepairPOS manage clipper servicing for barbers, salons and groomers?",
+        "Yes. It combines customer equipment records, servicing tasks, blade and component charges, workshop progress and payments for clipper repair businesses."
       ],
       [
-        "How do I match detachable blades and chargers to a clipper?",
-        "List each supplied blade, charger and comb in that clipper’s notes, with identifying photos where needed for the return."
+        "Can several clippers from one salon have different repair progress?",
+        "Each clipper has its own identifying details, service tasks, worker and status, while the salon’s charges remain on one customer order."
       ],
       [
-        "Where can I record noisy running or poor cutting performance?",
-        "Keep the customer’s reported symptoms with the clipper record, then add the technician’s findings and agreed work to its service notes."
+        "Does it keep detachable blades and chargers with the correct clipper?",
+        "Item notes and photos identify supplied blades, chargers and combs, giving staff a reference for what arrived with each clipper."
       ],
       [
-        "Can blade servicing and motor or cable work have separate charges?",
-        "Add the agreed repair services individually and attach any replacement blade, cable or component to the relevant clipper’s charges."
+        "Can blade servicing and clipper repairs be quoted separately?",
+        "Blade work, motor repairs and other agreed services can have individual prices, with replacement components and payments connected to the relevant clipper."
       ],
       [
-        "Can I review previous repairs for a regular salon customer?",
-        "Search the customer’s earlier orders to review the clippers serviced, fitted parts and workshop notes before taking in another batch."
+        "Does it retain equipment repair history for repeat grooming customers?",
+        "Earlier orders retain serviced clippers, recorded symptoms, fitted parts and workshop notes, giving your team context for repeat customers."
       ]
     ],
     "ctaTitle": "See RepairPOS for your hair clipper repair business",
@@ -941,24 +941,24 @@
     ],
     "faqs": [
       [
-        "What information should I capture on a printer repair ticket?",
-        "Record the model, identifying details, displayed error and reported symptoms, with notes about trays, cables or other items left for assessment."
+        "Can RepairPOS manage printer repair tickets and assessment fees?",
+        "Yes. It combines printer records, error reports, technician tasks and separately priced assessment services, with repair quotes and payments on the order."
       ],
       [
-        "Can I keep paper-feed faults and print-quality concerns separate?",
-        "Record each concern and its assessment findings in the service notes, listing additional repair tasks separately where they need different work."
+        "Does it support both paper-feed and print-quality repair jobs?",
+        "Printer service notes hold the reported issues and technician findings, with separate tasks available for repairs requiring different work."
       ],
       [
-        "Can I charge a printer assessment fee before quoting for parts?",
-        "Add assessment as its own priced service, then record the proposed repair labour and replacement components on the same order."
+        "Can replacement rollers and feed parts be included in repair invoices?",
+        "Selected components are linked to the printer’s repair with their quantities and prices, keeping parts costs and labour charges together."
       ],
       [
-        "How do I record replacement rollers and feed components?",
-        "Add the selected parts to the printer’s repair with their quantities and prices, keeping the component costs alongside the technician’s labour."
+        "Can it distinguish printers and accessories left by the same business?",
+        "Each printer can have its own model, identifying notes, supplied trays or cables and repair progress within the business customer’s order."
       ],
       [
-        "Can the counter check where a repaired printer is stored?",
-        "Record the printer’s workshop or collection location and update its status, with the service notes and outstanding balance available on the order."
+        "Can staff see printer job status and collection balances together?",
+        "The order brings printer status, recorded storage location, service details and payments together, with customer collection messages available by email or SMS."
       ]
     ],
     "ctaTitle": "See RepairPOS for your printer repair business",
@@ -1010,24 +1010,24 @@
     ],
     "faqs": [
       [
-        "Can the aircraft and controller have separate drone repair records?",
-        "Add them as separate items on the same customer order when they need different assessments, services or repair progress."
+        "Is RepairPOS suitable for a drone repair workshop?",
+        "Yes. It manages aircraft records, condition photos, assessment notes, repair tasks, replacement components and customer payments for drones left at the workshop."
       ],
       [
-        "How do I record batteries and equipment supplied with a drone?",
-        "List models, identifying details and supplied accessories in the relevant item notes, with photos to help staff check the return."
+        "Can aircraft and controllers have separate assessments on one order?",
+        "Each unit can have its own identifying details, services, technician and progress, while the customer’s charges remain together on the order."
       ],
       [
-        "Where can I keep photos of impact or gimbal damage?",
-        "Attach arrival photos to the aircraft’s item record, alongside the owner’s fault description and the technician’s assessment notes."
+        "Does it support impact-damage photos and recorded repair checks?",
+        "Aircraft records hold arrival photos, reported symptoms and the workshop’s recorded work and checks, alongside the assigned repair services."
       ],
       [
-        "Can assessment fees and drone component replacements be quoted separately?",
-        "List the assessment and agreed repair services separately, then add the replacement components and any deposit to the same customer order."
+        "Can drone repair quotes include assessment, components and labour?",
+        "RepairPOS combines separately priced assessment and repair services with selected components, emailed quotes, deposits and the remaining collection balance."
       ],
       [
-        "How do I keep completed drone checks with the repair?",
-        "Record the work and checks your workshop performs in the aircraft’s service notes, then review service completion before arranging collection."
+        "Can it keep batteries and supplied equipment associated with the drone?",
+        "The relevant item record retains accessory notes and intake photos, giving workshop and counter staff a reference for the equipment supplied."
       ]
     ],
     "ctaTitle": "See RepairPOS for your drone repair business",
@@ -1079,24 +1079,24 @@
     ],
     "faqs": [
       [
-        "Where can I record a suitcase model or product ID?",
-        "Keep identifying details from the case label in the item notes, alongside photos of its colour, style and damaged hardware."
+        "Can RepairPOS manage suitcase wheel, handle and zip repairs?",
+        "Yes. Each case can have several repair services, with separate instructions, hardware charges, worker assignments and completion records."
       ],
       [
-        "Can wheel, handle and zip repairs share one suitcase record?",
-        "Add each repair as a separate service on the case, with its own instructions, assigned worker, charge and completion record."
+        "Does it support promised dates for repairs before a customer travels?",
+        "Orders retain the agreed finish date and time, with travel deadlines and any special requirements kept in the accompanying notes."
       ],
       [
-        "How do I record the replacement wheel or handle fitted?",
-        "Add the selected hardware to the case’s repair with its quantity and price, keeping any matching or finish instructions in the notes."
+        "Can it distinguish different cases from the same luggage set?",
+        "Each suitcase has its own description, identifying notes, photos, status and location, even when matching cases share one customer order."
       ],
       [
-        "Can I record a luggage repair deadline before a customer travels?",
-        "Set the agreed finish date and time on the order, and note the travel deadline so staff can review the customer’s requirements."
+        "Can replacement luggage hardware be included in repair quotes?",
+        "Wheels, handles, zips and other selected components are linked to the case’s repair charges, alongside labour, deposits and remaining payments."
       ],
       [
-        "How can staff distinguish cases from the same luggage set?",
-        "Give each case its own description, size and identifying photos, with separate repair progress and storage locations within the customer order."
+        "Does it keep suitcase condition and repair history together?",
+        "Case records retain arrival and completion photos, while earlier customer orders provide a reference for previous wheel, handle and zip work."
       ]
     ],
     "ctaTitle": "See RepairPOS for your luggage repair business",
@@ -1148,24 +1148,24 @@
     ],
     "faqs": [
       [
-        "What should I record before accepting a sneaker restoration?",
-        "Keep the pair’s style, colour, materials and visible condition with intake photos and the customer’s requested cleaning or restoration finish."
+        "Can RepairPOS manage sneaker cleaning and restoration orders?",
+        "Yes. It combines pair records, cleaning and repair services, finishing instructions, condition photos and payments for sneaker restoration businesses."
       ],
       [
-        "Can cleaning, recolouring and stitching be listed separately?",
-        "Add the services your shop agrees to carry out separately on the pair, each with its own instructions, charge and completion record."
+        "Does it support before-and-after photos of restored sneakers?",
+        "Arrival and completion photos remain with each pair, alongside its condition notes and the customer’s agreed restoration finish."
       ],
       [
-        "How do I keep the agreed sneaker colour or finish clear?",
-        "Record the customer’s chosen finish in the service notes, with reference photos where useful for the person doing the restoration."
+        "Can cleaning, recolouring and stitching have different prices?",
+        "Each agreed service can have its own instructions, worker and charge, with any materials and customer payments kept on the order."
       ],
       [
-        "Can I compare intake and finished-pair photographs?",
-        "Keep arrival and completion photos on the same sneaker record so staff can review them alongside the original condition and service instructions."
+        "Can several pairs from a sneaker collector be tracked separately?",
+        "Each pair has its own identifying details, restoration services, progress and shelf location within the collector’s customer order."
       ],
       [
-        "How do I manage several pairs for a sneaker collector?",
-        "Give each pair its own identifying details, restoration services, status and shelf location while keeping the charges on one customer order."
+        "Can it manage restoration deposits and ready-to-collect messages?",
+        "RepairPOS keeps agreed restoration charges, deposits and outstanding balances together, with email or SMS collection updates available for the customer."
       ]
     ],
     "ctaTitle": "See RepairPOS for your sneaker restoration business",
@@ -1217,24 +1217,24 @@
     ],
     "faqs": [
       [
-        "Where should I record bridal fitting measurements and hem instructions?",
-        "Keep the agreed measurements, hem length and fitting notes with the dress, including relevant shoe or undergarment details supplied by the customer."
+        "Is RepairPOS suitable for bridal and wedding dress alterations?",
+        "Yes. It connects dress records, fitting measurements, alteration tasks, promised dates and payments for the sewing team and customer counter."
       ],
       [
-        "Can bodice, hem and bustle alterations be assigned separately?",
-        "List each alteration as its own service on the dress, with the seamstress’s instructions, assigned worker and individual charge."
+        "Can it keep detailed fitting and hem instructions with each dress?",
+        "Dress notes and reference photos hold the agreed measurements, hem length and relevant fitting details for the person carrying out the alterations."
       ],
       [
-        "Can I keep the wedding date and promised collection date together?",
-        "Set the agreed finish date on the order and keep the wedding date and any fitting arrangements in the accompanying notes."
+        "Can bodice, hem and bustle work be assigned to different staff?",
+        "Each alteration can have its own worker, instructions, price and completion record while remaining connected to the same dress."
       ],
       [
-        "How do I document lace, trims and existing dress damage?",
-        "Add intake photos and condition notes to the dress record so the sewing team can review them alongside the agreed alterations."
+        "Does it support wedding deadlines and promised collection dates?",
+        "The order holds the agreed finish date, with wedding dates and fitting arrangements available in its notes for the team to review."
       ],
       [
-        "Can I take a bridal alteration deposit and collect the balance later?",
-        "Record the deposit against the dress’s agreed alteration charges, then check and settle the remaining balance when the garment is collected."
+        "Can bridal alteration quotes include deposits and a final balance?",
+        "RepairPOS brings individual alteration charges and payments together, with emailed quotes, recorded deposits and the remaining amount due when the dress is collected."
       ]
     ],
     "ctaTitle": "See RepairPOS for your bridal alterations business",
@@ -1286,24 +1286,24 @@
     ],
     "faqs": [
       [
-        "What should an electric scooter repair record include?",
-        "Record the scooter model, serial or identifying details, reported symptoms and visible condition, with a note of the charger supplied."
+        "Can RepairPOS manage electric scooter workshop repairs?",
+        "Yes. It combines scooter records, reported faults, technician services, fitted parts, quotes and customer payments from drop-off through to collection."
       ],
       [
-        "Can tyre and brake jobs be tracked separately on a scooter?",
-        "Add each agreed mechanical repair as its own service, with the relevant instructions, worker, parts and completion record."
+        "Can tyre and brake repairs have separate progress on the same scooter?",
+        "Each agreed repair can have its own instructions, worker, parts and completion record, while remaining connected to the scooter’s order."
       ],
       [
-        "Where can I record a scooter charging concern?",
-        "Keep the owner’s description, supplied charger details and workshop assessment findings in the item and service notes for that scooter."
+        "Does it keep scooter identification and supplied charger details together?",
+        "The scooter record holds model and serial-number notes, condition photos, supplied charger details and the customer’s reported symptoms."
       ],
       [
-        "Can I quote for scooter parts and labour on the same order?",
-        "Add tyres, brake parts or other selected components alongside the agreed repair services, then email the quote and record any deposit."
+        "Can scooter parts and repair labour appear on the same quote?",
+        "RepairPOS links selected tyres, brake components and other parts with service charges, emailed quotes, deposits and outstanding payments."
       ],
       [
-        "How do I keep scooter storage and collection details clear?",
-        "Update the scooter’s status and workshop location as work progresses, then send a ready-to-collect message when the agreed repair is complete."
+        "Can it track scooters in the workshop and send collection messages?",
+        "Each scooter has its own status and recorded storage location, with email or SMS updates available when the agreed repair is ready."
       ]
     ],
     "ctaTitle": "See RepairPOS for your electric scooter repair business",
@@ -1355,24 +1355,24 @@
     ],
     "faqs": [
       [
-        "How do I record an intermittent amplifier or speaker fault?",
-        "Keep the owner’s description, affected channel and conditions in which the issue appears in the unit’s notes, alongside the technician’s findings."
+        "Can RepairPOS manage amplifier, speaker and hi-fi repair jobs?",
+        "Yes. It combines equipment records, reported symptoms, technician services, component charges and payments for audio equipment left at the workshop."
       ],
       [
-        "Can an amplifier, speakers and turntable share one repair order?",
-        "Record each unit separately so its identifying details, assessment services, charges and progress remain distinct within the customer order."
+        "Can several units in a hi-fi system have different repair progress?",
+        "Amplifiers, speakers and turntables can have separate records, assessments and statuses within the same customer order, keeping each unit’s progress distinct."
       ],
       [
-        "Where can I list remotes, cables and other hi-fi accessories?",
-        "Keep supplied accessories in the relevant unit’s item notes, with intake photos to help check what should be returned."
+        "Does it retain descriptions of intermittent or channel-specific audio faults?",
+        "Unit and service notes keep the owner’s reported symptoms, affected channels and technician findings together, providing a shared reference for the workshop."
       ],
       [
-        "Can I price hi-fi assessment and component repairs separately?",
-        "Add the assessment and agreed repair work as separate services, with replacement components recorded against the unit receiving them."
+        "Can it quote separately for hi-fi assessment and component repairs?",
+        "Assessment and repair services can have individual charges, with selected components, emailed estimates and customer payments connected to the relevant unit."
       ],
       [
-        "Can I review past audio repairs when equipment returns?",
-        "Open the customer’s earlier orders to review the recorded faults, service notes, fitted components and condition photos for their equipment."
+        "Does it support service history for returning audio equipment?",
+        "Earlier customer orders retain recorded faults, fitted components, service notes and photos, giving technicians context when the same equipment needs further work."
       ]
     ],
     "ctaTitle": "See RepairPOS for your audio and hi-fi repair business",
