@@ -11,8 +11,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 <body>
 <?php include __DIR__ . '/header.php'; ?>
 <main class="industry-page">
-  <section class="contact-banner <?= $escape($industry['hero']) ?>">
-    <div class="hero-overlay"></div>
+  <section class="contact-banner service-banner">
     <div class="container px-4 px-lg-5 position-relative">
       <div class="contact-banner-content">
         <div class="eyebrow"><?= $escape($industry['name']) ?> software</div>

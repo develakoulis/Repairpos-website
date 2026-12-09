@@ -15,28 +15,17 @@ $pageDescription = "RepairPOS is a software company based in London, helping rep
 <main class="flex-grow-1">
   <section class="section-padding" aria-labelledby="about-heading">
     <div class="container px-4 px-lg-5">
-      <header class="row mb-4">
-        <div class="col-lg-9">
-          <h1 class="display-5 fw-bold mb-2" id="about-heading">About RepairPOS</h1>
-        </div>
-      </header>
-
-      <div class="pricing-card p-4 p-md-5">
-        <div class="row g-4 g-lg-5 align-items-stretch">
-          <div class="col-lg-5 d-flex">
-            <figure class="about-shop-photo mb-0">
-              <img src="/assets/images/about-workshop.webp" alt="Wooden repair workbench with a few hand tools in a softly lit workshop" width="1122" height="1402" decoding="async">
-            </figure>
-          </div>
-          <div class="col-lg-7">
-            <h2 class="h3 mb-4">Software tailored to your workshop</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-9 col-xl-8">
+          <div class="pricing-card p-4">
+            <h1 class="fs-3 fw-bold text-white mb-3" id="about-heading">Software tailored to your workshop</h1>
             <p>
               RepairPOS is a software company based in London, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.
             </p>
-            <p class="mb-4">
+            <p class="mb-3">
               We’re passionate about helping repair businesses simplify their day-to-day work without making technology feel overwhelming. Every workshop has its own routines and priorities, so we take time to understand yours and tailor the setup to the way your team works.
             </p>
-            <div class="mb-4">
+            <div class="mb-3">
               <div class="fw-semibold">Damon</div>
               <div class="text-muted-custom">Founder, RepairPOS</div>
             </div>

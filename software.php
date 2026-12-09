@@ -10,7 +10,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <main class="industry-page">
-  <header class="contact-banner niche-banner">
+  <header class="contact-banner service-banner">
     <div class="container px-4 px-lg-5">
       <div class="contact-banner-content">
         <div class="eyebrow mb-3">Software for your trade</div>

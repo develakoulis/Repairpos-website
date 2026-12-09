@@ -1,0 +1,97 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<div id="repairpos-banner-preview" aria-label="Neutral RepairPOS service banner mockup">
+  <section class="rp-neutral-banner" aria-labelledby="rp-preview-title">
+    <div class="rp-banner-copy">
+      <p class="rp-eyebrow">Printer repair software</p>
+      <h1 id="rp-preview-title">Printer repair shop software.</h1>
+      <p class="rp-description">Manage workshop printer repairs, from error reports to assessment and collection. RepairPOS keeps model details, technician findings, replacement components, repair prices and customer payments together on the order.</p>
+      <button class="rp-demo" type="button">Book a Demo</button>
+    </div>
+  </section>
+</div>
+<style>
+  #repairpos-banner-preview {
+    --rp-preview-accent: #7b5a45;
+    --rp-preview-glow: 0.10;
+    --rp-preview-padding: 64px;
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    color: #f3eee7;
+    color-scheme: dark;
+  }
+  #repairpos-banner-preview * { box-sizing: border-box; }
+  #repairpos-banner-preview .rp-neutral-banner {
+    display: flex;
+    align-items: center;
+    min-height: 450px;
+    padding: var(--rp-preview-padding) clamp(24px, 6.5vw, 64px);
+    background:
+      radial-gradient(ellipse at 90% 40%, rgba(176,139,111,var(--rp-preview-glow)), transparent 65%),
+      linear-gradient(110deg, #100e0c 0%, #191510 55%, #292019 100%);
+    border-block: 1px solid rgba(201,167,122,0.16);
+  }
+  #repairpos-banner-preview .rp-banner-copy { width: 100%; max-width: 620px; }
+  #repairpos-banner-preview .rp-eyebrow {
+    margin: 0 0 26px;
+    color: #b08b6f;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  #repairpos-banner-preview h1 {
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: clamp(30px, 5.4vw, 44px);
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+  }
+  #repairpos-banner-preview .rp-description {
+    max-width: 540px;
+    margin: 0;
+    color: rgba(243,238,231,0.76);
+    font-size: 17px;
+    line-height: 1.75;
+    font-weight: 400;
+  }
+  #repairpos-banner-preview .rp-demo {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 28px;
+    padding: 14px 25px;
+    border: 1px solid rgba(176,139,111,0.30);
+    border-radius: 11px;
+    background: linear-gradient(180deg, var(--rp-preview-accent), #624733);
+    font-family: inherit;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  @media (max-width: 480px) {
+    #repairpos-banner-preview .rp-neutral-banner { min-height: 0; }
+    #repairpos-banner-preview .rp-description { font-size: 16px; }
+  }
+</style>
+<script>
+  (() => {
+    const root = document.getElementById('repairpos-banner-preview');
+    const state = { warmth: 10, spacing: 64, accent: '#7b5a45' };
+    function render() {
+      root.style.setProperty('--rp-preview-glow', state.warmth / 100);
+      root.style.setProperty('--rp-preview-padding', state.spacing + 'px');
+      root.style.setProperty('--rp-preview-accent', state.accent);
+    }
+    render();
+    if (globalThis.Tweak) {
+      const tweak = new Tweak({ container: root, onChange: render });
+      tweak.addSlider(state, 'warmth', { label: 'Background warmth', min: 0, max: 30, unit: '%' });
+      tweak.addSlider(state, 'spacing', { label: 'Vertical spacing', min: 32, max: 100, unit: 'px' });
+      tweak.addColorPicker(state, 'accent', { label: 'Button colour' });
+    }
+  })();
+</script>

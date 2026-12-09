@@ -3,8 +3,6 @@ $nichePages = json_decode(file_get_contents(__DIR__ . '/niche-pages.json'), true
 $niche = $nichePages[$nicheId];
 $pageTitle = $niche['title'];
 $pageDescription = $niche['description'];
-$bannerPath = '/assets/images/industry-banners/' . $niche['file'] . '.webp';
-$bannerUrl = $bannerPath . '?v=' . filemtime(__DIR__ . '/..' . $bannerPath);
 $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 ?>
 <!DOCTYPE html>
@@ -13,7 +11,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 <body>
 <?php include __DIR__ . '/header.php'; ?>
 <main class="industry-page niche-page">
-  <section class="contact-banner niche-banner" style="--niche-banner-image: url('<?= $escape($bannerUrl) ?>')">
+  <section class="contact-banner service-banner">
     <div class="container px-4 px-lg-5">
       <div class="contact-banner-content">
         <div class="eyebrow"><?= $escape($niche['name']) ?> software</div>

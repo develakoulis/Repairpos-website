@@ -12067,172 +12067,21 @@ footer a:hover {
   background: rgba(255,255,255,0.06);
 }
 
-/* HERO IMAGES INDUSTRY PAGES */
-.shoe-repair-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/shoe-repair-software-hero.png')
-      72% center / cover no-repeat;
-}
-.bike-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/bike-repair-shop-software-hero.png')
-      72% center / cover no-repeat;
+/* Shared neutral banner for service pages. */
+.service-banner {
+  position: relative;
+  min-height: 450px;
+  padding: 4rem 0;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 90% 40%, rgba(176,139,111,0.10), transparent 65%),
+    linear-gradient(110deg, #100e0c 0%, #191510 55%, #292019 100%);
+  border-bottom: 1px solid var(--rp-border);
 }
 
-.mobile-phone-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/mobile-phone-repair-shop-hero.png')
-      72% center / cover no-repeat;
-}
-
-.dry-cleaning-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/dry-cleaning-pos-software-hero.png')
-      72% center / cover no-repeat;
-}
-
-.computer-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/industry-banners/computer-repair-shop-software.webp')
-      72% center / cover no-repeat;
-}
-
-.tailor-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/tailor-shop-software-hero.png')
-      72% center / cover no-repeat;
-}
-
-.jewellery-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/jewellery-repair-shop-software-hero.png')
-      72% center / cover no-repeat;
-}
-
-.watch-contact-banner {
-    position: relative;
-    min-height: 680px;
-
-    display: flex;
-    align-items: center;
-
-    overflow: hidden;
-
-    background:
-      linear-gradient(
-        90deg,
-        rgba(8, 8, 8, 0.96) 0%,
-        rgba(12, 12, 12, 0.82) 34%,
-        rgba(18, 18, 18, 0.28) 68%,
-        rgba(8, 8, 8, 0.58) 100%
-      ),
-      url('../assets/images/watch-repair-shop-hero.png')
-      72% center / cover no-repeat;
+@media (max-width: 991px) {
+  .service-banner { min-height: 0; }
 }
 
 /* HOW IT WORKS */
@@ -12436,28 +12285,12 @@ footer a:hover {
 .how-dashboard-screen { max-width: none; }
 .how-dashboard-screen img { height: auto; max-height: 440px; }
 
-/* Niche landing pages use the same banner and cards as the main industries. */
-.niche-banner {
-  min-height: 680px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, rgba(8,8,8,0.96) 0%, rgba(12,12,12,0.82) 34%, rgba(18,18,18,0.28) 68%, rgba(8,8,8,0.58) 100%),
-    var(--niche-banner-image, url('../assets/images/service-workshop-banner.webp')) 72% center / cover no-repeat;
-}
 .software-menu { padding: 1rem; max-height: calc(100vh - 110px); overflow-y: auto; }
 .software-menu .dropdown-item { white-space: normal; padding: 0.4rem 0.75rem; line-height: 1.4; }
 .software-menu .dropdown-header { color: #d4b18e; white-space: normal; }
 .software-menu-main { border-left: 2px solid #b08b6f; }
 .software-menu-main .dropdown-item { font-weight: 600; }
 @media (max-width: 991px) {
-  .niche-banner {
-    min-height: 0;
-    background-image:
-      linear-gradient(90deg, rgba(8,8,8,0.94), rgba(8,8,8,0.72)),
-      var(--niche-banner-image, url('../assets/images/service-workshop-banner.webp'));
-  }
   .navbar #mainNav { max-height: calc(100dvh - 96px); overflow-y: auto; overscroll-behavior: contain; }
   .navbar .software-menu { max-height: none; overflow: visible; }
 }
@@ -12465,9 +12298,6 @@ footer a:hover {
   .navbar .container { position: relative; }
   .navbar .nav-item.dropdown { position: static; }
   .navbar .software-menu { width: min(1120px, calc(100vw - 3rem)); right: 0; left: auto; }
-}
-.bag-repair-contact-banner {
-  background-image: linear-gradient(90deg, rgba(8, 8, 8, 0.96) 0%, rgba(12, 12, 12, 0.82) 34%, rgba(18, 18, 18, 0.28) 68%, rgba(8, 8, 8, 0.58) 100%), url('../assets/images/bag-repair.png');
 }
 .industry-screen { max-width: none; }
 .industry-screen img { height: auto; max-height: 440px; }
@@ -12501,22 +12331,6 @@ footer a:hover {
 .service-faqs .accordion-button::after { filter: brightness(0) invert(0.75); }
 .service-faqs .accordion-body { font-size: 1.125rem; line-height: 1.65; }
 
-.about-shop-photo {
-  position: relative;
-  width: 100%;
-  min-height: 320px;
-  overflow: hidden;
-  border-radius: 0.75rem;
-}
-
-.about-shop-photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
 .workflow-content p {
   font-size: 1.125rem;
   line-height: 1.6;
