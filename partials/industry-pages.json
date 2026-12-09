@@ -63,7 +63,29 @@
         "text": "Look up previous repairs, photos and notes for returning customers."
       }
     ],
-    "summary": "Keep repair details, materials and collection information together for every pair."
+    "summary": "Keep repair details, materials and collection information together for every pair.",
+    "faqs": [
+      [
+        "What should I record when booking a shoe repair?",
+        "Record the pair’s colour, style and condition, then add the requested sole, heel or stitching work, agreed price and promised finish date."
+      ],
+      [
+        "Can one pair have both a resole and heel repairs?",
+        "Add resoling and heel work as separate services on the same pair, with their own instructions, charges and completion records."
+      ],
+      [
+        "How do I keep track of sole and heel materials?",
+        "Add the soles, heel blocks and other materials used to the pair’s repair, with quantities and prices from your stock catalogue."
+      ],
+      [
+        "Can I compare the shoes before and after repair?",
+        "Keep intake and completion photos on the pair’s item record, alongside notes about scuffs, stitching and the agreed finish."
+      ],
+      [
+        "How do counter staff find a finished pair?",
+        "Record its collection shelf location and repair status, then check the order’s remaining balance when the customer returns."
+      ]
+    ]
   },
   "bike": {
     "id": "bike",
@@ -129,7 +151,29 @@
         "text": "Text or email riders when their bike is ready to collect."
       }
     ],
-    "summary": "Keep bike details, mechanic instructions and service charges on the repair order."
+    "summary": "Keep bike details, mechanic instructions and service charges on the repair order.",
+    "faqs": [
+      [
+        "Can I record e-bike batteries and chargers at intake?",
+        "List the bicycle model, identifying details and any battery or charger in the item notes, with photos to help check the return."
+      ],
+      [
+        "How do I separate a bike service from an extra repair?",
+        "Add the routine service and additional brake, gear or wheel work separately, with instructions and a mechanic assigned to each task."
+      ],
+      [
+        "Can fitted bike parts be charged with the labour?",
+        "Add brake pads, cables or drivetrain components to the bicycle’s repair, with their quantities and prices alongside the mechanic’s service charges."
+      ],
+      [
+        "Where can mechanics record checks before returning a bicycle?",
+        "Keep brake, shifting and other completed checks in the bike’s repair notes so the counter can review the work before handover."
+      ],
+      [
+        "Can riders receive a message when their bike is ready?",
+        "Send a collection text or email from the order once the service is complete, with the remaining balance available to staff."
+      ]
+    ]
   },
   "computer": {
     "id": "computer",
@@ -195,7 +239,29 @@
         "text": "Review earlier faults, fitted parts and repair notes for returning customers."
       }
     ],
-    "summary": "Keep device details, diagnostic findings and repair charges available to your team."
+    "summary": "Keep device details, diagnostic findings and repair charges available to your team.",
+    "faqs": [
+      [
+        "Can I charge for computer diagnostics before quoting a repair?",
+        "Add diagnostics as a separately priced service, then record the proposed repair and parts on the same order after assessment."
+      ],
+      [
+        "How do I match a laptop to the charger left with it?",
+        "Record the laptop’s identifying details and the supplied charger in its item notes, using intake photos as a reference at collection."
+      ],
+      [
+        "Where can technicians record an intermittent computer fault?",
+        "Keep the customer’s description, when the fault occurs and the technician’s findings in the device’s item and service notes."
+      ],
+      [
+        "Can a customer’s laptop and desktop have different repair progress?",
+        "Give each computer its own item record, services, status and location within the same customer order."
+      ],
+      [
+        "What can staff check before handing back a repaired computer?",
+        "Review the recorded repair checks, fitted components, listed accessories and outstanding balance before finalising the order and issuing a receipt."
+      ]
+    ]
   },
   "phone": {
     "id": "phone",
@@ -261,7 +327,29 @@
         "text": "Text or email customers when their phone is ready to collect."
       }
     ],
-    "summary": "Keep handset details, repair checks and collection information with each phone."
+    "summary": "Keep handset details, repair checks and collection information with each phone.",
+    "faqs": [
+      [
+        "How can phone repair software distinguish similar handsets?",
+        "Keep the model, colour and identifying details, including IMEI where needed, in each handset’s notes alongside its intake photos."
+      ],
+      [
+        "Can I document screen damage before a phone repair?",
+        "Add arrival photos showing cracked glass, casing wear and other visible damage to the handset’s record before work begins."
+      ],
+      [
+        "Can a screen replacement and battery repair share one ticket?",
+        "List both services against the same phone, with separate parts, prices and repair instructions so staff can review each job."
+      ],
+      [
+        "Where do I record touch and charging checks after repair?",
+        "Save the completed checks in the phone’s service notes, alongside the technician’s findings and replacement components."
+      ],
+      [
+        "How do I handle payment when a repaired phone is collected?",
+        "Open the handset’s order, review any deposit and take the outstanding balance before finalising the repair and providing the receipt."
+      ]
+    ]
   },
   "watch": {
     "id": "watch",
@@ -327,7 +415,29 @@
         "text": "Text or email owners when their watch is ready to collect."
       }
     ],
-    "summary": "Keep watch details, servicing instructions and collection records together."
+    "summary": "Keep watch details, servicing instructions and collection records together.",
+    "faqs": [
+      [
+        "What details should a watch repair ticket include?",
+        "Record the brand, reference or identifying marks, visible condition and requested work, with intake photos of the case, dial and strap."
+      ],
+      [
+        "Can I book a battery change and strap replacement together?",
+        "Add battery and strap work as separate services on the same watch, with the selected parts and their individual charges."
+      ],
+      [
+        "How do I record the strap size and finish a customer wants?",
+        "Keep the agreed width, colour, material and fitting instructions in the service notes, then add the chosen strap from your catalogue."
+      ],
+      [
+        "Can watchmakers record servicing or pressure-test findings?",
+        "Record any tests your workshop carries out in the watch’s service notes, alongside the work completed and the worker responsible."
+      ],
+      [
+        "How do I locate a watch that is ready to collect?",
+        "Record its bench or collection drawer location and update the repair status so counter staff can find the correct timepiece."
+      ]
+    ]
   },
   "jewellery": {
     "id": "jewellery",
@@ -393,7 +503,29 @@
         "text": "Keep finished-repair photos alongside the original condition record."
       }
     ],
-    "summary": "Keep condition, sizing and repair instructions with each piece of jewellery."
+    "summary": "Keep condition, sizing and repair instructions with each piece of jewellery.",
+    "faqs": [
+      [
+        "How do I document jewellery condition before taking in a repair?",
+        "Record the piece’s metal, identifying marks and visible condition, with photos of settings, stones and existing damage where relevant."
+      ],
+      [
+        "Where can I keep the agreed size for a ring resizing?",
+        "Put the current and requested sizes, measurement system and finishing instructions in the ring’s notes for the jeweller to follow."
+      ],
+      [
+        "Can several pieces of jewellery have separate repair progress?",
+        "Give each ring, chain or bracelet its own item record, services, status and storage location within the customer order."
+      ],
+      [
+        "Can polishing, clasp work and resizing be priced separately?",
+        "List each agreed service against the relevant piece, then add clasps or other findings with their quantities and charges."
+      ],
+      [
+        "How do I keep a jewellery repair quote with the deposit?",
+        "Record the agreed services and prices on the order, email the quote and keep the deposit and collection balance together."
+      ]
+    ]
   },
   "tailor": {
     "id": "tailor",
@@ -459,7 +591,29 @@
         "text": "Keep alteration prices, deposits and collection balances on the order."
       }
     ],
-    "summary": "Keep measurements, sewing instructions and promised dates with the right garment."
+    "summary": "Keep measurements, sewing instructions and promised dates with the right garment.",
+    "faqs": [
+      [
+        "Where do I record measurements for clothing alterations?",
+        "Keep finished lengths, fit adjustments and any fitting reference photos in the garment’s notes so the sewing team can review the agreed work."
+      ],
+      [
+        "Can one tailoring order include several garments?",
+        "Add each garment separately, with its own alteration services, measurements, progress and rail location on the same customer order."
+      ],
+      [
+        "How can I assign different alterations on the same garment?",
+        "List hemming, resizing and zip work as separate services, each with its own instructions and assigned worker."
+      ],
+      [
+        "Can I record a promised date for an urgent alteration?",
+        "Set the agreed finish date and time when booking the order, and keep any event deadline or special instructions in the notes."
+      ],
+      [
+        "How do I track buttons or zips supplied for an alteration?",
+        "Note any customer-supplied materials with the garment, and add shop-supplied zips or buttons to its service charges where applicable."
+      ]
+    ]
   },
   "dry-cleaning": {
     "id": "dry-cleaning",
@@ -525,7 +679,29 @@
         "text": "Text or email customers when their garments are ready."
       }
     ],
-    "summary": "Keep garment care notes, cleaning progress and pickup details together."
+    "summary": "Keep garment care notes, cleaning progress and pickup details together.",
+    "faqs": [
+      [
+        "What garment details can dry cleaning software record?",
+        "Keep fabric, colour, care-label instructions and special handling requests with each garment, supported by intake photos where useful."
+      ],
+      [
+        "Can I record stains and existing damage before cleaning?",
+        "Photograph marked areas, loose trims and visible wear at drop-off, then keep those images with the garment’s original condition notes."
+      ],
+      [
+        "Can cleaning and pressing be listed as different services?",
+        "Add cleaning, pressing and other agreed treatments separately against the garment, with the relevant care instructions and prices."
+      ],
+      [
+        "How do I find finished garments from a mixed cleaning order?",
+        "Track each garment’s status and rail location separately, so staff can see what is ready and gather the correct pieces."
+      ],
+      [
+        "Can I take payment at drop-off and notify customers at pickup?",
+        "Record the initial payment on the order, send a ready-to-collect text or email, and check any balance when garments are returned."
+      ]
+    ]
   },
   "bag": {
     "id": "bag",
@@ -591,6 +767,28 @@
         "text": "Send collection updates and review earlier repairs for returning customers."
       }
     ],
-    "summary": "Keep condition photos, agreed repairs and workshop instructions with each bag."
+    "summary": "Keep condition photos, agreed repairs and workshop instructions with each bag.",
+    "faqs": [
+      [
+        "Can I keep instructions about retaining a bag’s original hardware?",
+        "Record which zip pullers, buckles or branded fittings should be retained, with reference photos and the agreed replacement details in the service notes."
+      ],
+      [
+        "Can zip repairs, handle stitching and restoration share one bag record?",
+        "Add each job as a separate service on the bag, with its own worker, instructions, price and completion record."
+      ],
+      [
+        "How do I document the condition of a leather handbag?",
+        "Photograph corners, handles, lining and existing marks at intake, then keep completion images on the same bag record for comparison."
+      ],
+      [
+        "Where can I record leather colour and finishing requests?",
+        "Keep the agreed colour, stitching and finish in the service instructions, with photos where they help explain the customer’s request."
+      ],
+      [
+        "How can staff tell whether all work on a bag is finished?",
+        "Review the individual services before marking the bag ready, then record its collection location and check the remaining payment."
+      ]
+    ]
   }
 }

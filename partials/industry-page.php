@@ -44,7 +44,13 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="service-panel">
+  <?php
+  $serviceFaqTitle = $industry['name'] . ' software FAQs';
+  $serviceFaqs = $industry['faqs'];
+  include __DIR__ . '/service-faqs.php';
+  ?>
+
+  <section class="service-panel service-panel-alt">
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
         <div><h2><?= $escape($industry['ctaTitle']) ?></h2><p><?= $escape($industry['ctaText']) ?></p></div>

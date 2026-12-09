@@ -12473,6 +12473,34 @@ footer a:hover {
 .industry-screen img { height: auto; max-height: 440px; }
 .industry-page h2 { font-weight: 800; letter-spacing: -0.03em; }
 
+.service-faqs {
+  --bs-accordion-color: #c0b6ad;
+  --bs-accordion-bg: #241d17;
+  --bs-accordion-border-color: var(--rp-border);
+  --bs-accordion-btn-color: var(--rp-text);
+  --bs-accordion-active-color: #d4b18e;
+  --bs-accordion-active-bg: #30251c;
+  --bs-accordion-btn-focus-border-color: #b08b6f;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(176,139,111,0.25);
+}
+
+.service-faqs .accordion-item {
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--rp-border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.service-faqs .accordion-button {
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.service-faqs .accordion-button::after { filter: brightness(0) invert(0.75); }
+.service-faqs .accordion-body { font-size: 1.125rem; line-height: 1.65; }
+
 .about-shop-photo {
   position: relative;
   width: 100%;

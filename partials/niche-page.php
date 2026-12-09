@@ -44,21 +44,11 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding service-panel" aria-labelledby="niche-faq-title">
-    <div class="container px-4 px-lg-5">
-      <div class="section-title mb-4"><h2 id="niche-faq-title"><?= $escape($niche['name']) ?> software questions</h2></div>
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <?php foreach ($niche['faqs'] as $faq): ?>
-            <div class="how-basic-card mb-3">
-              <h3><?= $escape($faq[0]) ?></h3>
-              <p class="mb-0"><?= $escape($faq[1]) ?></p>
-            </div>
-          <?php endforeach; ?>
-        </div>
-      </div>
-    </div>
-  </section>
+  <?php
+  $serviceFaqTitle = $niche['name'] . ' software FAQs';
+  $serviceFaqs = $niche['faqs'];
+  include __DIR__ . '/service-faqs.php';
+  ?>
 
   <section class="service-panel service-panel-alt">
     <div class="container px-4 px-lg-5">
