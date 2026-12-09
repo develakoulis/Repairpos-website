@@ -1,0 +1,9 @@
+{
+  "asset": "assets/images/service-workshop-banner.webp",
+  "method": "Built-in image_gen tool",
+  "references": [
+    "assets/images/shoe-repair-software-hero.png",
+    "assets/images/contact-banner.png"
+  ],
+  "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 website service-page hero photograph for RepairPOS. Reference image 1 (shoe service banner) and reference image 2 (contact workshop): STYLE AND COMPOSITION REFERENCES ONLY. Create a new neutral service workshop banner that looks like it belongs to this exact set of existing banners. Match their cinematic low-key lighting, deep near-black shadows, aged dark timber bench, warm amber highlights, rich brown tones and photographic texture. Put a workshop owner wearing a charcoal shirt and dark brown work apron at a slim unbranded laptop in the right half, torso and natural hands visible, face cropped at the top as in reference 1. Behind: softly defocused service counter and practical storage. Keep subject and laptop in the right half; left half remains a dim workshop environment with usable room for white website copy. General service-business context, no specific repair underway, no shoes, no garments, no electronics parts or industry-specific products. Match the references' close immersive eye-level framing and professional photographic realism, not a modern minimalist interior. No text, signage, logos, watermark, or visible screen interface."
+}

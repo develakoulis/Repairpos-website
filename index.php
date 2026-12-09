@@ -80,26 +80,29 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
   <div class="container px-4 px-lg-5">
 
     <div class="section-title">
-      <h2>Follow a repair order in RepairPOS</h2>
+      <h2>Explore RepairPOS</h2>
 
       <p>
-        Example: Alex leaves black leather heels for a sole repair and a brown leather bag for handle stitching. Follow the same $110 order from booking to collection.
+        See the tools for managing orders, keeping customers updated, taking payments and understanding how your business is performing.
       </p>
     </div>
 
     <?php
     $carouselId = 'workflow-panels';
-    $carouselLabel = 'Example shoe and bag repair order, from booking to collection';
+    $carouselLabel = 'RepairPOS order management, communications, payments and reporting features';
+    $carouselItemType = 'feature';
+    $carouselShowNumbers = false;
     $previewPanels = [
-      ['Book in the heels and bag', 'Alex’s heels need a sole replacement; the bag needs handle stitching. The two repairs total $110.', 'create.webp'],
-      ['Take a $30 deposit', 'Record the deposit against Alex’s order. The remaining $80 is due when the repairs are collected.', 'payment.webp'],
-      ['Track each repair', 'The heels are ready on the shelf while the bag is still with Sam in the workshop.', 'items.webp'],
-      ['Add the repair photos', 'Keep before-and-after photos with the heels, showing their condition and the finished sole repair.', 'photos.webp'],
-      ['Prepare for collection', 'Both repairs are complete. Record storage A12 and choose whether to send Alex a text, an email or both.', 'complete.webp'],
-      ['Collect the $80 balance', 'Take the remaining payment, issue a receipt and hand the heels and bag back to Alex.', 'final-payment.webp'],
+      ['Orders and workshop control', 'Check order statuses, due dates and item locations from the customer order list. See what is working, urgent, quoted or ready.', 'dashboard-table.jpg', '/item-tracking', 'Explore order tracking'],
+      ['Customer email and SMS', 'Tailor messages for bookings, quotes, work updates and collection. Keep the wording relevant to each stage of the customer’s order.', 'showcase/communications-journey.jpg', '/customer-updates', 'Explore customer communications'],
+      ['Sales and business reporting', 'Review sales trends, collected revenue, daily averages and order types across your chosen dates.', 'showcase/sales-reporting.jpg', '/reports', 'Explore reporting'],
+      ['Products, services and stock', 'Keep services, retail products and repair parts in one catalogue, with stock quantities, buying prices and selling prices.', 'products.webp', '/products-and-stock', 'Explore products and stock'],
+      ['Payments and balances', 'Record deposits and final payments, check outstanding balances and issue receipts from the customer order.', 'payment.webp', '/quotes-and-payments', 'Explore payments'],
+      ['Staff and workshop performance', 'Review finalised repair value by worker and department, with average repair values to help you understand completed workshop activity.', 'showcase/workshop-reporting.jpg', '/staff-and-workshop', 'Explore staff and workshop tools'],
     ];
     include __DIR__ . '/partials/screenshot-carousel.php';
     ?>
+    <p class="how-demo-note text-center mt-3 mb-0">Sample data shown. Select any screenshot to enlarge.</p>
 
   </div>
 </section>
