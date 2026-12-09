@@ -25,7 +25,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
   <section class="section-padding service-panel service-panel-alt" aria-labelledby="niche-features-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
-        <h2 id="niche-features-title"><?= $escape($niche['featuresTitle']) ?></h2>
+        <h2 id="niche-features-title">Features for your workshop</h2>
         <p><?= $escape($niche['context']) ?></p>
       </div>
       <div class="row g-3 g-lg-4">
@@ -39,11 +39,14 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
           </div>
         <?php endforeach; ?>
       </div>
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-light" href="/features">See all RepairPOS features</a>
+      </div>
     </div>
   </section>
 
   <?php
-  $serviceFaqTitle = $niche['name'] . ' software FAQs';
+  $serviceFaqTitle = 'Frequently Asked Questions';
   $serviceFaqs = $niche['faqs'];
   include __DIR__ . '/service-faqs.php';
   ?>

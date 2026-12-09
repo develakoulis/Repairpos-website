@@ -6,7 +6,7 @@
     "audience": "cobblers and shoe repair shops",
     "noun": "pair",
     "plural": "pairs",
-    "headline": "Shoe repair shop software for cobblers.",
+    "headline": "Software for cobblers.",
     "intro": "Manage shoe and boot repairs, from resoles and heel replacements to leather stitching. RepairPOS keeps repair tickets, photos, prices and collection dates together for every pair booked into your shop.",
     "items": [
       [
@@ -94,7 +94,7 @@
     "audience": "bike shops and bicycle workshops",
     "noun": "bike",
     "plural": "bikes",
-    "headline": "Bike repair shop and workshop software.",
+    "headline": "Software for bike workshops.",
     "intro": "Manage bicycle and e-bike servicing, repair bookings and parts sales with RepairPOS. Keep rider-reported faults, mechanic notes, replacement parts and payments together from workshop intake to collection.",
     "items": [
       [
@@ -182,7 +182,7 @@
     "audience": "computer repair shops and IT workshops",
     "noun": "computer",
     "plural": "computers",
-    "headline": "Computer repair shop software.",
+    "headline": "Software for computer repair shops.",
     "intro": "Manage laptop and desktop repairs, from diagnostics to component replacements. RepairPOS keeps device records, technician notes, parts and payments together from the first assessment to collection.",
     "items": [
       [
@@ -270,7 +270,7 @@
     "audience": "phone repair shops and device repair businesses",
     "noun": "phone",
     "plural": "phones",
-    "headline": "Mobile phone repair shop software.",
+    "headline": "Software for phone repair shops.",
     "intro": "Manage screen replacements, battery repairs and handset diagnostics with RepairPOS. Keep phone details, damage photos, repair prices and customer payments together from drop-off to collection.",
     "items": [
       [
@@ -358,7 +358,7 @@
     "audience": "watchmakers and watch repair workshops",
     "noun": "watch",
     "plural": "watches",
-    "headline": "Watch repair shop software.",
+    "headline": "Software for watch repairers.",
     "intro": "Manage battery changes, strap replacements and watch servicing with RepairPOS. Keep identifying details, condition photos, workshop notes and payments together for every watch left with your shop.",
     "items": [
       [
@@ -446,7 +446,7 @@
     "audience": "jewellers and jewellery repair workshops",
     "noun": "piece",
     "plural": "pieces",
-    "headline": "Jewellery repair shop software.",
+    "headline": "Software for jewellery workshops.",
     "intro": "Manage ring resizing, chain repairs and clasp replacements with RepairPOS. Keep condition photos, sizing instructions, repair prices and workshop progress together for every piece left with your shop.",
     "items": [
       [
@@ -534,7 +534,7 @@
     "audience": "tailors and alteration shops",
     "noun": "garment",
     "plural": "garments",
-    "headline": "Tailor shop and alterations software.",
+    "headline": "Software for tailors and alterations shops.",
     "intro": "Manage garment alterations, from hems and resizing to zip replacements. RepairPOS keeps fitting measurements, sewing instructions, alteration prices and promised dates together for every garment booked into your shop.",
     "items": [
       [
@@ -622,7 +622,7 @@
     "audience": "dry cleaners and garment care shops",
     "noun": "garment",
     "plural": "garments",
-    "headline": "Dry cleaning POS software.",
+    "headline": "Software for dry cleaners.",
     "intro": "Manage dry cleaning and pressing orders with RepairPOS. Keep garment details, care notes, service prices and payments together as each item moves from drop-off to the collection rail.",
     "items": [
       [
@@ -710,7 +710,7 @@
     "audience": "bag repair shops and leather restoration workshops",
     "noun": "bag",
     "plural": "bags",
-    "headline": "Bag and leather repair shop software.",
+    "headline": "Software for bag and leather workshops.",
     "intro": "Manage handbag repairs, zip replacements and leather restoration with RepairPOS. Keep condition photos, workshop instructions, repair prices and collection details together for every bag booked into your shop.",
     "items": [
       [
