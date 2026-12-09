@@ -24,7 +24,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding" aria-labelledby="niche-features-title">
+  <section class="section-padding service-panel service-panel-alt" aria-labelledby="niche-features-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="niche-features-title"><?= $escape($niche['featuresTitle']) ?></h2>
@@ -44,7 +44,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding pt-0" aria-labelledby="niche-faq-title">
+  <section class="section-padding service-panel" aria-labelledby="niche-faq-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4"><h2 id="niche-faq-title"><?= $escape($niche['name']) ?> software questions</h2></div>
       <div class="row justify-content-center">
@@ -60,7 +60,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="pb-5">
+  <section class="service-panel service-panel-alt">
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
         <div><h2><?= $escape($niche['ctaTitle']) ?></h2><p><?= $escape($niche['ctaText']) ?></p></div>

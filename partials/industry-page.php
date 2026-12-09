@@ -23,7 +23,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding" aria-labelledby="industry-features-title">
+  <section class="section-padding service-panel service-panel-alt" aria-labelledby="industry-features-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="industry-features-title"><?= $escape($industry['featuresTitle']) ?></h2>
@@ -44,7 +44,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="pb-5">
+  <section class="service-panel">
     <div class="container px-4 px-lg-5">
       <div class="cta-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
         <div><h2><?= $escape($industry['ctaTitle']) ?></h2><p><?= $escape($industry['ctaText']) ?></p></div>

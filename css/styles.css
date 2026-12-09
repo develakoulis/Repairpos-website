@@ -11019,14 +11019,16 @@ footer a,
   border-bottom: 1px solid var(--rp-border);
 }
 
-/* Home sections are deliberate solid panels; other pages retain one canvas tone. */
-.home-page .home-panel {
+/* Solid section panels keep the home and service pages in the same palette. */
+.home-page .home-panel,
+.industry-page .service-panel {
   padding: 4rem 0;
   border-bottom: 1px solid var(--rp-border);
   background: var(--rp-bg);
 }
 
-.home-page .home-panel-alt {
+.home-page .home-panel-alt,
+.industry-page .service-panel-alt {
   background: #241d17;
 }
 
@@ -12470,6 +12472,23 @@ footer a:hover {
 .industry-screen { max-width: none; }
 .industry-screen img { height: auto; max-height: 440px; }
 .industry-page h2 { font-weight: 800; letter-spacing: -0.03em; }
+
+.about-shop-photo {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.about-shop-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
 .workflow-content p {
   font-size: 1.125rem;
   line-height: 1.6;
