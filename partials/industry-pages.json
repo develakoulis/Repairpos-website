@@ -852,11 +852,6 @@
         "text": "Send a text or email when the work is ready, then look up the customer’s order and repair details when they return or enquire.",
         "guide": "customer-updates"
       }
-    ],
-    "caseStudy": {
-      "title": "Developed around specialist leather repairs at Evans",
-      "text": "RepairPOS began with the day-to-day needs of Evans Leather Restoration in Melbourne. See how the team keeps condition photos, several services on one item, workshop progress and payments together.",
-      "url": "/case-studies/evans-shoe-bag-repair"
-    }
+    ]
   }
 }

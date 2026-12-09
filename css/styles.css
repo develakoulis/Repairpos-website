@@ -10850,7 +10850,7 @@ html {
 }
 
 :root {
-  --rp-bg: #111111;
+  --rp-bg: #1c1713;
   --rp-panel: #171717;
   --rp-panel-2: #1f1f1f;
 
@@ -10871,14 +10871,7 @@ body {
   margin: 0;
   font-family: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--rp-text);
-  background:
-    radial-gradient(
-      circle at top,
-      #1c1713 0%,
-      #171310 38%,
-      #120f0d 68%,
-      #0d0b09 100%
-    );
+  background: var(--rp-bg);
 }
 
 a {
@@ -11021,8 +11014,7 @@ footer a,
 /* FEATURE STRIP */
 
 .feature-strip {
-  background:
-    linear-gradient(180deg, #1a1410 0%, #120d09 100%);
+  background: var(--rp-bg);
   border-top: 1px solid var(--rp-border);
   border-bottom: 1px solid var(--rp-border);
 }
@@ -11260,7 +11252,7 @@ margin-bottom: 1rem;
 footer {
   padding: 2rem 0;
   color: var(--rp-muted);
-  background: #0b0806;
+  background: var(--rp-bg);
 }
 
 footer .footer-brand {
@@ -12153,7 +12145,7 @@ footer a:hover {
         rgba(18, 18, 18, 0.28) 68%,
         rgba(8, 8, 8, 0.58) 100%
       ),
-      url('../assets/images/computer-repair-shop-software-hero.png')
+      url('../assets/images/industry-banners/computer-repair-shop-software.webp')
       72% center / cover no-repeat;
 }
 
