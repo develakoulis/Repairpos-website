@@ -32,18 +32,7 @@
             Software
           </a>
 
-          <ul class="dropdown-menu dropdown-menu-dark">
-
-            <li><a class="dropdown-item" href="/shoe-repair-shop-software">Shoe repair shop</a></li>
-            <li><a class="dropdown-item" href="/tailor-shop-software">Tailor</a></li>
-            <li><a class="dropdown-item" href="/watch-repair-shop-software">Watch repair shop</a></li>
-            <li><a class="dropdown-item" href="/jewellery-repair-shop-software">Jewellery repair shop</a></li>
-            <li><a class="dropdown-item" href="/dry-cleaning-pos-software">Dry cleaning</a></li>
-            <li><a class="dropdown-item" href="/bike-repair-shop-software">Bike repair shop</a></li>
-            <li><a class="dropdown-item" href="/mobile-phone-repair-shop-software">Mobile phone repair shop</a></li>
-            <li><a class="dropdown-item" href="/computer-repair-shop-software">Computer repair shop</a></li>
-
-          </ul>
+          <?php include __DIR__ . '/software-navigation.php'; ?>
 
         </li>
 

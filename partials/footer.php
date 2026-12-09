@@ -11,6 +11,7 @@
       </div>
 
       <div class="footer-links">
+        <a href="/software">All Industries</a>
         <a href="/how-it-works">How It Works</a>
         <a href="/repairpos-guides">User Guides</a>
         <a href="/features">Features</a>

@@ -116,11 +116,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
-          <a href="dry-cleaning-pos-software">
-            <img src="assets/images/dry-clean.png" alt="Dry cleaning garments">
-          </a>
-
-          <div class="industry-content">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-basket3"></i></div>
               <h3>
@@ -137,12 +133,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
-
-          <a href="shoe-repair-shop-software">
-            <img src="assets/images/shoe-repair.png" alt="Shoe repair workbench">
-          </a>
-
-          <div class="industry-content">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-hammer"></i></div>
               <h3>
@@ -159,12 +150,19 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
+          <div class="industry-content h-100 border-top-0">
+            <div class="industry-title">
+              <div class="line-icon"><i class="bi bi-bag"></i></div>
+              <h3><a href="bag-repair-shop-software">Bag &amp; Leather Repair</a></h3>
+            </div>
+            <p>Keep condition photos, stitching instructions and zip repairs with each bag.</p>
+          </div>
+        </div>
+      </div>
 
-          <a href="tailor-shop-software">
-            <img src="assets/images/tailor.png" alt="Tailoring studio">
-          </a>
-
-          <div class="industry-content">
+      <div class="col-md-6 col-lg-4">
+        <div class="industry-card">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-scissors"></i></div>
               <h3>
@@ -181,12 +179,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
-
-          <a href="jewellery-repair-shop-software">
-            <img src="assets/images/jewellery-repair-shop-software-hero.png" alt="Jewellery repair workbench">
-          </a>
-
-          <div class="industry-content">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-gem"></i></div>
               <h3>
@@ -203,12 +196,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
-
-          <a href="computer-repair-shop-software">
-            <img src="assets/images/computer-repair.png" alt="Computer repair workbench">
-          </a>
-
-          <div class="industry-content">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-pc-display"></i></div>
               <h3>
@@ -225,12 +213,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 
       <div class="col-md-6 col-lg-4">
         <div class="industry-card">
-
-          <a href="mobile-phone-repair-shop-software">
-            <img src="assets/images/iphone-repair.png" alt="iPhone repair bench">
-          </a>
-
-          <div class="industry-content">
+          <div class="industry-content h-100 border-top-0">
             <div class="industry-title">
               <div class="line-icon"><i class="bi bi-phone"></i></div>
               <h3>
@@ -248,6 +231,10 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
     </div>
   </div>
 </section>
+
+<div class="container px-4 px-lg-5">
+  <p class="how-features-link text-center mb-5"><a href="/software">Explore all repair industries and specialist workshops <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+</div>
 
 <section class="section-padding pt-0" id="pricing">
 

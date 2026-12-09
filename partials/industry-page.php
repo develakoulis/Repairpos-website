@@ -59,6 +59,13 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
         <?php endforeach; ?>
       </div>
       <p class="how-features-link text-center mt-4 mb-0"><a href="/features">See all RepairPOS features</a></p>
+      <?php if (!empty($industry['caseStudy'])): ?>
+        <div class="how-basic-card mt-4">
+          <h3><?= $escape($industry['caseStudy']['title']) ?></h3>
+          <p><?= $escape($industry['caseStudy']['text']) ?></p>
+          <a class="how-guide-link mb-0" href="<?= $escape($industry['caseStudy']['url']) ?>">Read the Evans case study <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      <?php endif; ?>
     </div>
   </section>
 

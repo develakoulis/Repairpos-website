@@ -7,7 +7,7 @@
     "noun": "pair",
     "plural": "pairs",
     "headline": "Shoe repair shop software for cobblers.",
-    "intro": "Manage resoles, heel replacements and leather repairs in RepairPOS. Keep job tickets, photos, prices and collection dates together for every pair booked into your shop.",
+    "intro": "Manage shoe and boot repairs, from resoles and heel replacements to leather stitching. RepairPOS keeps repair tickets, photos, prices and collection dates together for every pair booked into your shop.",
     "items": [
       [
         "Black leather heels",
@@ -26,7 +26,7 @@
     "title": "Shoe Repair POS Software for Cobblers | RepairPOS",
     "hero": "shoe-repair-contact-banner shoe-repair-hero",
     "image": "industry-sequences/shoe-status.jpg",
-    "description": "Shoe repair POS software for cobblers. Record sole and heel repairs, photograph wear and locate finished pairs for a smoother collection.",
+    "description": "Shoe and boot repair shop software for cobblers. Manage repair tickets, sole and heel stock, invoices, deposits and collection details for each pair.",
     "flowTitle": "Shoe repairs, from booking to collection",
     "ctaTitle": "Book a demo for your shoe repair shop",
     "ctaText": "See how RepairPOS handles multi-pair orders, repair charges and collection. We’ll talk through the jobs your shop takes in.",
@@ -53,7 +53,7 @@
         "industry-sequences/collection-payment.jpg"
       ]
     ],
-    "featuresTitle": "Shoe repair software features",
+    "featuresTitle": "Shoe repair ticketing, stock and payments",
     "featuresIntro": "Keep the details needed at a cobbler’s counter and bench, from sole choices and finishing notes to finding a customer’s completed pairs.",
     "features": [
       {
@@ -64,8 +64,8 @@
       },
       {
         "icon": "tools",
-        "title": "Soles, heels and materials",
-        "text": "List sole sheets, heel blocks and other parts against the repair, with quantities and charges alongside the labour.",
+        "title": "Shoe repair inventory and materials",
+        "text": "Keep soles, heel blocks and other repair materials in your stock catalogue. Add the quantities used and their charges to the relevant shoe or boot repair ticket.",
         "guide": "parts-and-materials"
       },
       {
@@ -82,8 +82,8 @@
       },
       {
         "icon": "receipt",
-        "title": "Prices for mixed repair orders",
-        "text": "Quote separately for resoles, heel work and stitching on the same order. Record a deposit and see the balance still due.",
+        "title": "Shoe repair invoices and deposits",
+        "text": "Quote separately for resoles, heel work and stitching, then issue an invoice for the order. Record a deposit and check the balance still due at collection.",
         "guide": "quotes-and-payments"
       },
       {
@@ -102,7 +102,7 @@
     "noun": "bike",
     "plural": "bikes",
     "headline": "Bike repair shop and workshop software.",
-    "intro": "Manage bicycle servicing, repair bookings and parts sales with RepairPOS. Record rider-reported faults, assign mechanics and track workshop jobs through to the final payment.",
+    "intro": "Manage bicycle and e-bike servicing, repair bookings and parts sales with RepairPOS. Record rider-reported faults, assign mechanics and track workshop jobs through to the final payment.",
     "items": [
       [
         "Blue commuter bike",
@@ -121,7 +121,7 @@
     "title": "Bike Repair Shop Software & Workshop POS | RepairPOS",
     "hero": "bike-contact-banner bike-hero",
     "image": "industry-sequences/bike-status.jpg",
-    "description": "Bike workshop POS software for servicing and repairs. Connect reported faults, mechanic’s notes, fitted parts and payments for each bicycle.",
+    "description": "Bike and e-bike repair shop software with repair tickets, mechanic notes, parts and payments. Track each bicycle from workshop intake to collection.",
     "flowTitle": "The bike service and repair process",
     "ctaTitle": "See RepairPOS for your bike workshop",
     "ctaText": "Walk through a bicycle service with parts, mechanic’s notes and payments. Ask us about the work your team handles.",
@@ -148,13 +148,13 @@
         "industry-sequences/collection-payment.jpg"
       ]
     ],
-    "featuresTitle": "Bike workshop software features",
+    "featuresTitle": "Bicycle and e-bike repair workshop features",
     "featuresIntro": "Give mechanics the service details they need, keep fitted parts on the job and make it easier for the counter to answer rider enquiries.",
     "features": [
       {
         "icon": "card-checklist",
-        "title": "Rider-reported faults",
-        "text": "Record the bike’s model, condition and the rider’s description of the problem, ready for the mechanic’s inspection.",
+        "title": "Bicycle repair tickets and e-bike notes",
+        "text": "Create a repair ticket with the bicycle or electric bike model, condition and rider-reported fault. Record any charger or removable battery left with the workshop in the item notes.",
         "guide": "book-in"
       },
       {
@@ -482,7 +482,7 @@
     "noun": "piece",
     "plural": "pieces",
     "headline": "Jewellery repair shop software.",
-    "intro": "Manage ring resizing, chain repairs and clasp replacements with RepairPOS. Record the condition, sizing instructions and agreed price for each piece left with your shop.",
+    "intro": "Manage ring resizing, chain repairs and clasp replacements with jewellery repair tracking software. Record the condition, sizing instructions, agreed price and workshop progress for each piece left with your shop.",
     "items": [
       [
         "Yellow gold ring",
@@ -501,7 +501,7 @@
     "title": "Jewellery Repair Shop Software & POS | RepairPOS",
     "hero": "jewellery-contact-banner jewellery-hero",
     "image": "industry-sequences/jewellery-status.jpg",
-    "description": "Jewellery repair POS software for rings, chains and bracelets. Document condition, agreed sizing, replacement findings and the finished work.",
+    "description": "Jewellery repair tracking software and POS for rings, chains and bracelets. Keep condition photos, sizing instructions, bench locations and payments together.",
     "flowTitle": "Jewellery repairs, from counter to bench",
     "ctaTitle": "See RepairPOS for jewellery repairs",
     "ctaText": "Walk through a resizing or clasp repair with condition photos, workshop notes and payments. Ask us about the repairs you take in.",
@@ -528,7 +528,7 @@
         "industry-sequences/collection-payment.jpg"
       ]
     ],
-    "featuresTitle": "Jewellery repair software features",
+    "featuresTitle": "Jewellery repair tracking and POS features",
     "featuresIntro": "Document each piece before it reaches the jeweller, with the agreed sizing, repair instructions and photographs available at the bench and counter.",
     "features": [
       {
@@ -557,8 +557,8 @@
       },
       {
         "icon": "geo-alt",
-        "title": "Bench and storage locations",
-        "text": "Track each piece’s repair status and recorded bench or drawer, even when several pieces share the same customer order.",
+        "title": "Jewellery repair tracking and storage",
+        "text": "Track each piece’s repair status and recorded bench or drawer, even when several pieces share the same customer order. Check what is still at the jeweller’s bench and what is ready to collect.",
         "guide": "item-tracking"
       },
       {
@@ -577,7 +577,7 @@
     "noun": "garment",
     "plural": "garments",
     "headline": "Tailor shop and alterations software.",
-    "intro": "Manage garment alterations, fitting notes and customer orders in RepairPOS. Keep measurements, alteration prices and promised dates with each garment, from fitting to collection.",
+    "intro": "Manage garment alterations, fitting notes and customer orders with software for tailors and alterations shops. Keep measurements, alteration prices and promised dates with each garment, from fitting to collection.",
     "items": [
       [
         "Navy suit trousers",
@@ -634,8 +634,8 @@
       },
       {
         "icon": "scissors",
-        "title": "Alteration instructions for staff",
-        "text": "Assign hems, resizing or zip work to the person sewing, with the agreed fit and finishing instructions attached to the service.",
+        "title": "Alterations tracking and staff instructions",
+        "text": "Track each garment’s alteration work, assign hems, resizing or zip replacements to the person sewing, and keep the agreed fit and finishing instructions with the service.",
         "guide": "staff-and-workshop"
       },
       {
@@ -672,7 +672,7 @@
     "noun": "garment",
     "plural": "garments",
     "headline": "Dry cleaning POS software.",
-    "intro": "Manage dry cleaning orders, garment care notes and customer payments in RepairPOS. Track individual garments from drop-off through cleaning to their collection rail.",
+    "intro": "Manage dry cleaning orders, garment care notes and customer payments with RepairPOS POS and EPOS software for dry cleaners. Track individual garments from drop-off through cleaning to their collection rail.",
     "items": [
       [
         "Charcoal wool coat",
@@ -691,7 +691,7 @@
     "title": "Dry Cleaning POS Software & Garment Tracking | RepairPOS",
     "hero": "dry-cleaning-contact-banner dry-cleaning-hero",
     "image": "industry-sequences/dry-cleaning-status.jpg",
-    "description": "Dry cleaning POS software with garment care notes, stain photos and rail locations. Manage cleaning charges from drop-off through to pickup.",
+    "description": "Dry cleaning POS and EPOS software with garment tracking, care notes, stain photos and rail locations. Manage cleaning charges from drop-off to collection.",
     "flowTitle": "Dry cleaning, from drop-off to pickup",
     "ctaTitle": "See RepairPOS for your dry cleaning shop",
     "ctaText": "Try a mixed-garment order with care instructions, cleaning charges and collection locations. We’ll show you how staff handle drop-offs and pickups.",
@@ -758,5 +758,105 @@
         "guide": "customer-updates"
       }
     ]
+  },
+  "bag": {
+    "id": "bag",
+    "file": "bag-repair-shop-software",
+    "name": "Bag & leather repair",
+    "audience": "bag repair shops and leather restoration workshops",
+    "noun": "bag",
+    "plural": "bags",
+    "headline": "Bag and leather repair shop software.",
+    "intro": "Manage handbag repairs, zip replacements and leather restoration with RepairPOS. Keep condition photos, workshop instructions, repair prices and collection details together for every bag entrusted to your shop.",
+    "items": [
+      [
+        "Black leather handbag",
+        "Zip replacement",
+        "Ready Shelf",
+        "Replace damaged zip. Preserve the original finish."
+      ],
+      [
+        "Brown leather bag",
+        "Handle stitching repair",
+        "Leather Workshop",
+        "Reinforce both handle attachment points."
+      ]
+    ],
+    "part": "Replacement zip",
+    "title": "Bag & Leather Repair Shop Software | RepairPOS",
+    "hero": "shoe-repair-contact-banner bag-repair-contact-banner",
+    "image": "industry-sequences/bag-status.jpg",
+    "description": "Bag and leather repair shop software for handbags, zip repairs and restoration. Keep condition photos, repair instructions, deposits and collection details together.",
+    "flowTitle": "Bag repairs, from intake to collection",
+    "ctaTitle": "See RepairPOS for your bag repair workshop",
+    "ctaText": "Walk through a bag repair order with condition photos, workshop notes, repair charges and payments. Tell us about the leather repairs your team handles.",
+    "exampleIntro": "Alex brings a black leather handbag for a replacement zip and a brown leather bag for handle stitching. Follow both bags through the same example order.",
+    "sequence": [
+      [
+        "Book in the two bags",
+        "Record the handbag’s zip replacement and the brown bag’s handle stitching, with instructions and an agreed finish date.",
+        "industry-sequences/bag-create.jpg"
+      ],
+      [
+        "Track the leather workshop",
+        "The handbag’s zip repair is ready on the shelf while the brown bag still needs handle stitching in the leather workshop.",
+        "industry-sequences/bag-status.jpg"
+      ],
+      [
+        "Prepare the bags for collection",
+        "Check both repairs, record the ready shelf and choose whether to send Alex a text, an email or both.",
+        "industry-sequences/bag-complete.jpg"
+      ],
+      [
+        "Settle the collection balance",
+        "The sample order totals $110. With a $30 deposit recorded, Alex pays the remaining $80 at collection.",
+        "industry-sequences/collection-payment.jpg"
+      ]
+    ],
+    "featuresTitle": "Bag and leather repair software features",
+    "featuresIntro": "Keep the agreed repair and arrival condition with each bag, so the counter and leather workshop can refer to the same instructions throughout the work.",
+    "features": [
+      {
+        "icon": "camera",
+        "title": "Handbag condition photos",
+        "text": "Photograph worn corners, damaged zips, loose handles and existing marks at intake. Keep the images with the bag as a reference for the repair.",
+        "guide": "repair-photos"
+      },
+      {
+        "icon": "person-badge",
+        "title": "Separate services on one bag",
+        "text": "Record stitching, zip work and leather restoration as separate services on the same item. Assign each service and check what remains before collection.",
+        "guide": "staff-and-workshop"
+      },
+      {
+        "icon": "tools",
+        "title": "Zips, hardware and materials",
+        "text": "Add replacement zips, buckles and other materials to the relevant repair, with quantities and prices alongside the labour.",
+        "guide": "parts-and-materials"
+      },
+      {
+        "icon": "receipt",
+        "title": "Repair quotes and deposits",
+        "text": "Record the agreed work and price for each bag, email a quote and keep the deposit and remaining balance available for collection.",
+        "guide": "quotes-and-payments"
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and shelf locations",
+        "text": "See whether each bag is still in the workshop or ready for collection. Record its location so counter staff can find the right item.",
+        "guide": "item-tracking"
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Collection updates and repair history",
+        "text": "Send a text or email when the work is ready, then look up the customer’s order and repair details when they return or enquire.",
+        "guide": "customer-updates"
+      }
+    ],
+    "caseStudy": {
+      "title": "Developed around specialist leather repairs at Evans",
+      "text": "RepairPOS began with the day-to-day needs of Evans Leather Restoration in Melbourne. See how the team keeps condition photos, several services on one item, workshop progress and payments together.",
+      "url": "/case-studies/evans-shoe-bag-repair"
+    }
   }
 }

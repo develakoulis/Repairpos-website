@@ -23,12 +23,7 @@ $pageDescription = "RepairPOS is a software company based in London and Melbourn
 
       <div class="pricing-card p-4 p-md-5">
         <div class="row g-4 g-lg-5 align-items-stretch">
-          <div class="col-lg-5">
-            <div class="about-workshop-image rounded-3">
-              <img src="/assets/images/contact-banner.png" alt="Repair workshop workbench with hand tools and a brass lamp" width="1719" height="915">
-            </div>
-          </div>
-          <div class="col-lg-7">
+          <div class="col-12">
             <h2 class="h3 mb-4">Software tailored to your workshop</h2>
             <p>
               RepairPOS is a software company based in London and Melbourne, Australia, with the goal of helping repair businesses digitise their workflow. Drawing on personal experience of life in repair shops, we build practical software that helps workshops manage jobs, customers and payments in one place.

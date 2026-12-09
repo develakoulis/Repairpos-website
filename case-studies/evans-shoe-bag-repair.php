@@ -88,6 +88,10 @@ $pageDescription = "How RepairPOS helps Evans manage valuable shoe, bag and leat
                 Evans needs to locate the finished items and account for any deposits before handing them back. RepairPOS records storage locations, payments already taken and the outstanding balance. Staff can find the items, collect the final payment and issue a receipt from the order, with the repair history retained for future enquiries.
               </p>
 
+              <p class="fs-5 mb-4">
+                See the <a href="/bag-repair-shop-software">bag and leather repair shop software</a> page for an example of booking, tracking and collecting a bag repair order.
+              </p>
+
               <h2 class="fw-bolder mb-4 mt-5">Understanding how the business is performing</h2>
 
               <p class="fs-5 mb-4">
