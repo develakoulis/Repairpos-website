@@ -3,6 +3,8 @@ $nichePages = json_decode(file_get_contents(__DIR__ . '/niche-pages.json'), true
 $niche = $nichePages[$nicheId];
 $pageTitle = $niche['title'];
 $pageDescription = $niche['description'];
+$bannerPath = '/assets/images/industry-banners/' . $niche['file'] . '.webp';
+$bannerUrl = $bannerPath . '?v=' . filemtime(__DIR__ . '/..' . $bannerPath);
 $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 ?>
 <!DOCTYPE html>
@@ -11,7 +13,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 <body>
 <?php include __DIR__ . '/header.php'; ?>
 <main class="industry-page niche-page">
-  <section class="contact-banner niche-banner">
+  <section class="contact-banner niche-banner" style="--niche-banner-image: url('<?= $escape($bannerUrl) ?>')">
     <div class="container px-4 px-lg-5">
       <div class="contact-banner-content">
         <div class="eyebrow"><?= $escape($niche['name']) ?> software</div>
@@ -30,7 +32,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
       </div>
       <div class="row g-3 g-lg-4">
         <?php foreach ($niche['features'] as $feature): ?>
-          <div class="col-md-6">
+          <div class="col-md-6 col-xl-4">
             <div class="how-basic-card h-100 d-flex flex-column">
               <div class="feature-icon mb-3"><i class="bi bi-<?= $escape($feature['icon']) ?>" aria-hidden="true"></i></div>
               <h3><?= $escape($feature['title']) ?></h3>

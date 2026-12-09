@@ -12429,7 +12429,7 @@ footer a:hover {
   align-items: center;
   background:
     linear-gradient(90deg, rgba(8,8,8,0.96) 0%, rgba(12,12,12,0.82) 34%, rgba(18,18,18,0.28) 68%, rgba(8,8,8,0.58) 100%),
-    url('../assets/images/service-workshop-banner.webp') 72% center / cover no-repeat;
+    var(--niche-banner-image, url('../assets/images/service-workshop-banner.webp')) 72% center / cover no-repeat;
 }
 .software-menu { padding: 1rem; max-height: calc(100vh - 110px); overflow-y: auto; }
 .software-menu .dropdown-item { white-space: normal; padding: 0.4rem 0.75rem; line-height: 1.4; }
@@ -12437,7 +12437,12 @@ footer a:hover {
 .software-menu-main { border-left: 2px solid #b08b6f; }
 .software-menu-main .dropdown-item { font-weight: 600; }
 @media (max-width: 991px) {
-  .niche-banner { min-height: 0; }
+  .niche-banner {
+    min-height: 0;
+    background-image:
+      linear-gradient(90deg, rgba(8,8,8,0.94), rgba(8,8,8,0.72)),
+      var(--niche-banner-image, url('../assets/images/service-workshop-banner.webp'));
+  }
   .navbar #mainNav { max-height: calc(100dvh - 96px); overflow-y: auto; overscroll-behavior: contain; }
   .navbar .software-menu { max-height: none; overflow: visible; }
 }

@@ -231,13 +231,33 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
         </div>
       </div>
 
+      <div class="col-md-6 col-lg-4">
+        <div class="industry-card">
+          <div class="industry-content h-100 border-top-0">
+            <div class="industry-title">
+              <div class="line-icon"><i class="bi bi-watch"></i></div>
+              <h3><a href="/watch-repair-shop-software">Watch Repair</a></h3>
+            </div>
+            <p>Keep watch condition, servicing instructions and collection details together.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="industry-card">
+          <div class="industry-content h-100 border-top-0">
+            <div class="industry-title">
+              <div class="line-icon"><i class="bi bi-grid"></i></div>
+              <h3><a href="/software">All / Other Industries</a></h3>
+            </div>
+            <p>Explore software for bike repairs, equipment workshops and other specialist services.</p>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
-
-<div class="container px-4 px-lg-5">
-  <p class="how-features-link text-center mb-5"><a href="/software">Explore all repair industries and specialist workshops <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
-</div>
 
 <section class="section-padding pt-0" id="pricing">
 

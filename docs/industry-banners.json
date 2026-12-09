@@ -1,0 +1,162 @@
+{
+  "method": "Built-in image_gen tool",
+  "styleReferences": [
+    "assets/images/shoe-repair-software-hero.png",
+    "assets/images/service-workshop-banner.webp",
+    "assets/images/contact-banner.png"
+  ],
+  "banners": [
+    {
+      "id": "power-tools",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 hero background for an industry landing page on RepairPOS. Reference image is a COLOUR AND LIGHTING reference only: match its warm amber highlights, muted brown/charcoal palette, rich dark shadows and realistic photographic texture. Create a completely different, believable contemporary service-business scene described below. Editorial photography, natural scale and physically plausible equipment placement. No laptop or computer anywhere. Avoid staged props, antique brass decorations, fake screens, logos, signs, text and watermarks. Layout: actual subject and activity on the RIGHT HALF, LEFT 50 percent is a softly defocused dim continuation of the room with quiet space for a white heading. Wide landscape, not a collage. Scene: A close editorial view of a technician's natural hands inspecting an unplugged cordless drill on a rubber service mat at a practical workbench on the right. Battery removed and resting safely beside it; a few properly scaled service tools, dark practical workshop in soft focus. Torso only, no head portrait. The drill is the clear subject, no saws and no sprawling pile of equipment. Natural candid scene, warm task light.",
+      "asset": "assets/images/industry-banners/power-tool-repair-shop-software.webp",
+      "page": "/power-tool-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "instruments",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 hero background for an industry landing page on RepairPOS. Reference image is a COLOUR AND LIGHTING reference only: match its warm amber highlights, muted brown/charcoal palette, rich dark shadows and realistic photographic texture. Create a completely different, believable contemporary service-business scene described below. Editorial photography, natural scale and physically plausible equipment placement. No laptop or computer anywhere. Avoid staged props, antique brass decorations, fake screens, logos, signs, text and watermarks. Layout: actual subject and activity on the RIGHT HALF, LEFT 50 percent is a softly defocused dim continuation of the room with quiet space for a white heading. Wide landscape, not a collage. Scene: A luthier's natural hands using a small measuring gauge to check the strings near the neck of an acoustic guitar, resting securely on a padded instrument workbench on the RIGHT. Beautiful close-up of worn wood grain and careful craft, cropped dark-shirted torso only, no face, no watch repair props. A few guitar bodies softly blurred on a wall in the background. Restrained warm directional light, intimate real musical-instrument service studio.",
+      "asset": "assets/images/industry-banners/musical-instrument-repair-shop-software.webp",
+      "page": "/musical-instrument-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "electronics",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Independent mixed electronics workshop with a compact radio, a small unbranded electronic device and organised component drawers on the right; technician in a charcoal shirt using a laptop.",
+      "asset": "assets/images/industry-banners/electronics-repair-shop-software.webp",
+      "page": "/electronics-repair-shop-software"
+    },
+    {
+      "id": "camera",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Camera service workshop with an unbranded black mirrorless camera body, two lenses and a closed camera case on the right of the bench; camera technician in a charcoal apron using a laptop.",
+      "asset": "assets/images/industry-banners/camera-repair-shop-software.webp",
+      "page": "/camera-repair-shop-software"
+    },
+    {
+      "id": "appliance",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Small appliance service workshop: compact countertop mixer, kettle and a detached jug neatly on the right of the bench; service technician in a charcoal shirt using a laptop.",
+      "asset": "assets/images/industry-banners/appliance-repair-shop-software.webp",
+      "page": "/appliance-repair-shop-software"
+    },
+    {
+      "id": "coffee",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Espresso machine service workshop: a polished compact stainless-steel espresso machine with portafilter and drip tray on the right; coffee service technician wearing a charcoal apron using a laptop.",
+      "asset": "assets/images/industry-banners/coffee-machine-repair-shop-software.webp",
+      "page": "/coffee-machine-repair-shop-software"
+    },
+    {
+      "id": "vacuum",
+      "prompt": "undefinedA quiet independent vacuum cleaner repair workshop interior without people. A full-size upright vacuum stands naturally on the concrete FLOOR on the RIGHT, beside one compact cylinder cleaner with its hose neatly secured. Wall-mounted attachments and a modest service bench behind, realistic modern workshop storage. Viewed from a service counter at eye level with layered depth. Warm practical light and dark muted interior. No machines perched on a tabletop, no decorative brass jars.",
+      "asset": "assets/images/industry-banners/vacuum-repair-shop-software.webp",
+      "page": "/vacuum-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "sewing",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Sewing-machine service workshop: a classic cream domestic sewing machine with foot pedal and thread spools on the right; female machine technician in a dark apron using a laptop.",
+      "asset": "assets/images/industry-banners/sewing-machine-repair-shop-software.webp",
+      "page": "/sewing-machine-repair-shop-software"
+    },
+    {
+      "id": "clock",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Clock restoration workshop: an antique wooden mantel clock with a round brass dial, a small carriage clock and neatly arranged clockmaker tools on the right; clockmaker in a dark apron using a laptop.",
+      "asset": "assets/images/industry-banners/clock-repair-shop-software.webp",
+      "page": "/clock-repair-shop-software"
+    },
+    {
+      "id": "small-engine",
+      "prompt": "undefinedA close-up editorial photograph of a mechanic's hands using a small hand tool to inspect a compact petrol engine secured at a believable height on a sturdy metal service stand on the RIGHT. The engine is OFF, cooled down, no fuel spilling. Authentic small-engine repair bay, practical steel drawers and concrete floor softly blurred behind. Dark charcoal workwear, no leather apron necessary. Focus on the engine casing and natural hands, face outside frame. Warm task light, real scale, not an oversized tabletop prop.",
+      "asset": "assets/images/industry-banners/small-engine-repair-shop-software.webp",
+      "page": "/small-engine-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "garden-machinery",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 hero background for an industry landing page on RepairPOS. Reference image is a COLOUR AND LIGHTING reference only: match its warm amber highlights, muted brown/charcoal palette, rich dark shadows and realistic photographic texture. Create a completely different, believable contemporary service-business scene described below. Editorial photography, natural scale and physically plausible equipment placement. No laptop or computer anywhere. Avoid staged props, antique brass decorations, fake screens, logos, signs, text and watermarks. Layout: actual subject and activity on the RIGHT HALF, LEFT 50 percent is a softly defocused dim continuation of the room with quiet space for a white heading. Wide landscape, not a collage. Scene: A tidy garden machinery repair workshop photographed from a low doorway angle. One push lawnmower rests on the concrete FLOOR on the right; a covered hedge trimmer hangs properly on a wall rack behind it. Empty sturdy service bench at the back, practical tool storage. No people. Soft late afternoon side light and warm workshop lights. Machinery is on the floor or racks, never on a desk or table.",
+      "asset": "assets/images/industry-banners/garden-machinery-repair-shop-software.webp",
+      "page": "/garden-machinery-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "sharpening",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Professional sharpening workshop: neatly arranged closed scissors, kitchen knives and a circular saw blade on a mat at the right, with a stationary sharpening wheel in the defocused background; craftsperson in a dark apron using a laptop.",
+      "asset": "assets/images/industry-banners/sharpening-shop-software.webp",
+      "page": "/sharpening-shop-software"
+    },
+    {
+      "id": "clipper",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Clipper and grooming equipment service workshop: two unbranded professional hair clippers, detachable blades and a charging stand arranged on the right of the bench; technician in a charcoal apron using a laptop.",
+      "asset": "assets/images/industry-banners/clipper-repair-shop-software.webp",
+      "page": "/clipper-repair-shop-software"
+    },
+    {
+      "id": "printer",
+      "prompt": "undefinedAn editorial service-workshop photograph of a technician in a charcoal polo shirt standing to the RIGHT of an ordinary unbranded desktop laser printer on a sturdy waist-high SERVICE COUNTER, gently opening the paper tray for inspection. Correct human and printer scale, natural hands, no exposed imaginary mechanisms. Side angle, upper face out of frame, dark organised parts shelves softly behind. Warm task lighting, contemporary independent repair business.",
+      "asset": "assets/images/industry-banners/printer-repair-shop-software.webp",
+      "page": "/printer-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "drone",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Drone service workshop: a small unbranded quadcopter, controller and two flight batteries arranged neatly on a mat on the right of the bench; technician in a dark apron using a laptop.",
+      "asset": "assets/images/industry-banners/drone-repair-shop-software.webp",
+      "page": "/drone-repair-shop-software"
+    },
+    {
+      "id": "luggage",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 hero background for an industry landing page on RepairPOS. Reference image is a COLOUR AND LIGHTING reference only: match its warm amber highlights, muted brown/charcoal palette, rich dark shadows and realistic photographic texture. Create a completely different, believable contemporary service-business scene described below. Editorial photography, natural scale and physically plausible equipment placement. No laptop or computer anywhere. Avoid staged props, antique brass decorations, fake screens, logos, signs, text and watermarks. Layout: actual subject and activity on the RIGHT HALF, LEFT 50 percent is a softly defocused dim continuation of the room with quiet space for a white heading. Wide landscape, not a collage. Scene: A luggage repair specialist's natural hands checking a suitcase wheel assembly on the RIGHT. The full-size charcoal suitcase rests on its side on a low padded service cradle, securely supported at a believable height, with a few small wheel fittings in a shallow tray nearby. Candid three-quarter close-up, torso in simple dark workwear, face outside frame. Leather bags hang softly out of focus behind in a real repair shop. Warm soft task light. No huge replacement wheels, no giant suitcase balanced on a desk.",
+      "asset": "assets/images/industry-banners/luggage-repair-shop-software.webp",
+      "page": "/luggage-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "sneaker",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Sneaker restoration studio: a pair of clean unbranded off-white leather low-top trainers, soft cleaning brushes and small neutral care bottles arranged neatly on the right of the bench; restoration craftsperson in a charcoal apron using a laptop.",
+      "asset": "assets/images/industry-banners/sneaker-restoration-software.webp",
+      "page": "/sneaker-restoration-software"
+    },
+    {
+      "id": "bridal",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Bridal alterations studio: an ivory wedding dress on a dress form to the right, delicate lace and a measuring tape on the dark timber counter, soft garment rails behind; female alterations specialist in charcoal clothing using a laptop on the right. Keep the warm cinematic shadows and rich dark wood of the references.",
+      "asset": "assets/images/industry-banners/bridal-alterations-software.webp",
+      "page": "/bridal-alterations-software"
+    },
+    {
+      "id": "scooter",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 hero background for an industry landing page on RepairPOS. Reference image is a COLOUR AND LIGHTING reference only: match its warm amber highlights, muted brown/charcoal palette, rich dark shadows and realistic photographic texture. Create a completely different, believable contemporary service-business scene described below. Editorial photography, natural scale and physically plausible equipment placement. No laptop or computer anywhere. Avoid staged props, antique brass decorations, fake screens, logos, signs, text and watermarks. Layout: actual subject and activity on the RIGHT HALF, LEFT 50 percent is a softly defocused dim continuation of the room with quiet space for a white heading. Wide landscape, not a collage. Scene: A candid electric kick-scooter service workshop. A mechanic in dark practical workwear crouches on the floor to inspect the FRONT WHEEL of one black unbranded electric kick scooter, which stands on the FLOOR at the right. Whole scooter has believable proportions and handlebars, no floating or tabletop placement. Modest modern workshop with concrete floor and organised spanners on a wall. Camera at waist height, three-quarter side view. Warm side light, focused natural moment, face not prominent.",
+      "asset": "assets/images/industry-banners/electric-scooter-repair-shop-software.webp",
+      "page": "/electric-scooter-repair-shop-software",
+      "styleReferences": [
+        "assets/images/contact-banner.png"
+      ],
+      "composition": "Varied natural workshop photography"
+    },
+    {
+      "id": "audio",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide 2:1 RepairPOS service-page hero photograph. The reference images are STYLE AND COMPOSITION references, not the scene to copy. Match the exact existing service-banner family: cinematic low-key lighting, deep near-black shadows, rich warm amber and brown tones, aged dark timber bench, realistic texture, softly defocused practical workshop shelving. Compose the worker's cropped torso, natural hands and slim unbranded laptop on the RIGHT HALF; face cropped at top. Keep LEFT HALF dim and visually quiet for white headline and body copy. Eye-level immersive commercial photography. Show an organised business setting, no active repair in progress. No text, signage, logos, watermark or visible screen UI. Each scene should be distinctive and clearly related to the specified business. Scene: Audio equipment service studio: an unbranded vintage integrated stereo amplifier and a compact turntable with tonearm on the right of a dark wood bench, speaker cabinets softly in the background; audio technician in a charcoal apron using a laptop.",
+      "asset": "assets/images/industry-banners/audio-repair-shop-software.webp",
+      "page": "/audio-repair-shop-software"
+    }
+  ]
+}

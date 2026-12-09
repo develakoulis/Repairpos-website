@@ -30,6 +30,16 @@
         "icon": "credit-card",
         "title": "Quotes, deposits and balances",
         "text": "Price the agreed repair, record any deposit and check the outstanding balance when the owner collects. Email the quote or invoice from the order."
+      },
+      {
+        "icon": "camera",
+        "title": "Condition photos at intake",
+        "text": "Photograph cracked housings, worn cables and any visible damage before work starts. Keep the images with the tool so the counter and workshop can refer to the condition recorded at drop-off."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Bench progress and collection",
+        "text": "Give each tool its own status and storage location, even when several tools share an order. Staff can see which items are ready and where to find the drill, saw or accessories for collection."
       }
     ],
     "faqs": [
@@ -80,6 +90,16 @@
         "icon": "people",
         "title": "Instrument repair history",
         "text": "Look up earlier customer orders when an instrument returns. Review previous repair notes and parts before recording the next adjustment or service."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Setup quotes and deposits",
+        "text": "Price setups, servicing and restoration work separately on the instrument order. Record a deposit against the agreed work, then check the remaining balance before returning the instrument to its owner."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and case locations",
+        "text": "Record whether an instrument is awaiting assessment, on the bench or ready to collect. Keep its storage location with the item so staff can find the right instrument and refer to the accessory notes at handover."
       }
     ],
     "faqs": [
@@ -130,6 +150,16 @@
         "icon": "geo-alt",
         "title": "Separate progress for each device",
         "text": "Track each item’s status and location even when a customer leaves several devices. The counter can see what is finished and what still needs attention."
+      },
+      {
+        "icon": "tools",
+        "title": "Work assigned to each technician",
+        "text": "Assign assessment and repair services to the person doing the work. Keep fault descriptions, proposed repairs and completion notes together so colleagues can understand the next step without another paper job sheet."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Quotes and collection messages",
+        "text": "Email the agreed quote or invoice from the customer order. Use email or SMS to let the owner know when their equipment is ready, with the outstanding balance available to the counter team."
       }
     ],
     "faqs": [
@@ -180,6 +210,16 @@
         "icon": "geo-alt",
         "title": "Bench progress and storage",
         "text": "Assign repair services to a worker and record each item’s status and location. Find the camera or lens when its owner calls or arrives to collect."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Components and service charges",
+        "text": "Record replacement components and servicing charges against the camera or lens receiving the work. Keep quantities and prices with the item so the invoice reflects the parts and labour agreed with the customer."
+      },
+      {
+        "icon": "people",
+        "title": "Previous camera and lens repairs",
+        "text": "Look up a returning customer’s orders to review earlier work on their equipment. Refer to past condition photos, assessment notes and charges when discussing another service or repair with the owner."
       }
     ],
     "faqs": [
@@ -230,6 +270,16 @@
         "icon": "chat-dots",
         "title": "Workshop locations and updates",
         "text": "Record where each appliance is stored and update its status as work progresses. Send a text or email when it is ready to return."
+      },
+      {
+        "icon": "camera",
+        "title": "Appliance condition photographs",
+        "text": "Keep photos of cracked casings, worn fittings and accessories with the appliance record. The images give the workshop a reference for the condition at intake and help staff check the item before handover."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Replacement parts and labour",
+        "text": "Add switches, seals, motors and other replacement parts to the relevant appliance repair. Record quantities and charges alongside the service work so staff can explain the total without checking a separate parts sheet."
       }
     ],
     "faqs": [
@@ -280,6 +330,16 @@
         "icon": "people",
         "title": "Service history for returning owners",
         "text": "Find the customer’s earlier orders and review the service notes and replacement parts when they bring equipment back for more work."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Servicing quotes and balances",
+        "text": "Quote for the agreed service or repair and record any deposit on the customer order. Keep parts and labour charges together, then check the balance before the owner collects their coffee machine."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Machine progress and collection",
+        "text": "Track whether each machine is waiting, being worked on or ready to return. Record its workshop location and send an email or SMS when it is ready so the counter can manage collection."
       }
     ],
     "faqs": [
@@ -330,6 +390,16 @@
         "icon": "geo-alt",
         "title": "Ready-shelf and collection records",
         "text": "Update the cleaner’s status and location when the work is complete. Check the listed attachments and outstanding balance before returning the equipment."
+      },
+      {
+        "icon": "tools",
+        "title": "Servicing instructions for the bench",
+        "text": "Assign inspection, servicing and repair tasks to a worker. Keep the customer’s description of suction, noise or power concerns with the relevant service, alongside the workshop findings and instructions for the agreed work."
+      },
+      {
+        "icon": "people",
+        "title": "Returning customers and past services",
+        "text": "Find previous orders when a customer brings their cleaner back. Review earlier faults, fitted parts and service notes to give the workshop useful context and help the counter answer questions about previous work."
       }
     ],
     "faqs": [
@@ -380,6 +450,16 @@
         "icon": "credit-card",
         "title": "Promised dates and balances",
         "text": "Record the agreed finish date and service price. Keep any deposit and outstanding payment available for the counter when the owner returns."
+      },
+      {
+        "icon": "camera",
+        "title": "Machine condition photographs",
+        "text": "Photograph the machine, supplied accessories and visible wear when it arrives. Keep the images with the item as a reference for the workshop and for checking the machine and its accessories before collection."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Service progress and customer updates",
+        "text": "Give each sewing machine its own status and workshop location. Let the owner know by email or SMS when the service is complete, with the order notes available to staff handling the collection."
       }
     ],
     "faqs": [
@@ -430,6 +510,16 @@
         "icon": "credit-card",
         "title": "Restoration estimates and deposits",
         "text": "Record the agreed charges for servicing and restoration, along with any deposit. Keep the amount remaining available before handing the clock back."
+      },
+      {
+        "icon": "box-seam",
+        "title": "Movement parts and materials",
+        "text": "Record replacement components and materials against the relevant clock service. Keep their quantities and charges beside the labour, so the workshop and counter share a clear record of what the restoration includes."
+      },
+      {
+        "icon": "people",
+        "title": "Clock servicing history",
+        "text": "Review previous customer orders for earlier servicing, restoration notes and condition photos. Keep that history available when an owner returns with the same clock or brings another piece from their collection."
       }
     ],
     "faqs": [
@@ -480,6 +570,16 @@
         "icon": "people",
         "title": "Past repairs and customer orders",
         "text": "Find earlier customer orders to review the recorded work and replacement parts. Use the history as a reference when booking the next workshop visit."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Service estimates and deposits",
+        "text": "Prepare an estimate for the agreed service or repair, including replacement parts and labour. Record deposits and check the outstanding balance from the customer order when the equipment is ready to return."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and ready-to-collect locations",
+        "text": "Record whether equipment is waiting for assessment, being serviced or ready for collection. Add a storage location for each item so staff can find the right machine when the customer arrives."
       }
     ],
     "faqs": [
@@ -530,6 +630,16 @@
         "icon": "geo-alt",
         "title": "Yard and collection locations",
         "text": "Record the location of each machine as its work progresses. Staff can check which equipment is ready and where it is waiting for collection."
+      },
+      {
+        "icon": "camera",
+        "title": "Arrival condition photographs",
+        "text": "Photograph visible damage and the equipment left with the workshop, including detachable catchers or accessories. Keep the images with each machine so staff have a reference for its condition and the items to return."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Seasonal servicing quotes and payments",
+        "text": "Keep the price of servicing and additional repairs with each machine on the order. Record a deposit, email the quote or invoice and check the outstanding balance before the customer collects their equipment."
       }
     ],
     "faqs": [
@@ -580,6 +690,16 @@
         "icon": "people",
         "title": "Collection records and history",
         "text": "Record where finished pieces are stored and look up the customer’s earlier orders when they bring another set for work."
+      },
+      {
+        "icon": "camera",
+        "title": "Edge condition and damage photos",
+        "text": "Photograph chipped edges, damaged tips or other visible wear before sharpening. Attach those images to the relevant item so the workshop can refer to its arrival condition and the work agreed with the customer."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Progress and finished-item locations",
+        "text": "Track each piece separately when a customer leaves a mixed batch. Record which items are being worked on and which are ready, with a shelf or storage location to help staff gather the correct collection."
       }
     ],
     "faqs": [
@@ -630,6 +750,16 @@
         "icon": "chat-dots",
         "title": "Collection messages and balances",
         "text": "Send a text or email when the clipper is ready. Review its accessory notes and the amount still due before handing the equipment back."
+      },
+      {
+        "icon": "camera",
+        "title": "Condition photos for clippers and blades",
+        "text": "Record visible damage, worn housings and the blades supplied at drop-off. Keep photographs with the item so workshop staff can check its arrival condition and refer to the accessories expected at collection."
+      },
+      {
+        "icon": "people",
+        "title": "Salon and grooming customer history",
+        "text": "Find past orders for returning barbers, salons and grooming customers. Review previous service notes and fitted parts when they bring equipment back, keeping the history available to both the workshop and the counter."
       }
     ],
     "faqs": [
@@ -680,6 +810,16 @@
         "icon": "geo-alt",
         "title": "Workshop storage and collection",
         "text": "Record where the printer is stored, update its repair status and check the balance before return. Keep the receipt with the customer order."
+      },
+      {
+        "icon": "camera",
+        "title": "Printer intake and condition photos",
+        "text": "Photograph exterior damage and any trays, cables or accessories supplied with the printer. Keep those images with the item so the bench and counter can refer to what arrived and what should be returned."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Assessment fees and repair estimates",
+        "text": "Price assessment work and the agreed printer repair as separate services where needed. Record deposits and parts charges on the order, then check the balance before the customer collects the repaired equipment."
       }
     ],
     "faqs": [
@@ -730,6 +870,16 @@
         "icon": "check2-circle",
         "title": "Repair and completion notes",
         "text": "Assign services to a worker and record the completed work in the repair notes. Check each item’s status before choosing the collection location."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Aircraft and accessory locations",
+        "text": "Record a status and storage location for each drone on the order. Refer to the controller and accessory notes when gathering equipment for handover, so staff can return the items left by the owner."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Customer quotes and ready messages",
+        "text": "Email a quote for the proposed work and keep it with the drone order. Send the owner an email or SMS when the repair is ready, with payment records available to the team arranging collection."
       }
     ],
     "faqs": [
@@ -780,6 +930,16 @@
         "icon": "credit-card",
         "title": "Promised collection and payment",
         "text": "Record the agreed finish date and repair charges at booking. Keep the deposit and balance visible when the owner returns for the luggage."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Workshop and collection locations",
+        "text": "Give each suitcase or bag its own status and storage location. Staff can see which cases are awaiting work and which are ready, then find the right luggage when its owner arrives to collect."
+      },
+      {
+        "icon": "people",
+        "title": "Customer details and repair history",
+        "text": "Keep contact details and earlier luggage repair orders together. Review previous wheel, handle and zip work when a customer returns, with the condition photos and service notes available to the counter."
       }
     ],
     "faqs": [
@@ -830,6 +990,16 @@
         "icon": "check2-circle",
         "title": "Finished-pair photographs",
         "text": "Add completion photographs to the pair’s record. Review them alongside the arrival images and finishing instructions before returning the sneakers."
+      },
+      {
+        "icon": "geo-alt",
+        "title": "Pair progress and shelf locations",
+        "text": "Track each pair through its agreed cleaning or restoration services. Record where finished trainers are stored so staff can find the correct pair and check the order before the customer collects."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Restoration updates and collection",
+        "text": "Keep customer contact details with the sneaker order and send email or SMS updates when appropriate. Let the owner know when the pair is ready, with agreed charges and payments available at the counter."
       }
     ],
     "faqs": [
@@ -880,6 +1050,16 @@
         "icon": "credit-card",
         "title": "Deposits and alteration charges",
         "text": "Price each agreed alteration and record payments against the order. The counter can see what remains to be collected before returning the dress."
+      },
+      {
+        "icon": "camera",
+        "title": "Dress condition photographs",
+        "text": "Keep intake photos of the dress, trims and existing damage with the order. Refer to the images alongside fitting notes and measurements so the sewing team has a clear record of the garment received."
+      },
+      {
+        "icon": "people",
+        "title": "Customer details and fitting history",
+        "text": "Keep contact details, earlier fitting notes and previous alteration orders together. Staff can review the agreed work and promised finish date when the customer gets in touch or returns for another fitting."
       }
     ],
     "faqs": [
@@ -930,6 +1110,16 @@
         "icon": "chat-dots",
         "title": "Progress and collection messages",
         "text": "Update the scooter’s status and storage location, then send the owner a text or email when the agreed work is ready for collection."
+      },
+      {
+        "icon": "camera",
+        "title": "Scooter condition at drop-off",
+        "text": "Photograph visible frame, wheel and casing damage before workshop work starts. Keep the images with the scooter and charger notes so staff can refer to the recorded condition during the repair and at collection."
+      },
+      {
+        "icon": "credit-card",
+        "title": "Repair quotes, deposits and balances",
+        "text": "Price the agreed scooter services and replacement parts together on the customer order. Record any deposit, email the quote or invoice and check the outstanding balance before the scooter is collected."
       }
     ],
     "faqs": [
@@ -980,6 +1170,16 @@
         "icon": "geo-alt",
         "title": "Separate unit progress and history",
         "text": "Track each unit’s status and location, even when it is part of a larger customer order. Review earlier orders when equipment returns for more work."
+      },
+      {
+        "icon": "camera",
+        "title": "Cabinet and component condition",
+        "text": "Photograph visible cabinet damage, controls, connectors and the accessories left with the equipment. Keep images against the relevant unit so the workshop has a reference for the condition recorded when it arrived."
+      },
+      {
+        "icon": "chat-dots",
+        "title": "Repair quotes and collection updates",
+        "text": "Email the proposed repair quote or invoice from the customer order. Use email or SMS to let the owner know when their amplifier, turntable or other equipment is ready, with the balance available for collection."
       }
     ],
     "faqs": [

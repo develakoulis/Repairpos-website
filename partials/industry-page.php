@@ -36,7 +36,6 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
       $previewPanels = $industry['sequence'];
       include __DIR__ . '/screenshot-carousel.php';
       ?>
-      <p class="how-features-link text-center mt-3 mb-0"><a href="/how-it-works">Booking and collection guides</a></p>
     </div>
   </section>
 
@@ -52,8 +51,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
             <div class="how-basic-card h-100 d-flex flex-column">
               <div class="feature-icon mb-3"><i class="bi bi-<?= $escape($feature['icon']) ?>" aria-hidden="true"></i></div>
               <h3><?= $escape($feature['title']) ?></h3>
-              <p><?= $escape($feature['text']) ?></p>
-              <a class="how-guide-link mt-auto" href="/<?= $escape($feature['guide']) ?>">View guide<span class="visually-hidden">: <?= $escape($feature['title']) ?></span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <p class="mb-0"><?= $escape($feature['text']) ?></p>
             </div>
           </div>
         <?php endforeach; ?>
