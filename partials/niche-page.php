@@ -22,7 +22,12 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
     </div>
   </section>
 
-  <section class="section-padding service-panel service-panel-alt" aria-labelledby="niche-features-title">
+  <?php
+  $walkthroughShop = $niche['walkthroughShop'];
+  include __DIR__ . '/product-preview.php';
+  ?>
+
+  <section class="section-padding service-panel service-panel-alt" id="service-features" aria-labelledby="niche-features-title">
     <div class="container px-4 px-lg-5">
       <div class="section-title mb-4">
         <h2 id="niche-features-title">Features for your workshop</h2>

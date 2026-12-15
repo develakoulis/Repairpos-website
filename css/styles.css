@@ -11042,6 +11042,18 @@ footer a,
   padding-bottom: 4rem;
 }
 
+.industry-page #product-preview,
+.industry-page #service-features {
+  scroll-margin-top: 5rem;
+}
+
+@media (max-width: 575.98px) {
+  .industry-page #product-preview-title {
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+}
+
 .home-preview-video {
   height: auto;
   aspect-ratio: 16 / 9;

@@ -2,6 +2,7 @@
   "power-tools": {
     "file": "power-tool-repair-shop-software",
     "name": "Power tool repair",
+    "walkthroughShop": "power tool repair shop",
     "group": "equipment",
     "icon": "tools",
     "headline": "Software for tool repair workshops.",
@@ -71,6 +72,7 @@
   "instruments": {
     "file": "musical-instrument-repair-shop-software",
     "name": "Musical instrument repair",
+    "walkthroughShop": "musical instrument repair shop",
     "group": "specialist",
     "icon": "music-note-beamed",
     "headline": "Software for instrument workshops.",
@@ -140,6 +142,7 @@
   "electronics": {
     "file": "electronics-repair-shop-software",
     "name": "Electronics repair",
+    "walkthroughShop": "electronics repair shop",
     "group": "electronics",
     "icon": "cpu",
     "headline": "Software for electronics repair shops.",
@@ -209,6 +212,7 @@
   "camera": {
     "file": "camera-repair-shop-software",
     "name": "Camera and lens repair",
+    "walkthroughShop": "camera and lens repair shop",
     "group": "electronics",
     "icon": "camera",
     "headline": "Software for camera and lens workshops.",
@@ -278,6 +282,7 @@
   "appliance": {
     "file": "appliance-repair-shop-software",
     "name": "Appliance repair",
+    "walkthroughShop": "appliance repair shop",
     "group": "equipment",
     "icon": "plug",
     "headline": "Software for appliance repair shops.",
@@ -347,6 +352,7 @@
   "coffee": {
     "file": "coffee-machine-repair-shop-software",
     "name": "Coffee machine repair",
+    "walkthroughShop": "coffee machine repair shop",
     "group": "equipment",
     "icon": "cup-hot",
     "headline": "Software for coffee machine workshops.",
@@ -416,6 +422,7 @@
   "vacuum": {
     "file": "vacuum-repair-shop-software",
     "name": "Vacuum cleaner repair",
+    "walkthroughShop": "vacuum cleaner repair shop",
     "group": "equipment",
     "icon": "wrench",
     "headline": "Software for vacuum repair shops.",
@@ -485,6 +492,7 @@
   "sewing": {
     "file": "sewing-machine-repair-shop-software",
     "name": "Sewing machine repair",
+    "walkthroughShop": "sewing machine repair shop",
     "group": "equipment",
     "icon": "scissors",
     "headline": "Software for sewing machine workshops.",
@@ -554,6 +562,7 @@
   "clock": {
     "file": "clock-repair-shop-software",
     "name": "Clock repair",
+    "walkthroughShop": "clock repair shop",
     "group": "specialist",
     "icon": "clock",
     "headline": "Software for clock repairers.",
@@ -623,6 +632,7 @@
   "small-engine": {
     "file": "small-engine-repair-shop-software",
     "name": "Small engine repair",
+    "walkthroughShop": "small engine repair shop",
     "group": "equipment",
     "icon": "gear",
     "headline": "Software for small engine workshops.",
@@ -692,6 +702,7 @@
   "garden-machinery": {
     "file": "garden-machinery-repair-shop-software",
     "name": "Garden machinery repair",
+    "walkthroughShop": "garden machinery repair shop",
     "group": "equipment",
     "icon": "flower1",
     "headline": "Software for garden machinery workshops.",
@@ -761,6 +772,7 @@
   "sharpening": {
     "file": "sharpening-shop-software",
     "name": "Scissor and blade sharpening",
+    "walkthroughShop": "sharpening shop",
     "group": "equipment",
     "icon": "scissors",
     "headline": "Software for sharpening shops.",
@@ -830,6 +842,7 @@
   "clipper": {
     "file": "clipper-repair-shop-software",
     "name": "Hair clipper repair",
+    "walkthroughShop": "hair clipper repair shop",
     "group": "equipment",
     "icon": "tools",
     "headline": "Software for clipper repair shops.",
@@ -899,6 +912,7 @@
   "printer": {
     "file": "printer-repair-shop-software",
     "name": "Printer repair",
+    "walkthroughShop": "printer repair shop",
     "group": "electronics",
     "icon": "printer",
     "headline": "Software for printer repair shops.",
@@ -968,6 +982,7 @@
   "drone": {
     "file": "drone-repair-shop-software",
     "name": "Drone repair",
+    "walkthroughShop": "drone repair shop",
     "group": "electronics",
     "icon": "joystick",
     "headline": "Software for drone repair shops.",
@@ -1037,6 +1052,7 @@
   "luggage": {
     "file": "luggage-repair-shop-software",
     "name": "Luggage repair",
+    "walkthroughShop": "luggage repair shop",
     "group": "specialist",
     "icon": "suitcase",
     "headline": "Software for luggage repair shops.",
@@ -1106,6 +1122,7 @@
   "sneaker": {
     "file": "sneaker-restoration-software",
     "name": "Sneaker restoration",
+    "walkthroughShop": "sneaker restoration shop",
     "group": "specialist",
     "icon": "stars",
     "headline": "Software for sneaker care shops.",
@@ -1175,6 +1192,7 @@
   "bridal": {
     "file": "bridal-alterations-software",
     "name": "Bridal alterations",
+    "walkthroughShop": "bridal alterations shop",
     "group": "specialist",
     "icon": "scissors",
     "headline": "Software for bridal alterations shops.",
@@ -1244,6 +1262,7 @@
   "scooter": {
     "file": "electric-scooter-repair-shop-software",
     "name": "Electric scooter repair",
+    "walkthroughShop": "electric scooter repair shop",
     "group": "specialist",
     "icon": "lightning-charge",
     "headline": "Software for scooter workshops.",
@@ -1313,6 +1332,7 @@
   "audio": {
     "file": "audio-repair-shop-software",
     "name": "Audio and hi-fi repair",
+    "walkthroughShop": "audio and hi-fi repair shop",
     "group": "electronics",
     "icon": "speaker",
     "headline": "Software for audio and hi-fi workshops.",
@@ -1382,6 +1402,7 @@
   "racket-stringing": {
     "file": "racket-stringing-software",
     "name": "Racket stringing",
+    "walkthroughShop": "racket stringing business",
     "group": "equipment",
     "icon": "bullseye",
     "headline": "Software for racket stringers.",
@@ -1451,6 +1472,7 @@
   "fishing-tackle": {
     "file": "fishing-reel-repair-shop-software",
     "name": "Fishing rod & reel repair",
+    "walkthroughShop": "fishing rod and reel repair shop",
     "group": "equipment",
     "icon": "water",
     "headline": "Software for rod and reel workshops.",
@@ -1520,6 +1542,7 @@
   "saddlery": {
     "file": "saddlery-repair-shop-software",
     "name": "Saddlery & tack repairs",
+    "walkthroughShop": "saddlery workshop",
     "group": "specialist",
     "icon": "layers",
     "headline": "Software for saddlers.",
@@ -1589,6 +1612,7 @@
   "outdoor-gear": {
     "file": "outdoor-gear-repair-shop-software",
     "name": "Outdoor clothing & gear repairs",
+    "walkthroughShop": "outdoor gear repair shop",
     "group": "specialist",
     "icon": "tree",
     "headline": "Software for outdoor gear workshops.",
@@ -1658,6 +1682,7 @@
   "consoles": {
     "file": "game-console-repair-shop-software",
     "name": "Game console repair",
+    "walkthroughShop": "game console repair shop",
     "group": "electronics",
     "icon": "controller",
     "headline": "Software for game console shops.",
@@ -1727,6 +1752,7 @@
   "guitar": {
     "file": "guitar-repair-shop-software",
     "name": "Guitar repair & luthiers",
+    "walkthroughShop": "guitar repair shop",
     "group": "specialist",
     "icon": "music-note",
     "headline": "Software for luthiers.",
@@ -1796,6 +1822,7 @@
   "furniture": {
     "file": "furniture-restoration-software",
     "name": "Furniture restoration & upholstery",
+    "walkthroughShop": "furniture restoration workshop",
     "group": "specialist",
     "icon": "house",
     "headline": "Software for restorers and upholsterers.",
@@ -1865,6 +1892,7 @@
   "ski-snowboard": {
     "file": "ski-snowboard-service-software",
     "name": "Ski & snowboard servicing",
+    "walkthroughShop": "ski and snowboard workshop",
     "group": "equipment",
     "icon": "snow",
     "headline": "Software for ski and snowboard workshops.",
@@ -1934,6 +1962,7 @@
   "pens": {
     "file": "fountain-pen-repair-shop-software",
     "name": "Fountain pen repair & restoration",
+    "walkthroughShop": "fountain pen repair shop",
     "group": "specialist",
     "icon": "pen",
     "headline": "Software for pen restoration workshops.",
@@ -2003,6 +2032,7 @@
   "optics": {
     "file": "binocular-telescope-repair-shop-software",
     "name": "Binocular & telescope repairs",
+    "walkthroughShop": "binocular and telescope repair shop",
     "group": "electronics",
     "icon": "binoculars",
     "headline": "Software for optical repair workshops.",
