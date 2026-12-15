@@ -24,15 +24,12 @@ foreach (rp_software_catalogue() as $group) {
 }
 ?>
 <div class="dropdown-menu dropdown-menu-dark software-menu" aria-labelledby="industriesDropdown">
-  <a class="dropdown-item fw-semibold" href="/software">View all industries <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+  <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-0 list-unstyled mb-0">
+    <?php foreach ($softwareNavFiles as $file): ?>
+      <?php $page = $softwareNavPages[$file]; ?>
+      <li class="col"><a class="dropdown-item" href="/<?= $softwareNavEscape($page['file']) ?>"><?= $softwareNavEscape($page['name']) ?></a></li>
+    <?php endforeach; ?>
+  </ul>
   <hr class="dropdown-divider">
-  <div role="group" aria-labelledby="software-nav-main">
-    <p class="dropdown-header mb-2" id="software-nav-main">Main industries</p>
-    <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-0 list-unstyled mb-0">
-      <?php foreach ($softwareNavFiles as $file): ?>
-        <?php $page = $softwareNavPages[$file]; ?>
-        <li class="col"><a class="dropdown-item" href="/<?= $softwareNavEscape($page['file']) ?>"><?= $softwareNavEscape($page['name']) ?></a></li>
-      <?php endforeach; ?>
-    </ul>
-  </div>
+  <a class="dropdown-item" href="/software">See all industries</a>
 </div>
