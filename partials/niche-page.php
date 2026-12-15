@@ -24,6 +24,7 @@ $escape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 
   <?php
   $walkthroughShop = $niche['walkthroughShop'];
+  $walkthroughIntro = $niche['walkthroughIntro'];
   include __DIR__ . '/product-preview.php';
   ?>
 
