@@ -1,5 +1,4 @@
 <?php
-$hasAppScreenshots = true;
 $pageTitle = "RepairPOS | POS Software for Repair Shops";
 $pageDescription = "RepairPOS is point of sale and job management software for repair shops. Book in repairs, track each item, take payments and send collection updates.";
 ?>
@@ -76,42 +75,36 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 </section>
 
 
-<section class="section-padding home-panel home-panel-alt" id="product-preview">
+<section class="section-padding home-panel home-panel-alt" id="product-preview" aria-labelledby="product-preview-title">
   <div class="container px-4 px-lg-5">
-
-    <div class="section-title">
-      <h2>Explore RepairPOS</h2>
-
-      <p>
-        Explore repair tracking, customer updates, payments and business reports.
-      </p>
+    <div class="row align-items-center gx-lg-4 gx-xl-5 gy-4">
+      <div class="col-lg-6">
+        <div class="position-relative w-100">
+          <video id="home-preview-video" class="home-preview-video d-block w-100" width="1280" height="720" loop muted playsinline preload="none" poster="/assets/images/repairpos-walkthrough.webp?v=<?= filemtime(__DIR__ . '/assets/images/repairpos-walkthrough.webp') ?>" aria-label="Booking a repair and saving a quote in RepairPOS">
+            <source src="/assets/videos/repairpos-walkthrough.mp4?v=<?= filemtime(__DIR__ . '/assets/videos/repairpos-walkthrough.mp4') ?>" type="video/mp4">
+            <a href="/assets/videos/repairpos-walkthrough.mp4">Download the RepairPOS walkthrough</a>.
+          </video>
+          <button class="home-preview-toggle position-absolute top-0 start-0 w-100 h-100 bg-transparent border-0 p-0" type="button" aria-controls="home-preview-video" aria-label="Play video" hidden>
+            <span class="home-preview-play align-items-center justify-content-center rounded-circle bg-dark bg-opacity-75 text-white fs-3" aria-hidden="true" hidden><i class="bi bi-play-fill"></i></span>
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="home-preview-copy text-start p-4 p-xl-5">
+          <h2 id="product-preview-title">Tailored to how your repair shop&nbsp;works</h2>
+          <p class="mb-4">Shoe repairs, alterations and electronics jobs each call for different details. With RepairPOS, you can record what matters for each job, keep quotes and photos on the same ticket, and track repairs from drop-off to collection.</p>
+          <a class="btn btn-primary" href="/features">View Features <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+        </div>
+      </div>
     </div>
-
-    <?php
-    $carouselId = 'workflow-panels';
-    $carouselLabel = 'RepairPOS order management, communications, payments and reporting features';
-    $carouselItemType = 'feature';
-    $carouselShowNumbers = false;
-    $previewPanels = [
-      ['Orders and workshop control', 'Check order statuses, due dates and item locations in one place.', 'dashboard-table.jpg', '/item-tracking', 'Explore order tracking'],
-      ['Customer email and SMS', 'Tailor messages for bookings, quotes, work updates and collection.', 'showcase/communications-journey.jpg', '/customer-updates', 'Explore customer communications'],
-      ['Sales and business reporting', 'Review sales trends, collected revenue and daily averages.', 'showcase/sales-reporting.jpg', '/reports', 'Explore reporting'],
-      ['Products, services and stock', 'Keep services, retail products and repair parts in one stock catalogue.', 'products.webp', '/products-and-stock', 'Explore products and stock'],
-      ['Payments and balances', 'Record deposits, collect balances and issue receipts from the order.', 'payment.webp', '/quotes-and-payments', 'Explore payments'],
-      ['Staff and workshop performance', 'Review completed repair value by worker and department.', 'showcase/workshop-reporting.jpg', '/staff-and-workshop', 'Explore staff and workshop tools'],
-    ];
-    include __DIR__ . '/partials/screenshot-carousel.php';
-    ?>
-    <p class="how-demo-note text-center mt-3 mb-0">Sample data shown. Select any screenshot to enlarge.</p>
-
   </div>
 </section>
 <section class="section-padding home-panel" id="industries">
   <div class="container px-4 px-lg-5">
     <div class="section-title">
-      <h2>Software for your repair business</h2>
+      <h2>Software for every repair business</h2>
       <p>
-        Find software for your trade, from shoe repairs and alterations to electronics and specialist workshops.
+        Find software for your trade, from shoe repairs and alterations to electronics and specialist workshops. Book in jobs, track progress and manage collections with RepairPOS.
       </p>
     </div>
 
@@ -359,7 +352,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
 <?php include 'partials/footer.php'; ?>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/home-preview.js?v=<?= filemtime(__DIR__ . '/js/home-preview.js') ?>" defer></script>
 
-<script src="/js/screenshot-carousel.js"></script>
 </body>
 </html>
