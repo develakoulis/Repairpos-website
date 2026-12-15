@@ -15,7 +15,6 @@ $softwareNavFiles = [
     'camera-repair-shop-software',
     'electronics-repair-shop-software',
     'game-console-repair-shop-software',
-    'musical-instrument-repair-shop-software',
     'power-tool-repair-shop-software',
 ];
 $softwareNavPages = [];
@@ -29,7 +28,6 @@ foreach (rp_software_catalogue() as $group) {
       <?php $page = $softwareNavPages[$file]; ?>
       <li class="col"><a class="dropdown-item" href="/<?= $softwareNavEscape($page['file']) ?>"><?= $softwareNavEscape($page['name']) ?></a></li>
     <?php endforeach; ?>
+    <li class="col"><a class="dropdown-item" href="/software">See all industries</a></li>
   </ul>
-  <hr class="dropdown-divider">
-  <a class="dropdown-item" href="/software">See all industries</a>
 </div>
