@@ -92,7 +92,7 @@ $pageDescription = "RepairPOS is point of sale and job management software for r
       <div class="col-lg-6">
         <div class="home-preview-copy text-start p-4 p-xl-5">
           <h2 id="product-preview-title">Tailored to how your repair shop&nbsp;works</h2>
-          <p class="mb-4">Shoe repairs, alterations and electronics jobs each call for different details. With RepairPOS, you can record what matters for each job, keep quotes and photos on the same ticket, and track repairs from drop-off to collection.</p>
+          <p class="mb-4">Every repair shop has its own way of working. With RepairPOS, you can record what matters for each job, keep quotes and photos on the same ticket, and track repairs from drop-off to collection.</p>
           <a class="btn btn-primary" href="/features">View Features <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
         </div>
       </div>
